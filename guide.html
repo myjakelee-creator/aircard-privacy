@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>에어카드 (AirCard) — 엑셀·구글 시트 작성 및 이미지 연결 가이드</title>
+  <meta name="description" content="에어카드(AirCard) 앱에서 엑셀(.xlsx/.xls/.csv)과 구글 스프레드시트를 만들고, 그림·사진·도면 이미지를 연결하는 공식 사용자 가이드입니다." />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-soft: #f1f5f9;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --primary-border: #bfdbfe;
+      --warn-bg: #fef2f2;
+      --warn-border: #fecaca;
+      --warn-text: #991b1b;
+      --ok-bg: #f0fdf4;
+      --ok-border: #bbf7d0;
+      --ok-text: #166534;
+      --code-bg: #0f172a;
+      --code-text: #e2e8f0;
+      --radius: 14px;
+      --shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --surface-soft: #1e293b;
+        --text: #f1f5f9;
+        --text-muted: #94a3b8;
+        --border: #1f2937;
+        --primary: #60a5fa;
+        --primary-hover: #3b82f6;
+        --primary-soft: rgba(59, 130, 246, 0.14);
+        --primary-border: rgba(96, 165, 250, 0.35);
+        --warn-bg: rgba(239, 68, 68, 0.14);
+        --warn-border: rgba(248, 113, 113, 0.38);
+        --warn-text: #fecaca;
+        --ok-bg: rgba(34, 197, 94, 0.14);
+        --ok-border: rgba(74, 222, 128, 0.35);
+        --ok-text: #bbf7d0;
+        --code-bg: #020617;
+        --code-text: #e2e8f0;
+        --shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Pretendard", "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header.hero {
+      background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 55%, #0ea5e9 100%);
+      color: #ffffff;
+      padding: 40px 20px 34px;
+      text-align: center;
+    }
+    .hero-inner {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      margin-bottom: 12px;
+    }
+    header.hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(22px, 4.5vw, 32px);
+      line-height: 1.28;
+      font-weight: 800;
+    }
+    header.hero p {
+      margin: 0 auto 20px;
+      max-width: 640px;
+      font-size: 15px;
+      opacity: 0.94;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      border: none;
+      text-decoration: none;
+      transition: transform 0.12s ease, background 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-white {
+      background: #ffffff;
+      color: #1e3a8a;
+    }
+    .btn-white:hover { background: #f1f5f9; }
+    .btn-outline-white {
+      background: rgba(255, 255, 255, 0.15);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.45);
+    }
+    .btn-outline-white:hover { background: rgba(255, 255, 255, 0.25); }
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+    }
+    .btn-primary:hover { background: var(--primary-hover); }
+    .btn-soft {
+      background: var(--surface-soft);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn-soft:hover { opacity: 0.88; }
+
+    nav.toc {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 16px;
+    }
+    .toc-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .toc-inner::-webkit-scrollbar { display: none; }
+    .toc-link {
+      flex: 0 0 auto;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: var(--surface-soft);
+      text-decoration: none;
+      border: 1px solid transparent;
+      white-space: nowrap;
+    }
+    .toc-link:hover {
+      color: var(--primary);
+      border-color: var(--primary-border);
+      background: var(--primary-soft);
+    }
+
+    main {
+      max-width: 860px;
+      margin: 24px auto 56px;
+      padding: 0 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    section.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 22px;
+      box-shadow: var(--shadow);
+      scroll-margin-top: 66px;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 20px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    h3 {
+      margin: 20px 0 8px;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    p { margin: 0 0 12px; color: var(--text); }
+    .muted { color: var(--text-muted); font-size: 14px; }
+
+    .callout {
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 14px 0;
+      border: 1px solid;
+      font-size: 14px;
+    }
+    .callout-warn {
+      background: var(--warn-bg);
+      border-color: var(--warn-border);
+      color: var(--warn-text);
+    }
+    .callout-info {
+      background: var(--primary-soft);
+      border-color: var(--primary-border);
+      color: var(--text);
+    }
+    .callout-ok {
+      background: var(--ok-bg);
+      border-color: var(--ok-border);
+      color: var(--ok-text);
+    }
+    .callout-title {
+      font-weight: 800;
+      margin-bottom: 4px;
+      display: block;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      margin: 12px 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      min-width: 560px;
+    }
+    th, td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: var(--surface-soft);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    tr:last-child td { border-bottom: none; }
+
+    ol.steps {
+      margin: 10px 0 14px;
+      padding-left: 20px;
+    }
+    ol.steps li {
+      margin-bottom: 8px;
+      font-size: 14.5px;
+    }
+    ul.bullets {
+      margin: 8px 0 14px;
+      padding-left: 20px;
+    }
+    ul.bullets li {
+      margin-bottom: 6px;
+      font-size: 14px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.5px;
+      padding: 2px 6px;
+      border-radius: 6px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+    }
+    .code-block {
+      background: var(--code-bg);
+      color: var(--code-text);
+      padding: 12px 14px;
+      border-radius: 10px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.5px;
+      overflow-x: auto;
+      margin: 10px 0;
+      line-height: 1.55;
+    }
+
+    .method-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+    .method-box {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      background: var(--surface-soft);
+    }
+    .method-tag {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      border: 1px solid var(--primary-border);
+      margin-bottom: 8px;
+    }
+
+    .checker-box {
+      margin-top: 14px;
+      padding: 16px;
+      border-radius: 12px;
+      border: 1px dashed var(--primary-border);
+      background: var(--primary-soft);
+    }
+    .checker-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+    .checker-input {
+      flex: 1 1 240px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 13.5px;
+    }
+    #checkerResult {
+      margin-top: 10px;
+      font-size: 13.5px;
+      font-weight: 600;
+      display: none;
+    }
+
+    details.faq {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin-bottom: 10px;
+      background: var(--surface-soft);
+    }
+    details.faq summary {
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 14.5px;
+    }
+    details.faq p {
+      margin: 10px 0 0;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #0f172a;
+      color: #ffffff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 50;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    footer {
+      text-align: center;
+      padding: 28px 16px 40px;
+      color: var(--text-muted);
+      font-size: 13px;
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+    }
+    footer a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    footer a:hover { text-decoration: underline; }
+
+    @media (max-width: 520px) {
+      section.card { padding: 18px 15px; }
+      h2 { font-size: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <span class="badge">에어카드 (AirCard) 공식 가이드</span>
+      <h1>엑셀 · 구글 시트 작성 및<br />그림·사진 연결 가이드</h1>
+      <p>엑셀(.xlsx, .xls, .csv)이나 구글 스프레드시트 한 장으로 나만의 핸즈프리 음성 암기카드와 4K 도면 학습장을 1분 만에 만들어 보세요.</p>
+      <div class="hero-actions">
+        <button class="btn btn-white" type="button" onclick="copyHeader()">📋 권장 헤더 6열 복사</button>
+        <button class="btn btn-outline-white" type="button" onclick="downloadSampleCsv()">⬇️ 샘플 엑셀(CSV) 다운로드</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="목차">
+    <div class="toc-inner">
+      <a class="toc-link" href="#basics">1. 시트 기본 작성</a>
+      <a class="toc-link" href="#google-sheet">2. 구글 시트 공유·연동</a>
+      <a class="toc-link" href="#images">3. 그림·사진 연결법</a>
+      <a class="toc-link" href="#roles">4. 열 역할 설정</a>
+      <a class="toc-link" href="#faq">5. 자주 묻는 질문</a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- 1. 시트 기본 작성 -->
+    <section class="card" id="basics">
+      <h2>1. 엑셀 · 구글 시트 기본 작성법</h2>
+      <p>에어카드는 <strong>.xlsx, .xls, .csv</strong> 파일과 <strong>구글 스프레드시트</strong>를 그대로 불러옵니다. <strong>1행에 열 제목(헤더)</strong>을 적고, <strong>2행부터 1줄에 암기카드 1장</strong>씩 입력하면 됩니다.</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>번호</th>
+              <th>카테고리</th>
+              <th>문제</th>
+              <th>정답</th>
+              <th>해설</th>
+              <th>이미지URL</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>001</td>
+              <td>영단어</td>
+              <td>ubiquitous</td>
+              <td>어디에나 있는, 편재하는</td>
+              <td>라틴어 ubique(어디에나)에서 유래</td>
+              <td><em>(비워두면 텍스트 카드)</em></td>
+            </tr>
+            <tr>
+              <td>002</td>
+              <td>자격증 도면</td>
+              <td>옥내소화전 방수압력 기준은?</td>
+              <td>0.17 MPa 이상 ~ 0.7 MPa 이하</td>
+              <td>방수량은 130 L/min 이상</td>
+              <td><code>https://drive.google.com/file/d/예시ID/view</code></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:12px;">
+        <button class="btn btn-primary" type="button" onclick="copyHeader()">📋 권장 헤더 6열 복사 (A1에 붙여넣기)</button>
+        <button class="btn btn-soft" type="button" onclick="downloadSampleCsv()">⬇️ 예시 3행 포함 CSV 내려받기</button>
+      </div>
+      <p class="muted" style="margin-top:8px;">복사 후 엑셀이나 구글 시트의 <code>A1</code> 셀을 클릭하고 붙여넣기(<code>Ctrl+V</code>)하면 6개 열이 자동으로 나뉘어 입력됩니다.</p>
+    </section>
+
+    <!-- 2. 구글 시트 공유 -->
+    <section class="card" id="google-sheet">
+      <h2>2. 구글 시트 공유 및 실시간 연동</h2>
+      <p>PC에서 구글 시트를 편집하고 스마트폰에서 <strong>새로고침(↻)</strong> 한 번으로 바로 학습 내용을 갱신할 수 있습니다.</p>
+      <ol class="steps">
+        <li>구글 스프레드시트 우측 상단의 <strong>[공유]</strong> 버튼을 누릅니다.</li>
+        <li><strong>일반 액세스</strong>를 <code>제한됨</code>에서 <strong><code>링크가 있는 모든 사용자 (뷰어)</code></strong>로 변경합니다.</li>
+        <li><strong>[링크 복사]</strong>를 누릅니다.</li>
+        <li>에어카드 앱 우측 상단 <strong>폴더(📁) → [구글 시트 링크(URL) 불러오기]</strong>에 링크를 붙여넣고 <strong>[불러오기]</strong>를 누릅니다.</li>
+      </ol>
+      <div class="callout callout-info">
+        <span class="callout-title">💡 여러 탭(시트)도 한 번에 지원됩니다</span>
+        구글 시트나 엑셀 파일 안에 탭이 여러 개 있어도 앱 상단 왼쪽 시트 이름을 눌러 원하는 과목·단원 탭으로 즉시 전환할 수 있으며, 탭별 학습 진행률도 자동 저장됩니다.
+      </div>
+    </section>
+
+    <!-- 3. 그림·사진 연결 -->
+    <section class="card" id="images">
+      <h2>3. 카드에 그림 · 사진 · 도면 연결하기</h2>
+
+      <div class="callout callout-warn">
+        <span class="callout-title">⚠️ 중요: 셀에 사진을 직접 붙여넣지 마세요</span>
+        엑셀이나 구글 시트 셀 안에 <strong>직접 삽입(복사·붙여넣기)한 이미지 객체</strong>나 <code>=IMAGE()</code> 함수는 앱에서 읽을 수 없습니다.<br />
+        반드시 아래 2가지 방법 중 하나로 <strong>이미지 주소(URL)</strong> 또는 <strong>파일명 텍스트</strong>를 셀에 입력해 주세요.
+      </div>
+
+      <div class="method-grid">
+        <div class="method-box">
+          <span class="method-tag">방법 1 · 무료/PRO 모두 지원 · 가장 간편</span>
+          <h3 style="margin-top:4px;">구글 드라이브 링크(URL) 연결</h3>
+          <ol class="steps">
+            <li>구글 드라이브에 이미지 전용 폴더를 만들고 그림·사진을 업로드합니다.</li>
+            <li>폴더(또는 파일)에서 <strong>[공유] → 링크가 있는 모든 사용자 (뷰어)</strong>로 설정합니다.</li>
+            <li>각 이미지의 공유 링크를 복사해 시트 셀에 텍스트로 붙여넣습니다.</li>
+            <li>열 제목을 <code>이미지URL</code>, <code>앱용_이미지</code>, <code>image_url</code> 중 하나로 지으면 앱이 자동으로 <strong>이미지 뷰어</strong>로 인식합니다.</li>
+          </ol>
+          <p class="muted" style="margin-bottom:0;">※ 다른 열 이름(예: <code>그림</code>, <code>도면</code>)을 썼다면 앱에서 <strong>[메뉴 → 열]</strong>을 열어 해당 열의 역할을 <strong>이미지 뷰어</strong>로 선택하세요.</p>
+        </div>
+
+        <div class="method-box">
+          <span class="method-tag">방법 2 · PRO / 7일 무료 체험 · 초고속·데이터 0MB</span>
+          <h3 style="margin-top:4px;">스마트폰 오프라인 폴더 + 파일명</h3>
+          <ol class="steps">
+            <li>스마트폰 내부 저장소(예: <code>Documents/내암기그림</code>)에 이미지 파일(<code>q01.png</code>, <code>q02.jpg</code> 등)을 넣어둡니다. <em>(1단계 하위 폴더까지 자동 검색)</em></li>
+            <li>시트의 이미지 열에 파일명 텍스트(<code>q01.png</code> 또는 확장자 제외 <code>q01</code>)만 입력합니다.</li>
+            <li>앱에서 <strong>[메뉴 → 화면] → 전문가 모드 ON → [오프라인 로컬 도면 폴더] → [폴더 선택]</strong>으로 폴더를 1회 연결합니다.</li>
+          </ol>
+          <p class="muted" style="margin-bottom:0;">※ 드라이브 링크와 로컬 파일명이 모두 있으면 폰에 저장된 오프라인 이미지를 우선 표시해 0.1초 만에 열립니다.</p>
+        </div>
+      </div>
+
+      <h3>한 카드에 사진 여러 장 넣기</h3>
+      <p>한 문제에 그림을 2장 이상(예: 문제 도면 + 해설 도면) 넣고 싶다면 같은 셀 안에서 <strong>줄바꿈(<code>Alt + Enter</code>)</strong> 또는 <strong>세미콜론(<code>;</code>)</strong>으로 구분해 입력하세요. 앱 도면 뷰어에 <code>1/2</code>, <code>2/2</code> 페이지 넘김 버튼이 자동으로 생깁니다.</p>
+      <div class="code-block">https://drive.google.com/file/d/첫번째파일ID/view;
+https://drive.google.com/file/d/두번째파일ID/view</div>
+
+      <div class="checker-box">
+        <strong>🔍 내 이미지 링크 / 파일명 형식 바로 점검하기</strong>
+        <p class="muted" style="margin:4px 0 0;">셀에 넣을 구글 드라이브 링크, 웹 이미지 주소, 또는 로컬 파일명을 입력해 형식을 확인해 보세요.</p>
+        <div class="checker-row">
+          <input id="linkInput" class="checker-input" type="text" placeholder="예: https://drive.google.com/file/d/1AbCdEfG.../view 또는 q01.png" />
+          <button class="btn btn-primary" type="button" onclick="checkImageEntry()">형식 확인</button>
+        </div>
+        <div id="checkerResult"></div>
+      </div>
+    </section>
+
+    <!-- 4. 열 역할 설정 -->
+    <section class="card" id="roles">
+      <h2>4. 앱에서 열 역할 설정하기 ([메뉴 → 열])</h2>
+      <p>시트를 불러온 뒤 상단 <strong>[메뉴 → 열]</strong>에서 각 열이 화면과 음성에 어떻게 동작할지 자유롭게 지정할 수 있습니다.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>열 역할</th>
+              <th>동작 방식</th>
+              <th>추천 용도</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>표시 + 읽기</strong></td>
+              <td>카드 본문에 표시하고 TTS 음성으로 자동 읽기</td>
+              <td>문제, 정답, 핵심 해설, 예문</td>
+            </tr>
+            <tr>
+              <td><strong>표시 전용</strong></td>
+              <td>화면에만 보여주고 음성으로는 읽지 않음</td>
+              <td>긴 수식, 보충 참고문, 출처</td>
+            </tr>
+            <tr>
+              <td><strong>상단 배지</strong></td>
+              <td>카드 상단 메타 바에 작은 태그로 요약 표시</td>
+              <td>번호, 과목, 출제연도, 난이도</td>
+            </tr>
+            <tr>
+              <td><strong>이미지 뷰어</strong></td>
+              <td>카드 상단 고화질 이미지/도면 뷰어로 렌더링</td>
+              <td>이미지URL, 그림, 회로도, 사진</td>
+            </tr>
+            <tr>
+              <td><strong>숨김</strong></td>
+              <td>학습 화면에서 표시·읽기 모두 제외</td>
+              <td>작업 메모, 내부 관리용 열</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout callout-ok">
+        <span class="callout-title">✅ 자동 인식 팁</span>
+        열 이름에 <code>이미지URL</code>, <code>앱용_이미지</code>, <code>image_url</code>을 쓰면 별도 설정 없이도 처음 불러올 때부터 자동으로 <strong>이미지 뷰어</strong> 역할이 적용됩니다.
+      </div>
+    </section>
+
+    <!-- 5. FAQ -->
+    <section class="card" id="faq">
+      <h2>5. 자주 묻는 질문 (FAQ)</h2>
+
+      <details class="faq" open>
+        <summary>Q. 구글 드라이브 링크를 넣었는데 이미지가 안 열려요.</summary>
+        <p>가장 흔한 원인은 <strong>공유 권한이 '제한됨'</strong>으로 남아 있는 경우입니다. 구글 드라이브에서 해당 이미지가 들어 있는 <strong>상위 폴더</strong>를 우클릭 → [공유] → 일반 액세스를 <strong>'링크가 있는 모든 사용자 (뷰어)'</strong>로 바꾸면 폴더 안의 모든 이미지가 한 번에 열립니다.</p>
+      </details>
+
+      <details class="faq">
+        <summary>Q. 엑셀 셀에 사진을 복사해서 넣었는데 앱에 표시되지 않아요.</summary>
+        <p>엑셀 파일 내부에 떠 있는 그림 객체나 <code>=IMAGE()</code> 함수는 텍스트 셀 값이 아니므로 앱이 불러올 수 없습니다. 그림 파일을 구글 드라이브에 올려 링크를 붙여넣거나(방법 1), 스마트폰 폴더에 넣고 파일명만 적어 주세요(방법 2).</p>
+      </details>
+
+      <details class="faq">
+        <summary>Q. 구글 시트 내용을 PC에서 고쳤는데 앱에 바로 반영되나요?</summary>
+        <p>네! 구글 시트를 불러온 상태에서 앱 상단 우측의 <strong>새로고침(↻)</strong> 아이콘을 한 번 누르면 수정된 내용과 새 이미지 링크가 즉시 동기화됩니다.</p>
+      </details>
+
+      <details class="faq">
+        <summary>Q. 무료 버전에서도 구글 시트와 이미지 연결을 쓸 수 있나요?</summary>
+        <p>네, 무료 버전에서도 시트당 최대 50행까지 엑셀·구글 시트 연동과 온라인 이미지(URL) 뷰어를 영구 무료로 사용할 수 있습니다. 최초 설치 시 제공되는 <strong>7일 전체 기능 무료 체험</strong> 또는 <strong>에어카드 PRO(1회 평생 소장)</strong>에서는 행 수 무제한, 오프라인 로컬 도면 폴더, 4K 전체화면 확대, 4대 핸즈프리 제어까지 모두 열립니다.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <p style="margin:0 0 6px;"><strong>에어카드 (AirCard)</strong> · 핸즈프리 음성 &amp; 도면 암기카드</p>
+    <p style="margin:0;">
+      <a href="https://myjakelee-creator.github.io/aircard-privacy/">개인정보처리방침</a>
+      &nbsp;·&nbsp;
+      문의: <a href="mailto:aircard.help@gmail.com">aircard.help@gmail.com</a>
+    </p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
+    }
+
+    function copyHeader() {
+      const header = "번호\t카테고리\t문제\t정답\t해설\t이미지URL";
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(header).then(() => {
+          showToast("권장 6열 헤더 복사 완료! 엑셀·구글 시트 A1 셀에 붙여넣으세요.");
+        }).catch(() => fallbackCopy(header));
+      } else {
+        fallbackCopy(header);
+      }
+    }
+
+    function fallbackCopy(text) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        showToast("권장 6열 헤더 복사 완료! A1 셀에 붙여넣으세요.");
+      } catch (e) {
+        showToast("복사에 실패했습니다. 표의 헤더를 직접 선택해 복사해 주세요.");
+      }
+      document.body.removeChild(ta);
+    }
+
+    function downloadSampleCsv() {
+      const rows = [
+        ["번호", "카테고리", "문제", "정답", "해설", "이미지URL"],
+        ["001", "영단어", "ubiquitous", "어디에나 있는, 편재하는", "라틴어 ubique(어디에나)에서 유래", ""],
+        ["002", "자격증", "옥내소화전 방수압력 기준은?", "0.17 MPa 이상 ~ 0.7 MPa 이하", "방수량은 130 L/min 이상입니다.", ""],
+        ["003", "이미지예시", "구글 드라이브 이미지 링크는 이 열에 붙여넣으세요", "공유 권한: 링크가 있는 모든 사용자(뷰어)", "여러 장은 줄바꿈 또는 세미콜론(;)으로 구분합니다.", "https://drive.google.com/file/d/여기에_파일ID_입력/view"]
+      ];
+      const csvBody = rows.map(r => r.map(v => '"' + String(v).replace(/"/g, '""') + '"').join(",")).join("\r\n");
+      const blob = new Blob(["\uFEFF" + csvBody], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "aircard_sample_template.csv";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast("샘플 CSV 파일(aircard_sample_template.csv)을 내려받았습니다.");
+    }
+
+    function checkImageEntry() {
+      const raw = (document.getElementById("linkInput").value || "").trim();
+      const res = document.getElementById("checkerResult");
+      res.style.display = "block";
+
+      if (!raw) {
+        res.style.color = "var(--warn-text)";
+        res.textContent = "확인할 링크나 파일명을 입력해 주세요.";
+        return;
+      }
+
+      if (/^=\s*IMAGE\s*\(/i.test(raw)) {
+        res.style.color = "var(--warn-text)";
+        res.textContent = "❌ =IMAGE() 함수는 앱에서 읽을 수 없습니다. 괄호 안의 순수 주소(https://...)만 셀에 넣어 주세요.";
+        return;
+      }
+
+      if (/drive\.google\.com\/file\/d\/[A-Za-z0-9_-]{10,}/i.test(raw) || /drive\.google\.com\/open\?id=[A-Za-z0-9_-]{10,}/i.test(raw) || /drive\.google\.com\/uc\?.*id=[A-Za-z0-9_-]{10,}/i.test(raw)) {
+        res.style.color = "var(--ok-text)";
+        res.textContent = "✅ 올바른 구글 드라이브 이미지 링크 형식입니다! 파일(또는 폴더) 공유가 '링크가 있는 모든 사용자(뷰어)'인지 확인하세요.";
+        return;
+      }
+
+      if (/^https?:\/\//i.test(raw)) {
+        res.style.color = "var(--ok-text)";
+        res.textContent = "✅ 올바른 웹 이미지 URL 형식입니다. 로그인 없이 바로 열리는 공개 이미지 주소라면 앱에서 정상 표시됩니다.";
+        return;
+      }
+
+      if (/^[\w\-.가-힣\s]+(\.(png|jpe?g|webp|gif|bmp))?$/i.test(raw)) {
+        res.style.color = "var(--ok-text)";
+        res.textContent = "✅ 오프라인 로컬 파일명 형식입니다! [메뉴 → 화면 → 전문가 모드 ON → 오프라인 로컬 도면 폴더]를 연결해 사용하세요.";
+        return;
+      }
+
+      res.style.color = "var(--warn-text)";
+      res.textContent = "⚠️ 형식을 다시 확인해 주세요. 구글 드라이브 공유 링크(https://drive.google.com/...) 또는 로컬 파일명(예: q01.png)이어야 합니다.";
+    }
+  </script>
+</body>
+</html>
