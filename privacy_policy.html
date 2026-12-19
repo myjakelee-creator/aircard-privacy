@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>에어카드 (AirCard) 개인정보처리방침</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #2563eb;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.75rem;
+      color: var(--text);
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      margin-top: 28px;
+      margin-bottom: 10px;
+      font-size: 1.15rem;
+      color: var(--accent);
+    }
+    p, li { font-size: 0.95rem; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .highlight {
+      background: #eff6ff;
+      border-left: 4px solid var(--accent);
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 16px 0;
+      font-size: 0.93rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 18px;
+      font-size: 0.9rem;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: #f1f5f9; font-weight: 600; }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>에어카드 (AirCard) 개인정보처리방침</h1>
+    <div class="meta">
+      시행일자: 2026년 12월 19일 &nbsp;|&nbsp; 최종 수정일: 2026년 12월 19일
+    </div>
+
+    <p>
+      <strong>에어카드(AirCard)</strong>(이하 "앱")는 이용자의 개인정보와 프라이버시를 최우선으로 보호하며,
+      「개인정보 보호법」 및 Google Play 개인정보 보호 정책을 준수합니다.
+      본 방침은 앱이 어떤 정보를 처리하고, 기기 권한을 어떤 목적으로 사용하는지 투명하게 안내합니다.
+    </p>
+
+    <div class="highlight">
+      <strong>핵심 요약:</strong> 에어카드는 별도의 회원가입이나 개발자 서버를 운영하지 않습니다.
+      이용자의 학습 데이터, 설정, 카메라 영상, 음성 인식 데이터는 <strong>개발자 서버로 수집·저장·전송되지 않습니다.</strong>
+    </div>
+
+    <h2>1. 수집하는 개인정보 항목 및 처리 방식</h2>
+    <ul>
+      <li><strong>회원가입 및 서버 수집 정보:</strong> 없음. 앱은 이름, 전화번호, 위치정보, 기기 고유식별자 등을 개발자 서버로 수집하지 않습니다.</li>
+      <li><strong>기기 내부 저장 데이터:</strong> 학습 진도(암기완료·북마크), 앱 설정, 발음 치환 사전, 최근 파일/시트 링크는 이용자의 스마트폰 내부 저장소(SQLite 및 SharedPreferences)에만 보관됩니다.</li>
+      <li><strong>클라우드 TTS API 키 (선택 입력 시):</strong> 이용자가 직접 Amazon Polly 또는 Google Cloud TTS API 키를 입력한 경우, 해당 키는 Android Keystore(AES-256-GCM)로 암호화되어 기기 내부에만 저장되며 클라우드 백업에서 제외됩니다. 키는 오직 이용자가 선택한 TTS 공급자(AWS 또는 Google Cloud)의 공식 API 호출 시에만 직접 전송됩니다.</li>
+      <li><strong>이메일 문의 시:</strong> 이용자가 앱 내 [개발자 문의 / 버그 제보]를 통해 직접 이메일을 발송하는 경우, 문의 응대를 위해 발신 이메일 주소 및 문의 본문에 포함된 기기 모델명·Android 버전·앱 버전 정보를 처리하며, 문의 해결 완료 후 지체 없이 파기합니다.</li>
+    </ul>
+
+    <h2>2. 앱 권한 사용 목적 및 프라이버시 보호</h2>
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 24%;">권한</th>
+          <th style="width: 76%;">사용 목적 및 처리 방식</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>카메라 (CAMERA)<br />포그라운드 카메라</strong></td>
+          <td>
+            화면을 만지지 않고 손짓(✋·👍·✌️·✊)으로 암기카드를 제어하는 <strong>AI 에어 제스처</strong> 기능에 사용됩니다.<br />
+            • 전면 카메라 프레임은 <strong>100% 기기 내부(온디바이스 MediaPipe)</strong>에서만 실시간 분석 후 즉시 폐기됩니다.<br />
+            • 사진·동영상은 절대 촬영, 저장되거나 외부 서버로 전송되지 않습니다.<br />
+            • 이용자가 직접 기능을 켤 때만 동작하며, 상단 알림바에서 언제든 즉시 종료할 수 있습니다.
+          </td>
+        </tr>
+        <tr>
+          <td><strong>마이크 (RECORD_AUDIO)</strong></td>
+          <td>
+            운전·이동 중 '자동·다음·이전·다시' <strong>음성 명령</strong>으로 암기카드를 제어하기 위해 사용됩니다.<br />
+            • Android 기기 기본 음성 인식 서비스(SpeechRecognizer)를 통해 명령 판별 용도로만 사용됩니다.<br />
+            • 앱은 음성을 녹음 파일로 저장하거나 개발자 서버에 보관하지 않으며, 화면이 꺼지거나 앱을 내리면 즉시 인식을 중단합니다.
+          </td>
+        </tr>
+        <tr>
+          <td><strong>다른 앱 위에 표시<br />(SYSTEM_ALERT_WINDOW)</strong></td>
+          <td>
+            다른 앱을 보면서 백그라운드로 암기카드를 조작할 수 있는 <strong>플로팅 미니 버튼바</strong>를 표시하기 위해 사용됩니다.
+          </td>
+        </tr>
+        <tr>
+          <td><strong>알림 (POST_NOTIFICATIONS)<br />포그라운드 미디어 재생</strong></td>
+          <td>
+            화면이 꺼진 상태에서도 TTS 암기카드 읽기, 잠금화면·이어폰 제어, 근접 센서 손 스치기 기능을 안정적으로 유지하고 현재 상태를 알림바에 표시하기 위해 사용됩니다.
+          </td>
+        </tr>
+        <tr>
+          <td><strong>네트워크 (INTERNET)</strong></td>
+          <td>
+            이용자가 직접 입력한 구글 스프레드시트 공유 링크, 구글 드라이브 도면/치환사전 링크 불러오기, 또는 선택적으로 설정한 클라우드 TTS(Amazon Polly, Google Cloud TTS) 음성 합성 요청 시에만 사용됩니다.
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>3. 제3자 서비스 및 외부 연동</h2>
+    <p>에어카드는 광고 SDK나 제3자 행태 분석 추적기(Tracker)를 포함하지 않습니다. 다만 이용자가 아래 선택 기능을 직접 사용할 경우 해당 외부 서비스의 개인정보처리방침이 적용될 수 있습니다.</p>
+    <ul>
+      <li>Google Sheets / Google Drive (이용자가 공유 URL을 직접 입력하여 파일·도면을 불러올 때)</li>
+      <li>Google Cloud Text-to-Speech / Amazon Polly (이용자가 본인 API 키를 직접 입력하여 고음질 음성을 사용할 때)</li>
+      <li>Google Play 결제 서비스 (유료 앱 구매 및 결제 처리)</li>
+    </ul>
+
+    <h2>4. 데이터의 보유 및 파기</h2>
+    <p>
+      앱에 저장된 모든 학습 기록, 설정, 캐시, 암호화된 API 키는 이용자 기기 내부에만 존재합니다.
+      이용자는 앱 설정에서 캐시 및 학습 기록을 언제든 초기화할 수 있으며, 앱을 삭제(제거)하는 즉시 기기에 저장된 모든 앱 데이터가 영구 삭제됩니다.
+    </p>
+
+    <h2>5. 아동의 개인정보 보호</h2>
+    <p>
+      앱은 만 14세 미만(또는 거주 국가 기준 법정 연령 미만) 아동의 개인정보를 의도적으로 수집하지 않습니다.
+    </p>
+
+    <h2>6. 개인정보 보호책임자 및 문의처</h2>
+    <p>
+      개인정보 처리와 관련한 문의, 불만 처리, 피해 구제 등은 아래 연락처로 문의해 주시면 신속하게 답변드리겠습니다.
+    </p>
+    <ul>
+      <li><strong>앱 이름:</strong> 에어카드 (AirCard)</li>
+      <li><strong>문의 이메일:</strong> <a href="mailto:myjakelee@gmail.com">myjakelee@gmail.com</a></li>
+    </ul>
+
+    <h2>7. 개인정보처리방침의 변경</h2>
+    <p>
+      법령·정책 또는 앱 기능 변경에 따라 본 방침 내용이 수정될 경우, 변경 사항은 본 페이지를 통해 사전 공지하며 시행일자를 갱신합니다.
+    </p>
+
+    <footer>
+      &copy; 2026 AirCard Developer. All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>
