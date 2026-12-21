@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-21T15:44:46Z",
+  "decks": [
+    {
+      "id": "en_core_1000",
+      "title": "영어 핵심 1,000단어",
+      "subtitle": "기초·필수·중급 일상·비즈니스 핵심 어휘와 실용 예문",
+      "language": "en",
+      "levelTag": "기초·필수·중급",
+      "rowCount": 1000,
+      "csvUrl": "https://myjakelee-creator.github.io/aircard-privacy/decks/en_core_1000.csv",
+      "sha256": "64b32143a91923c9cd56b1f803f9fa7423a32832d8f070958c5de79ff2f5c173",
+      "byteSize": 270963,
+      "version": "1.0.0",
+      "uniqueKeyHeader": "번호",
+      "defaultColumnRoles": {
+        "번호": "TOP_BADGE",
+        "레벨": "TOP_BADGE",
+        "품사": "TOP_BADGE",
+        "영어 단어": "DISPLAY_AND_SPEAK",
+        "한국어 뜻": "DISPLAY_AND_SPEAK",
+        "영어 예문": "DISPLAY_AND_SPEAK",
+        "팁": "DISPLAY_ONLY"
+      },
+      "defaultColumnVoices": {
+        "영어 단어": "en-US",
+        "한국어 뜻": "ko-KR",
+        "영어 예문": "en-US"
+      },
+      "defaultRepeatCounts": {
+        "영어 단어": 2,
+        "한국어 뜻": 1,
+        "영어 예문": 1
+      },
+      "requiresProOverFreeLimit": true
+    },
+    {
+      "id": "ja_jlpt_n5_n3_1000",
+      "title": "일본어 JLPT N5~N3 1,000단어",
+      "subtitle": "N5 300 · N4 350 · N3 350 핵심 어휘 (후리가나 표시 전용 분리)",
+      "language": "ja",
+      "levelTag": "JLPT N5~N3",
+      "rowCount": 1000,
+      "csvUrl": "https://myjakelee-creator.github.io/aircard-privacy/decks/ja_jlpt_n5_n3_1000.csv",
+      "sha256": "5033f661135007972e728e409f5b5bedd1fa900de69625faa044b0391c33914a",
+      "byteSize": 271956,
+      "version": "1.0.0",
+      "uniqueKeyHeader": "번호",
+      "defaultColumnRoles": {
+        "번호": "TOP_BADGE",
+        "급수": "TOP_BADGE",
+        "품사": "TOP_BADGE",
+        "일본어": "DISPLAY_AND_SPEAK",
+        "후리가나": "DISPLAY_ONLY",
+        "한국어 뜻": "DISPLAY_AND_SPEAK",
+        "일본어 예문": "DISPLAY_AND_SPEAK",
+        "발음/팁": "DISPLAY_ONLY"
+      },
+      "defaultColumnVoices": {
+        "일본어": "ja-JP",
+        "한국어 뜻": "ko-KR",
+        "일본어 예문": "ja-JP"
+      },
+      "defaultRepeatCounts": {
+        "일본어": 2,
+        "한국어 뜻": 1,
+        "일본어 예문": 1
+      },
+      "requiresProOverFreeLimit": true
+    }
+  ]
+}

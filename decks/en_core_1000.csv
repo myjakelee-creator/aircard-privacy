@@ -1,0 +1,1001 @@
+번호,레벨,품사,영어 단어,한국어 뜻,영어 예문,팁
+EN0001,기초,동사,accept,"받아들이다, 수락하다",She was happy to accept the invitation to dinner. (그녀는 저녁 식사 초대를 기쁘게 수락했다.),반의어: refuse / reject (거절하다); 파생어: acceptance (수락)
+EN0002,기초,동사,arrive,도착하다,Our train will arrive at the station in ten minutes. (우리 기차는 10분 뒤에 역에 도착할 것이다.),arrive at (작은 장소) / arrive in (큰 도시·국가); 반의어: depart
+EN0003,기초,동사,ask,"묻다, 부탁하다",Feel free to ask me if you need directions. (길이 필요하면 편하게 나에게 물어봐.),"ask for (~을 요청하다), ask someone to do (~에게 해달라고 부탁하다)"
+EN0004,기초,동사,begin,시작하다,Let us begin the morning walk before it gets hot. (더워지기 전에 아침 산책을 시작하자.),불규칙 변화: begin-began-begun; 유의어: start
+EN0005,기초,동사,bring,"가져오다, 데려오다",Please bring an umbrella because it looks cloudy. (흐려 보이니 우산을 챙겨 와.),불규칙 변화: bring-brought-brought; take(가져가다)와 방향 구별
+EN0006,기초,동사,build,"짓다, 만들다",The kids love to build sandcastles on the beach. (아이들은 해변에서 모래성 짓는 것을 아주 좋아한다.),불규칙 변화: build-built-built; 파생어: building (건물)
+EN0007,기초,동사,buy,"사다, 구매하다",I need to buy fresh apples and milk on my way home. (집에 가는 길에 신선한 사과와 우유를 사야 한다.),불규칙 변화: buy-bought-bought; 반의어: sell (팔다)
+EN0008,기초,동사,call,"전화하다, 부르다",I will call my mom as soon as I get home. (집에 도착하자마자 엄마에게 전화할게.),"call back (다시 전화하다), call off (취소하다)"
+EN0009,기초,동사,carry,"나르다, 들고 다니다",Can you help me carry these heavy grocery bags? (이 무거운 장바구니들을 나르는 것 좀 도와줄래?),carry on (계속하다); hold(쥐고 있다)와 달리 이동하며 운반하는 뉘앙스
+EN0010,기초,동사,catch,"잡다, (차 등을) 타다",We hurried to the bus stop to catch the early bus. (우리는 첫차를 타려고 버스 정류장으로 서둘렀다.),불규칙 변화: catch-caught-caught; catch a cold (감기에 걸리다)
+EN0011,기초,동사,change,"바꾸다, 변하다",The leaves change color every autumn in the park. (공원 나뭇잎은 매년 가을마다 색이 바뀐다.),change into (~로 갈아입다/변하다); 명사로 '거스름돈' 뜻도 자주 쓰임
+EN0012,기초,동사,choose,"고르다, 선택하다",Take your time and choose whichever cake you like. (천천히 네가 좋아하는 케이크를 골라 봐.),불규칙 변화: choose-chose-chosen; 파생어: choice (선택)
+EN0013,기초,동사,clean,"청소하다, 닦다",We usually clean the kitchen right after dinner. (우리는 보통 저녁 식사 직후에 부엌을 청소한다.),clean up (말끔히 치우다); 형용사 '깨끗한'으로도 쓰임
+EN0014,기초,동사,close,"닫다, 마감하다",Please close the window before you go to bed. (잠자리에 들기 전에 창문을 닫아 줘.),반의어: open (열다); 동사 발음은 /kloʊz/
+EN0015,기초,동사,come,오다,My cousins are going to come to our house this Sunday. (사촌들이 이번 일요일에 우리 집에 올 예정이다.),불규칙 변화: come-came-come; come back (돌아오다)
+EN0016,기초,동사,cook,요리하다,My dad likes to cook spicy soup on rainy days. (우리 아빠는 비 오는 날 매콤한 국을 요리하는 것을 좋아하신다.),"요리사는 cook 또는 chef, 조리 기구는 cooker"
+EN0017,기초,동사,cut,"자르다, 베다",Be careful when you cut the carrots with that sharp knife. (그 날카로운 칼로 당근을 자를 때 조심해.),불규칙 변화: cut-cut-cut; cut down (줄이다)
+EN0018,기초,동사,decide,결정하다,We could not decide where to eat for lunch. (우리는 점심을 어디서 먹을지 결정하지 못했다.),decide to do (~하기로 결정하다); 파생어: decision (결정)
+EN0019,기초,동사,draw,"그리다, 끌다",The little boy loves to draw dinosaurs with crayons. (그 어린 소년은 크레용으로 공룡 그리기를 좋아한다.),불규칙 변화: draw-drew-drawn; 파생어: drawing (그림)
+EN0020,기초,동사,drink,마시다,You should drink plenty of water during summer. (여름에는 물을 충분히 마셔야 한다.),불규칙 변화: drink-drank-drunk; 명사로 '음료' 뜻도 있음
+EN0021,기초,동사,drive,"운전하다, 차로 데려다주다",My sister learned to drive last spring. (내 여동생은 지난봄에 운전을 배웠다.),불규칙 변화: drive-drove-driven; 파생어: driver (운전자)
+EN0022,기초,동사,eat,먹다,We always eat breakfast together before leaving home. (우리는 집을 나서기 전에 항상 함께 아침을 먹는다.),불규칙 변화: eat-ate-eaten; eat out (외식하다)
+EN0023,기초,동사,enjoy,즐기다,I really enjoy reading a quiet book on Sunday afternoons. (나는 일요일 오후에 조용히 책 읽는 것을 정말 즐긴다.),enjoy + 동명사(-ing) 형태를 취함 (to부정사 불가)
+EN0024,기초,동사,explain,설명하다,Could you explain the rules of this board game again? (이 보드게임 규칙을 다시 한 번 설명해 줄래?),explain + 내용 + to + 사람 구조 사용; 파생어: explanation
+EN0025,기초,동사,fall,"떨어지다, 넘어지다",Watch your step so you do not fall on the wet stairs. (젖은 계단에서 넘어지지 않도록 발밑을 조심해.),불규칙 변화: fall-fell-fallen; fall asleep (잠들다)
+EN0026,기초,동사,feel,"느끼다, ~한 기분이 들다",I feel much better after taking a short nap. (짧게 낮잠을 자고 나니 기분이 훨씬 나아졌다.),불규칙 변화: feel-felt-felt; feel like -ing (~하고 싶다)
+EN0027,기초,동사,find,"찾다, 발견하다",I finally managed to find my missing house key under the sofa. (마침내 소파 밑에서 잃어버린 집 열쇠를 찾았다.),불규칙 변화: find-found-found; find out (알아내다)
+EN0028,기초,동사,finish,"끝내다, 마치다",Please finish your homework before watching television. (텔레비전을 보기 전에 숙제를 끝내라.),finish + 동명사(-ing); 반의어: start / begin
+EN0029,기초,동사,fix,"고치다, 수리하다",My uncle helped me fix the broken chain on my bicycle. (삼촌이 내 자전거의 고장 난 체인을 고치는 것을 도와주셨다.),"유의어: repair, mend; '식사를 준비하다'라는 일상 표현도 있음"
+EN0030,기초,동사,fly,"날다, 비행기로 가다",Small birds often fly over our backyard in the morning. (작은 새들이 아침마다 우리 뒷마당 위로 자주 날아다닌다.),불규칙 변화: fly-flew-flown; 파생어: flight (비행)
+EN0031,기초,동사,follow,"따라가다, 따르다",Just follow this path and you will reach the lake. (이 길만 따라가면 호수에 도착할 것이다.),follow the recipe (레시피를 따르다); 반의어: lead (이끌다)
+EN0032,기초,동사,forget,"잊다, 깜빡하다",Do not forget to turn off the lights when you leave. (나갈 때 불 끄는 것을 잊지 마.),불규칙 변화: forget-forgot-forgotten; 반의어: remember
+EN0033,기초,동사,get,"얻다, 받다, ~하게 되다",It starts to get dark early during the winter months. (겨울철에는 일찍 어두워지기 시작한다.),불규칙 변화: get-got-gotten(영국식 got); get up (일어나다)
+EN0034,기초,동사,give,"주다, 건네다",She decided to give her old winter coat to her cousin. (그녀는 낡은 겨울 코트를 사촌에게 주기로 했다.),불규칙 변화: give-gave-given; give up (포기하다)
+EN0035,기초,동사,go,가다,We plan to go to the seaside next weekend. (우리는 다음 주말에 바닷가에 갈 계획이다.),불규칙 변화: go-went-gone; go out (외출하다)
+EN0036,기초,동사,grow,"자라다, 기르다",My grandmother loves to grow tomatoes on her sunny porch. (할머니는 햇볕이 잘 드는 현관에서 토마토 키우는 것을 좋아하신다.),불규칙 변화: grow-grew-grown; grow up (성장하다)
+EN0037,기초,동사,happen,"일어나다, 발생하다",A funny thing happened while I was waiting for the bus. (버스를 기다리는 동안 재미있는 일이 일어났다.),자동사이므로 수동태로 쓰지 않음; 유의어: occur
+EN0038,기초,동사,have,"가지다, 먹다, 겪다",We have a small dog that greets everyone at the door. (우리 집에는 문 앞에서 모두를 반기는 작은 강아지가 있다.),불규칙 변화: have-had-had; have a good time (즐거운 시간을 보내다)
+EN0039,기초,동사,hear,"듣다, 들리다",I can hear the rain tapping gently against the window. (창문에 빗방울이 부드럽게 두드리는 소리가 들린다.),불규칙 변화: hear-heard-heard; listen to(귀 기울여 듣다)와 구별
+EN0040,기초,동사,help,"돕다, 도와주다",Thank you for coming over to help me set the table. (식탁 차리는 것을 도와주러 와 줘서 고마워.),help + 목적어 + (to) 동사원형; 파생어: helpful (도움이 되는)
+EN0041,기초,동사,hold,"잡다, 쥐다, 열다",Hold my hand tightly when we cross the busy street. (복잡한 거리를 건널 때 내 손을 꼭 잡아.),불규칙 변화: hold-held-held; hold on (잠시 기다리다)
+EN0042,기초,동사,hope,"바라다, 희망하다",I hope the weather stays sunny for our picnic tomorrow. (내일 소풍을 위해 날씨가 계속 맑기를 바란다.),hope to do / hope (that) 절 사용; wish는 실현 어려운 소망에 자주 씀
+EN0043,기초,동사,keep,"유지하다, 보관하다, 계속하다",Please keep the milk in the fridge so it stays fresh. (우유가 신선하게 유지되도록 냉장고에 보관해 줘.),불규칙 변화: keep-kept-kept; keep + -ing (계속 ~하다)
+EN0044,기초,동사,know,"알다, 알고 있다",Do you know a good bakery near this subway station? (이 지하철역 근처에 맛있는 빵집을 알고 있니?),불규칙 변화: know-knew-known; 파생어: knowledge (지식)
+EN0045,기초,동사,laugh,소리 내어 웃다,His silly joke made everyone at the table laugh loudly. (그의 엉뚱한 농담에 식탁에 앉은 모두가 크게 웃었다.),laugh at (~을 비웃다/보고 웃다); smile(미소 짓다)보다 소리가 큰 웃음
+EN0046,기초,동사,learn,"배우다, 알게 되다",I want to learn how to bake homemade bread this year. (올해는 집에서 빵 굽는 법을 배우고 싶다.),learn how to do (~하는 법을 배우다); 반의어: teach
+EN0047,기초,동사,leave,"떠나다, 남겨두다",We need to leave the house by seven to avoid traffic. (교통 체증을 피하려면 7시까지 집을 나서야 한다.),불규칙 변화: leave-left-left; leave for (~를 향해 떠나다)
+EN0048,기초,동사,lend,빌려주다,Could you lend me a pen for just a minute? (잠깐만 펜 좀 빌려줄 수 있어?),불규칙 변화: lend-lent-lent; 반의어: borrow (빌리다)
+EN0049,기초,동사,let,"~하게 두다, 허락하다",Please let me know when you arrive safely at home. (집에 무사히 도착하면 나에게 알려 줘.),불규칙 변화: let-let-let; let + 목적어 + 동사원형
+EN0050,기초,동사,listen,귀 기울여 듣다,I like to listen to soft jazz while cooking dinner. (나는 저녁을 요리하면서 잔잔한 재즈 듣는 것을 좋아한다.),항상 전치사 to와 함께 listen to + 대상 형태로 사용
+EN0051,기초,동사,live,"살다, 거주하다",My grandparents live in a quiet town near the mountains. (조부모님은 산 근처의 조용한 마을에 사신다.),"동사 발음 /lɪv/, 형용사 '생방송의/살아있는' 발음은 /laɪv/"
+EN0052,기초,동사,look,"보다, ~처럼 보이다",Look at the bright rainbow appearing over the hills. (언덕 너머로 나타난 선명한 무지개를 봐.),"look at (~을 보다), look for (~을 찾다), look after (돌보다)"
+EN0053,기초,동사,lose,"잃어버리다, 지다",Be careful not to lose your gloves on the subway. (지하철에서 장갑을 잃어버리지 않도록 조심해.),불규칙 변화: lose-lost-lost; 반의어: find / win
+EN0054,기초,동사,love,"사랑하다, 아주 좋아하다",Children love playing outside in the fresh snow. (아이들은 방금 내린 눈 속에서 밖에서 노는 것을 아주 좋아한다.),love + to부정사 / 동명사 둘 다 가능; 반의어: hate
+EN0055,기초,동사,make,"만들다, ~하게 하다",Let me make a cup of warm green tea for you. (따뜻한 녹차 한 잔 타 줄게.),불규칙 변화: make-made-made; make the bed (침대를 정돈하다)
+EN0056,기초,동사,mean,"의미하다, 의도하다",What does this road sign mean in English? (이 도로 표지판은 영어로 무슨 뜻인가요?),불규칙 변화: mean-meant-meant; 파생어: meaning (의미)
+EN0057,기초,동사,meet,"만나다, 마중 나가다",Let us meet in front of the movie theater at six. (6시에 영화관 앞에서 만나자.),불규칙 변화: meet-met-met; 파생어: meeting (모임)
+EN0058,기초,동사,move,"움직이다, 이사하다",Our neighbors are going to move to a bigger house next month. (우리 이웃들은 다음 달에 더 큰 집으로 이사할 예정이다.),"move in (이사 들어오다), move out (이사 나가다)"
+EN0059,기초,동사,need,"필요로 하다, ~해야 한다",We need two more chairs for our dinner guests. (저녁 손님들을 위해 의자가 두 개 더 필요하다.),need to do (~할 필요가 있다); 일상에서 매우 빈번한 동사
+EN0060,기초,동사,open,"열다, 영업하다",The neighborhood bakery will open at eight in the morning. (동네 빵집은 아침 8시에 문을 연다.),반의어: close / shut; 형용사 '열려 있는'으로도 쓰임
+EN0061,기초,동사,order,"주문하다, 명령하다",Are you ready to order your food and drinks now? (이제 음식과 음료를 주문할 준비가 되셨나요?),"명사로 '순서, 주문' 뜻도 있음; in order to (~하기 위해)"
+EN0062,기초,동사,pay,"지불하다, 값을 치르다",Can I pay for these groceries by card at the counter? (계산대에서 이 식료품들을 카드로 결제할 수 있나요?),불규칙 변화: pay-paid-paid; pay for (~의 값을 치르다)
+EN0063,기초,동사,pick,"고르다, 줍다, 따다",We went to the farm to pick sweet strawberries. (우리는 달콤한 딸기를 따러 농장에 갔다.),"pick up (줍다, 차로 태우러 가다), pick out (골라내다)"
+EN0064,기초,동사,plan,계획하다,My family wants to plan a short camping trip in October. (우리 가족은 10월에 짧은 캠핑 여행을 계획하고 싶어 한다.),plan to do (~할 계획이다); 과거형은 planned (n 중복)
+EN0065,기초,동사,play,"놀다, (운동·악기를) 하다",He likes to play soccer with his classmates after school. (그는 방과 후에 반 친구들과 축구하는 것을 좋아한다.),"운동 앞에는 무관사(play tennis), 악기 앞에는 the(play the piano)"
+EN0066,기초,동사,prepare,준비하다,She woke up early to prepare sandwiches for the trip. (그녀는 여행용 샌드위치를 준비하려고 일찍 일어났다.),prepare for (~에 대비하다); 파생어: preparation (준비)
+EN0067,기초,동사,promise,약속하다,I promise to return your book by Friday afternoon. (금요일 오후까지 네 책을 꼭 돌려주겠다고 약속할게.),"keep a promise (약속을 지키다), break a promise (약속을 어기다)"
+EN0068,기초,동사,pull,"당기다, 끌다",Pull the handle gently to open the front door. (현관문을 열려면 손잡이를 부드럽게 당기세요.),반의어: push (밀다); 문 표지판에서 가장 자주 보는 짝
+EN0069,기초,동사,push,"밀다, 누르다",Push the green button to call the elevator. (엘리베이터를 부르려면 초록색 버튼을 누르세요.),반의어: pull (당기다); push a cart (카트를 밀다)
+EN0070,기초,동사,put,"놓다, 두다",Please put your wet shoes on the mat by the door. (젖은 신발은 문 옆 매트 위에 놓아 줘.),"불규칙 변화: put-put-put; put on (입다), put away (치우다)"
+EN0071,기초,동사,reach,"도달하다, 손이 닿다",Can you reach the salt jar on the top shelf? (맨 위 선반에 있는 소금 병에 손이 닿니?),타동사로 전치사 없이 바로 장소를 씀 (reach the station)
+EN0072,기초,동사,read,읽다,My father likes to read the newspaper over morning coffee. (아버지는 아침 커피를 마시며 신문 읽는 것을 좋아하신다.),철자는 같지만 발음 변화: /riːd/ - /red/ - /red/
+EN0073,기초,동사,remember,기억하다,I still remember the warm smell of my grandmother's kitchen. (나는 아직도 할머니 부엌의 따뜻한 냄새를 기억한다.),remember to do (할 일을 기억하다) vs remember -ing (했던 일을 기억하다)
+EN0074,기초,동사,rest,"쉬다, 휴식하다","You look tired, so sit down and rest for a while. (피곤해 보이니 앉아서 잠시 쉬어.)",take a rest (휴식을 취하다); the rest (나머지)
+EN0075,기초,동사,return,"돌아오다, 돌려주다",I have to return these library books before Tuesday. (화요일 전까지 이 도서관 책들을 반납해야 한다.),return back처럼 back을 중복해서 쓰지 않도록 주의
+EN0076,기초,동사,ride,타다 (자전거·말·버스 등),She loves to ride her bicycle along the river path. (그녀는 강변 길을 따라 자전거 타는 것을 좋아한다.),불규칙 변화: ride-rode-ridden; give someone a ride (차로 태워주다)
+EN0077,기초,동사,run,"달리다, 운영하다",I try to run in the park for twenty minutes every morning. (나는 매일 아침 공원에서 20분씩 달리려고 노력한다.),불규칙 변화: run-ran-run; run out of (~이 다 떨어지다)
+EN0078,기초,동사,save,"아끼다, 저축하다, 구하다",Turning off unused lights helps save electricity at home. (쓰지 않는 불을 끄면 집에서 전기를 아끼는 데 도움이 된다.),"save money (돈을 모으다), save time (시간을 절약하다)"
+EN0079,기초,동사,say,말하다,Always remember to say thank you to the bus driver. (버스 기사님께 항상 감사하다고 말하는 것을 잊지 마.),불규칙 변화: say-said-said; say + 말할 내용 (뒤에 바로 사람을 쓰지 않음)
+EN0080,기초,동사,see,"보다, 만나다, 이해하다",We can see the snowy peaks clearly from our balcony. (발코니에서 눈 덮인 산봉우리들이 선명하게 보인다.),불규칙 변화: see-saw-seen; see off (배웅하다)
+EN0081,기초,동사,sell,"팔다, 판매하다",That little corner shop sells fresh flowers every morning. (저 작은 모퉁이 가게는 매일 아침 신선한 꽃을 판다.),불규칙 변화: sell-sold-sold; sell out (매진되다)
+EN0082,기초,동사,send,"보내다, 발송하다",I will send you a postcard as soon as we reach the island. (섬에 도착하자마자 너에게 엽서를 보낼게.),불규칙 변화: send-sent-sent; send a message (메시지를 보내다)
+EN0083,기초,동사,set,"놓다, 맞추다, (해가) 지다",Do not forget to set your alarm clock for six thirty. (알람 시계를 6시 30분에 맞추는 것을 잊지 마.),불규칙 변화: set-set-set; set the table (식탁을 차리다)
+EN0084,기초,동사,share,"나누다, 함께 쓰다",Let us share this big bowl of popcorn during the movie. (영화 보는 동안 이 큰 팝콘 한 그릇을 나눠 먹자.),share A with B (A를 B와 나누다)
+EN0085,기초,동사,show,"보여주다, 안내하다",Please show me the photos from your summer vacation. (여름휴가 때 찍은 사진들을 보여 줘.),불규칙 변화: show-showed-shown; show up (나타나다)
+EN0086,기초,동사,sit,앉다,Come in and sit by the warm fireplace for a bit. (들어와서 따뜻한 벽난로 옆에 잠시 앉아.),불규칙 변화: sit-sat-sat; 반의어: stand (서다)
+EN0087,기초,동사,sleep,"자다, 수면을 취하다",Our cat likes to sleep in the sunny spot on the rug. (우리 고양이는 양탄자의 햇볕 드는 자리에서 자는 것을 좋아한다.),불규칙 변화: sleep-slept-slept; 파생어: sleepy (졸린)
+EN0088,기초,동사,smile,"미소 짓다, 웃다",She always smiles warmly when she greets our neighbors. (그녀는 이웃들에게 인사할 때 항상 따뜻하게 미소 짓는다.),smile at (~을 향해 미소 짓다); 명사로도 쓰임
+EN0089,기초,동사,speak,"말하다, (언어를) 구사하다",He can speak both Korean and English very comfortably. (그는 한국어와 영어를 모두 아주 편하게 말할 수 있다.),불규칙 변화: speak-spoke-spoken; 언어 앞에는 speak를 사용
+EN0090,기초,동사,spend,"(시간·돈을) 쓰다, 보내다",We love to spend quiet weekends visiting our grandparents. (우리는 조부모님 댁을 방문하며 조용한 주말을 보내는 것을 좋아한다.),불규칙 변화: spend-spent-spent; spend + 시간/돈 + -ing
+EN0091,기초,동사,start,"시작하다, 출발하다",The cooking class will start right after lunch at two. (요리 수업은 점심 직후 2시에 시작할 것이다.),start + to부정사 / 동명사 둘 다 가능; 반의어: stop / finish
+EN0092,기초,동사,stay,"머무르다, ~한 상태로 있다",Let us stay indoors until the heavy rain stops. (폭우가 그칠 때까지 실내에 머무르자.),"stay up late (늦게까지 깨어 있다), stay healthy (건강을 유지하다)"
+EN0093,기초,동사,stop,"멈추다, 그만두다",Every car must stop when the traffic light turns red. (신호등이 빨간불로 바뀌면 모든 차는 멈춰야 한다.),stop -ing (~하는 것을 멈추다) vs stop to do (~하기 위해 멈추다)
+EN0094,기초,동사,study,"공부하다, 연구하다",She goes to the neighborhood library to study every afternoon. (그녀는 매일 오후 공부하러 동네 도서관에 간다.),과거형 studied; learn(배우다)보다 '노력해 공부하다'의 의미가 강함
+EN0095,기초,동사,take,"가져가다, (시간이) 걸리다, 타다",It takes about fifteen minutes to walk to the park. (공원까지 걸어가는 데 약 15분 걸린다.),"불규칙 변화: take-took-taken; take a shower, take a bus, take a photo"
+EN0096,기초,동사,talk,"이야기하다, 대화하다",My best friend and I can talk for hours over coffee. (절친과 나는 커피를 마시며 몇 시간이고 이야기할 수 있다.),"talk to/with (~와 이야기하다), talk about (~에 대해 이야기하다)"
+EN0097,기초,동사,teach,가르치다,My older brother promised to teach me how to swim. (오빠가 나에게 수영하는 법을 가르쳐 주기로 약속했다.),불규칙 변화: teach-taught-taught; 파생어: teacher (선생님)
+EN0098,기초,동사,tell,"말해주다, 알리다",My grandfather used to tell wonderful stories before bedtime. (할아버지는 잠들기 전에 멋진 이야기를 들려주시곤 했다.),불규칙 변화: tell-told-told; tell + 사람 + 내용 구조로 사용
+EN0099,기초,동사,thank,"감사하다, 고마워하다",I called my aunt to thank her for the birthday scarf. (생일 목도리에 감사 인사를 하려고 이모에게 전화했다.),thank + 사람 + for + 이유; 파생어: thankful (감사하는)
+EN0100,기초,동사,think,생각하다,I think this blue sweater looks great on you. (이 파란색 스웨터가 너에게 아주 잘 어울린다고 생각해.),불규칙 변화: think-thought-thought; think of / about (~을 생각하다)
+EN0101,기초,동사,throw,"던지다, 버리다",Throw the ball gently so the puppy can catch it. (강아지가 잡을 수 있게 공을 살살 던져 줘.),불규칙 변화: throw-threw-thrown; throw away (버리다)
+EN0102,기초,동사,touch,"만지다, 닿다",Do not touch the hot pot without wearing kitchen gloves. (주방 장갑을 끼지 않고 뜨거운 냄비를 만지지 마.),keep in touch (계속 연락하고 지내다)
+EN0103,기초,동사,travel,"여행하다, 이동하다",They hope to travel across the country by train next spring. (그들은 내년 봄에 기차로 전국을 여행하고 싶어 한다.),파생어: traveler (여행자); 명사로는 보통 불가산 명사
+EN0104,기초,동사,try,"시도하다, 노력하다, (음식을) 맛보다",You should try the homemade apple pie at this cafe. (이 카페의 수제 애플파이를 꼭 먹어 봐야 해.),"try on (옷을 입어보다), try to do (~하려고 노력하다)"
+EN0105,기초,동사,turn,"돌다, 돌리다, 변하다",Turn left at the bakery and walk two blocks straight. (빵집에서 왼쪽으로 돌아 두 블록 곧장 걸어가세요.),"turn on/off (켜다/끄다), turn up/down (볼륨을 높이다/낮추다)"
+EN0106,기초,동사,understand,"이해하다, 알아듣다",Could you speak slowly so I can understand every word? (내가 모든 단어를 알아들을 수 있게 천천히 말해 줄래?),불규칙 변화: understand-understood-understood
+EN0107,기초,동사,use,"사용하다, 쓰다",I always use a reusable bag when I shop at the market. (나는 시장에서 장을 볼 때 항상 재사용 가방을 사용한다.),"파생어: useful (유용한), useless (쓸모없는); 동사 발음 /juːz/"
+EN0108,기초,동사,visit,"방문하다, 놀러 가다",We usually visit our relatives in the countryside on holidays. (우리는 명절에 보통 시골에 계신 친척들을 방문한다.),타동사로 전치사 to 없이 바로 대상 사용 (visit my aunt)
+EN0109,기초,동사,wait,기다리다,Please wait for me outside the bookstore for five minutes. (서점 밖에서 5분만 나를 기다려 줘.),wait for + 대상 (~을 기다리다); 파생어: waiter (웨이터)
+EN0110,기초,동사,wake,"깨다, 깨우다",The singing birds outside my window wake me up every morning. (창밖의 지저귀는 새소리가 매일 아침 나를 깨운다.),불규칙 변화: wake-woke-woken; wake up (잠에서 깨다)
+EN0111,기초,동사,walk,"걷다, 산책하다",I prefer to walk to school when the morning air is crisp. (나는 아침 공기가 상쾌할 때 학교까지 걸어가는 것을 더 좋아한다.),"walk the dog (개를 산책시키다), take a walk (산책하다)"
+EN0112,기초,동사,want,"원하다, ~하고 싶다",Do you want a glass of cold orange juice with breakfast? (아침 식사와 함께 시원한 오렌지 주스 한 잔 마실래?),want to do (~하고 싶다); 공손한 표현은 would like to
+EN0113,기초,동사,wash,"씻다, 세탁하다",Remember to wash your hands with soap before eating. (밥 먹기 전에 비누로 손을 씻는 것을 잊지 마.),"wash the dishes (설거지하다), do the washing (빨래하다)"
+EN0114,기초,동사,watch,"지켜보다, 시청하다",Our whole family loves to watch a cozy movie on Friday nights. (우리 가족 모두는 금요일 밤에 따뜻한 영화를 보는 것을 좋아한다.),"움직이는 대상(TV, 경기 등)을 주시할 때 사용; 명사로는 '손목시계'"
+EN0115,기초,동사,wear,"입다, 쓰다, 신다",You should wear a thick scarf because the wind is cold. (바람이 차가우니 두꺼운 목도리를 둘러야 해.),불규칙 변화: wear-wore-worn; put on(입는 동작) vs wear(입고 있는 상태)
+EN0116,기초,동사,win,"이기다, 우승하다, 얻다",Our local basketball team worked hard to win the final match. (우리 지역 농구팀은 결승전에서 이기기 위해 열심히 노력했다.),불규칙 변화: win-won-won; 반의어: lose (지다)
+EN0117,기초,동사,wish,"바라다, 기원하다",We wish you a safe trip and a wonderful summer holiday. (당신이 안전한 여행과 멋진 여름휴가를 보내기를 바랍니다.),wish you a happy birthday (생일 축하를 기원하다)
+EN0118,기초,동사,work,"일하다, 작동하다","The toaster stopped working, so we had cereal instead. (토스터가 작동을 멈춰서 대신 시리얼을 먹었다.)","work out (운동하다, 잘 풀리다); 불가산 명사로 '일, 작업'"
+EN0119,기초,동사,worry,"걱정하다, 염려하다",Please do not worry about the small stain on the tablecloth. (식탁보에 묻은 작은 얼룩 때문에 걱정하지 마.),worry about (~을 걱정하다); 형용사: worried (걱정하는)
+EN0120,기초,동사,write,"쓰다, 적다",I always write a short shopping list before heading to the store. (나는 가게에 가기 전에 항상 짧은 장보기 목록을 적는다.),불규칙 변화: write-wrote-written; write down (적어 두다)
+EN0121,기초,명사,family,가족,My whole family gathers at our grandparents' house for holidays. (우리 온 가족은 명절마다 조부모님 댁에 모인다.),"family member (가족 구성원), immediate family (직계 가족)"
+EN0122,기초,명사,mother,어머니,My mother makes the warmest seaweed soup on my birthday. (어머니는 내 생일마다 가장 따뜻한 미역국을 끓여 주신다.),일상 구어체: mom / mommy; 모국어는 mother tongue
+EN0123,기초,명사,father,아버지,Her father taught her how to ride a bike in the park. (그녀의 아버지는 공원에서 그녀에게 자전거 타는 법을 가르쳐 주셨다.),일상 구어체: dad / daddy; 시아버지·장인은 father-in-law
+EN0124,기초,명사,parent,부모 (한 분),Every parent wants their child to grow up happy and healthy. (모든 부모는 자녀가 행복하고 건강하게 자라기를 바란다.),양부모 모두를 말할 때는 복수형 parents를 사용
+EN0125,기초,명사,child,"어린이, 아이, 자녀",The young child held a bright red balloon tightly. (그 어린아이는 선명한 빨간 풍선을 꼭 쥐고 있었다.),불규칙 복수형: children; 파생어: childhood (어린 시절)
+EN0126,기초,명사,son,아들,Their son just started elementary school this March. (그들의 아들은 이번 3월에 막 초등학교에 입학했다.),sun(태양)과 발음이 동일(/sʌn/); 사위는 son-in-law
+EN0127,기초,명사,daughter,딸,She braided her daughter's hair before walking to school. (그녀는 학교에 걸어가기 전에 딸의 머리를 땋아 주었다.),발음 주의: /ˈdɔːtər/ (gh는 묵음); 며느리는 daughter-in-law
+EN0128,기초,명사,brother,"형, 오빠, 남동생",My younger brother always borrows my headphones without asking. (내 남동생은 항상 묻지도 않고 내 헤드폰을 빌려 간다.),"형/오빠는 older brother, 남동생은 younger brother"
+EN0129,기초,명사,sister,"누나, 언니, 여동생",My older sister baked a chocolate cake for our parents' anniversary. (우리 언니는 부모님 결혼기념일을 위해 초콜릿 케이크를 구웠다.),"언니/누나는 older sister, 여동생은 younger sister"
+EN0130,기초,명사,baby,아기,Please speak softly because the baby just fell asleep. (아기가 막 잠들었으니 조용히 말해 줘.),복수형: babies; 아기 돌보는 사람은 babysitter
+EN0131,기초,명사,husband,남편,Her husband surprised her with fresh tulips on Friday evening. (그녀의 남편은 금요일 저녁에 신선한 튤립으로 그녀를 깜짝 놀라게 했다.),반의어: wife (아내); 부부는 husband and wife 또는 couple
+EN0132,기초,명사,wife,아내,He and his wife enjoy hiking together every Saturday morning. (그와 그의 아내는 매주 토요일 아침 함께 등산하는 것을 즐긴다.),복수형 주의: wives (f가 v로 변함)
+EN0133,기초,명사,friend,친구,A close friend came over to help me paint the living room. (친한 친구가 거실 페인트칠을 도와주러 놀러 왔다.),make friends with (~와 친구가 되다); 파생어: friendly (친절한)
+EN0134,기초,명사,neighbor,이웃,Our friendly neighbor brought over a basket of homegrown peaches. (친절한 이웃이 직접 키운 복숭아 한 바구니를 가져다주셨다.),"영국식 철자: neighbour; 파생어: neighborhood (동네, 이웃)"
+EN0135,기초,명사,guest,"손님, 투숙객",We prepared clean towels and extra blankets for our weekend guest. (우리는 주말 손님을 위해 깨끗한 수건과 여분 담요를 준비했다.),반의어: host (주인); Be my guest (편하게 하세요)
+EN0136,기초,명사,person,"사람, 개인",She is a warm and thoughtful person who listens well. (그녀는 이야기를 잘 들어주는 따뜻하고 사려 깊은 사람이다.),일반적인 복수형은 people; 파생어: personal (개인의)
+EN0137,기초,명사,house,"집, 주택 (건물)",Their brick house has a small wooden porch in the front. (그들의 벽돌집 앞에는 작은 나무 현관이 있다.),"house는 물리적 건물, home은 생활하고 안식을 얻는 가정의 뉘앙스"
+EN0138,기초,명사,home,"집, 가정, 고향",There is nothing better than coming home after a long trip. (긴 여행을 마치고 집에 돌아오는 것만큼 좋은 일은 없다.),"go home, come home처럼 부사로 쓰일 때는 전치사 to를 붙이지 않음"
+EN0139,기초,명사,room,"방, 공간, 여지",Sunlight streams into my room every morning through the sheer curtains. (매일 아침 얇은 커튼을 통해 내 방으로 햇살이 쏟아져 들어온다.),make room for (~을 위한 공간을 만들다); 불가산으로 '공간' 뜻도 있음
+EN0140,기초,명사,kitchen,"부엌, 주방",The sweet aroma of fresh cinnamon bread filled the whole kitchen. (갓 구운 시나몬 빵의 달콤한 향기가 부엌 전체에 가득 찼다.),"kitchen table (식탁), kitchen sink (주방 싱크대)"
+EN0141,기초,명사,bedroom,침실,I keep a small reading lamp right next to my bed in the bedroom. (나는 침실 침대 바로 옆에 작은 독서 등을 두고 있다.),bed + room 합성어; 안방은 master bedroom
+EN0142,기초,명사,bathroom,"욕실, 화장실","Excuse me, could you tell me where the bathroom is? (실례지만 화장실이 어디 있는지 알려 주실 수 있나요?)",미국에서는 공공장소 화장실을 restroom이라고도 자주 표현
+EN0143,기초,명사,floor,"바닥, 층",Our apartment is on the fifth floor facing the park. (우리 아파트는 공원이 보이는 5층에 있다.),"미국식 1층은 first floor, 영국식은 ground floor"
+EN0144,기초,명사,wall,"벽, 담",We hung three framed family photos on the living room wall. (우리는 거실 벽에 액자에 넣은 가족사진 세 장을 걸었다.),"wallpaper (벽지), wall clock (벽시계)"
+EN0145,기초,명사,door,"문, 출입구",Please lock the front door carefully before heading out. (외출하기 전에 현관문을 잘 잠가 줘.),"next door (옆집의), doorbell (초인종)"
+EN0146,기초,명사,window,창문,Let us open the window to let some fresh spring air inside. (신선한 봄 공기가 들어오도록 창문을 열자.),"window seat (창가 자리), window shopping (아이쇼핑)"
+EN0147,기초,명사,roof,지붕,Heavy winter snow piled up thickly on the cabin roof. (두꺼운 겨울 눈이 오두막 지붕 위에 수북이 쌓였다.),복수형은 roofs; rooftop (옥상)
+EN0148,기초,명사,garden,"정원, 텃밭",My parents spend Sunday mornings watering flowers in the garden. (부모님은 일요일 아침마다 정원에서 꽃에 물을 주며 보내신다.),"gardening (원예, 정원 가꾸기), botanical garden (식물원)"
+EN0149,기초,명사,table,"식탁, 탁자, 표",Everyone sat around the wooden table to share hot stew. (모두가 따뜻한 스튜를 나눠 먹으려고 나무 식탁에 둘러앉았다.),"set the table (상을 차리다), clear the table (상을 치우다)"
+EN0150,기초,명사,chair,의자,Pull up a chair and join us for a cup of tea. (의자를 끌어와 앉아서 우리와 차 한 잔 함께해.),"armchair (안락의자), rocking chair (흔들의자)"
+EN0151,기초,명사,desk,책상,I organized all my notebooks and pencils neatly on my desk. (나는 책상 위에 공책과 연필들을 모두 깔끔하게 정리했다.),"table은 식사·다용도 탁자, desk는 공부·업무용 책상"
+EN0152,기초,명사,bed,침대,"After a long hike, I climbed into bed and slept soundly. (긴 등산 후에 침대에 들어가 푹 잤다.)","go to bed (잠자리에 들다), make the bed (이불을 정돈하다)"
+EN0153,기초,명사,lamp,"램프, 전등, 스탠드",She switched on the desk lamp to read her novel at night. (그녀는 밤에 소설을 읽으려고 책상 스탠드를 켰다.),"street lamp (가로등), bedside lamp (침대 옆 조명)"
+EN0154,기초,명사,key,"열쇠, 비결",I always hang my house key on a hook beside the door. (나는 집 열쇠를 항상 문 옆 고리에 걸어 둔다.),key to (~의 열쇠/비결); car key (차 열쇠)
+EN0155,기초,명사,food,"음식, 식량",Trying local street food is my favorite part of any trip. (현지 길거리 음식을 맛보는 것은 어떤 여행에서든 내가 가장 좋아하는 부분이다.),"보통 불가산 명사; fast food (패스트푸드), seafood (해산물)"
+EN0156,기초,명사,meal,"식사, 한 끼",Eating three balanced meals a day keeps my energy steady. (하루에 균형 잡힌 세 끼를 챙겨 먹으면 활력이 일정하게 유지된다.),"가산 명사 (a light meal, three meals a day)"
+EN0157,기초,명사,breakfast,아침 식사,I usually have toasted bread and boiled eggs for breakfast. (나는 보통 아침 식사로 구운 빵과 삶은 달걀을 먹는다.),skip breakfast (아침을 거르다); 식사 이름 앞에는 보통 관사 생략
+EN0158,기초,명사,lunch,점심 식사,Let us grab some warm noodles for lunch near the park. (점심으로 공원 근처에서 따뜻한 국수를 먹자.),"lunchbox (도시락), lunchtime (점심시간)"
+EN0159,기초,명사,dinner,저녁 식사,What would you like to eat for dinner tonight? (오늘 밤 저녁 식사로 무엇을 먹고 싶니?),have dinner (저녁을 먹다); 가벼운 저녁은 supper라고도 함
+EN0160,기초,명사,snack,"간식, 가벼운 식사",I packed sliced apples and almonds as an afternoon snack. (나는 오후 간식으로 썬 사과와 아몬드를 챙겼다.),"midnight snack (야식), healthy snack (건강 간식)"
+EN0161,기초,명사,bread,빵,We bought a warm loaf of bread from the corner bakery. (우리는 모퉁이 빵집에서 따뜻한 식빵 한 덩어리를 샀다.),"불가산 명사: a slice of bread (빵 한 조각), a loaf of bread (빵 한 덩이)"
+EN0162,기초,명사,rice,"쌀, 밥",Steamed white rice goes well with almost every Korean side dish. (갓 지은 흰쌀밥은 거의 모든 한국 반찬과 잘 어울린다.),"불가산 명사: a bowl of rice (밥 한 공기), fried rice (볶음밥)"
+EN0163,기초,명사,soup,"국, 수프",A hot bowl of tomato soup warms you up quickly in winter. (뜨거운 토마토 수프 한 그릇은 겨울에 몸을 금세 녹여 준다.),영어에서는 수프를 보통 'eat soup' 또는 'have soup'으로 표현
+EN0164,기초,명사,salad,샐러드,"She tossed fresh lettuce, cucumbers, and olives into a crisp salad. (그녀는 신선한 상추, 오이, 올리브를 버무려 아삭한 샐러드를 만들었다.)","salad dressing (샐러드드레싱), fruit salad (과일 샐러드)"
+EN0165,기초,명사,meat,"고기, 육류",My brother is trying to eat less red meat and more vegetables. (내 남동생은 붉은 고기를 덜 먹고 채소를 더 먹으려고 노력 중이다.),meet(만나다)와 발음 동일(/miːt/); 불가산 명사
+EN0166,기초,명사,egg,"달걀, 알",Please check if we have enough eggs to bake pancakes. (팬케이크를 구울 만큼 달걀이 충분한지 확인해 줘.),"fried egg (달걀프라이), boiled egg (삶은 달걀), scrambled eggs (스크램블 에그)"
+EN0167,기초,명사,milk,우유,He poured cold milk over his bowl of crunchy cereal. (그는 바삭한 시리얼 그릇에 차가운 우유를 부었다.),"불가산 명사: a glass of milk (우유 한 잔), a carton of milk (우유 한 팩)"
+EN0168,기초,명사,cheese,치즈,Melted cheese makes grilled sandwiches taste extra rich. (녹인 치즈는 구운 샌드위치 맛을 한층 더 진하게 만든다.),불가산 명사: a slice of cheese (치즈 한 장)
+EN0169,기초,명사,fruit,과일,Eating seasonal fruit is a sweet way to stay refreshed. (제철 과일을 먹는 것은 상쾌함을 유지하는 달콤한 방법이다.),집합적 불가산 명사(fresh fruit); 여러 종류를 강조할 때 fruits 사용
+EN0170,기초,명사,apple,사과,She washed a crisp green apple and cut it into slices. (그녀는 아삭한 청사과를 씻어 조각으로 썰었다.),"apple pie (애플파이), apple juice (사과 주스)"
+EN0171,기초,명사,coffee,커피,The cozy smell of freshly brewed coffee greeted us at the cafe. (갓 내린 커피의 포근한 향기가 카페에서 우리를 반겼다.),"a cup of coffee (커피 한 잔), iced coffee (아이스 커피)"
+EN0172,기초,명사,tea,차 (음료),Would you prefer hot chamomile tea or iced lemon tea? (따뜻한 캐모마일 차와 아이스 레몬티 중 어느 것을 드시겠어요?),"green tea (녹차), black tea (홍차), teapot (찻주전자)"
+EN0173,기초,명사,sugar,설탕,I usually drink my morning tea without any sugar. (나는 보통 아침 차에 설탕을 전혀 넣지 않고 마신다.),불가산 명사: a spoonful of sugar (설탕 한 숟가락); 발음 /ˈʃʊɡər/
+EN0174,기초,명사,salt,소금,Add just a pinch of salt to bring out the soup's flavor. (국물 맛을 살리려면 소금을 딱 한 꼬집만 넣으세요.),파생어: salty (짠); salt and pepper (소금과 후추)
+EN0175,기초,명사,clothes,"옷, 의복",She folded the clean clothes and put them neatly in the closet. (그녀는 깨끗한 옷을 개어 옷장에 깔끔하게 넣었다.),항상 복수형으로 쓰며 복수 동사를 받음 (These clothes are clean)
+EN0176,기초,명사,shirt,"셔츠, 와이셔츠",He wore a crisp white cotton shirt to the family dinner. (그는 가족 저녁 모임에 단정한 흰색 면 셔츠를 입었다.),"T-shirt (티셔츠), long-sleeved shirt (긴팔 셔츠)"
+EN0177,기초,명사,pants,바지,These comfortable cotton pants are perfect for long flights. (이 편안한 면바지는 장거리 비행에 안성맞춤이다.),항상 복수형; 한 벌은 a pair of pants; 영국식 표현은 trousers
+EN0178,기초,명사,dress,"원피스, 드레스",She picked a light floral dress for the outdoor garden party. (그녀는 야외 정원 파티를 위해 가벼운 꽃무늬 원피스를 골랐다.),"동사 get dressed (옷을 입다), dress up (차려입다)"
+EN0179,기초,명사,coat,"코트, 외투",Do not leave without your wool coat because it is freezing outside. (밖이 몹시 추우니 모직 코트를 잊지 말고 챙겨 나가.),"raincoat (우비), overcoat (외투)"
+EN0180,기초,명사,jacket,"재킷, 겉옷",Bring a light jacket in case the evening breeze gets cool. (저녁 바람이 쌀쌀해질 수 있으니 가벼운 재킷을 챙겨 와.),coat보다 길이가 짧은 상의 겉옷; denim jacket (청재킷)
+EN0181,기초,명사,sweater,스웨터,My grandmother knitted a soft beige sweater for me last winter. (할머니는 지난겨울 나를 위해 부드러운 베이지색 스웨터를 떠 주셨다.),영국식 표현으로는 jumper라고도 함
+EN0182,기초,명사,hat,모자,Wear a wide sun hat when you spend the afternoon at the beach. (해변에서 오후를 보낼 때는 챙이 넓은 모자를 쓰세요.),"둘레에 챙이 있는 모자는 hat, 앞챙만 있는 야구모자는 cap"
+EN0183,기초,명사,shoe,"신발, 구두 (한 짝)",I found my other running shoe hiding behind the sofa. (소파 뒤에 숨어 있던 나머지 운동화 한 짝을 찾았다.),보통 복수형 shoes 사용; 한 켤레는 a pair of shoes
+EN0184,기초,명사,bag,"가방, 봉지",She packed a small cloth bag with snacks and water for the hike. (그녀는 등산을 위해 작은 천 가방에 간식과 물을 챙겼다.),"shopping bag (장바구니), backpack (배낭)"
+EN0185,기초,명사,wallet,지갑,Check your pockets to make sure you brought your wallet. (지갑을 챙겼는지 주머니를 확인해 봐.),"주로 접는 지갑은 wallet, 여성용 손가방·동전지갑은 purse"
+EN0186,기초,명사,umbrella,우산,We shared one big umbrella while walking back from the station. (우리는 역에서 걸어 돌아오는 동안 큰 우산 하나를 함께 썼다.),"folding umbrella (접이식 우산), open/close an umbrella"
+EN0187,기초,명사,price,"가격, 값",The price of fresh strawberries drops every spring. (신선한 딸기 가격은 매년 봄마다 내려간다.),"price tag (가격표), half price (반값), reasonable price (합리적인 가격)"
+EN0188,기초,명사,money,"돈, 화폐",He saves a little money every week to buy a new bicycle. (그는 새 자전거를 사려고 매주 조금씩 돈을 모은다.),"불가산 명사 (much money, a lot of money; moneys 불가)"
+EN0189,기초,명사,body,"몸, 신체",Gentle stretching every morning keeps your whole body flexible. (매일 아침 가벼운 스트레칭을 하면 온몸이 유연하게 유지된다.),"body temperature (체온), full-body workout (전신 운동)"
+EN0190,기초,명사,head,머리,She nodded her head happily when we suggested going for ice cream. (우리가 아이스크림을 먹으러 가자고 제안하자 그녀는 기쁘게 고개를 끄덕였다.),"headache (두통), shake one's head (고개를 젓다)"
+EN0191,기초,명사,face,"얼굴, 표정",Splashing cold water on my face helps me wake up quickly. (얼굴에 찬물을 끼얹으면 잠이 금방 깬다.),face to face (직접 대면하여); 동사로 '직면하다' 뜻도 있음
+EN0192,기초,명사,eye,눈 (시각 기관),Rest your eyes every hour by looking out at distant trees. (매시간 먼 나무를 바라보며 눈을 쉬게 해 주세요.),"keep an eye on (~을 지켜보다), eye contact (눈맞춤)"
+EN0193,기초,명사,ear,귀,Our puppy always lifts one ear whenever he hears the doorbell. (우리 강아지는 초인종 소리가 들릴 때마다 항상 한쪽 귀를 쫑긋 세운다.),"earphones (이어폰), earring (귀걸이)"
+EN0194,기초,명사,nose,코,My nose gets red quickly when I walk in the freezing wind. (차가운 바람 속을 걸으면 내 코는 금방 빨개진다.),"runny nose (콧물), blow one's nose (코를 풀다)"
+EN0195,기초,명사,mouth,입,Remember to cover your mouth with a tissue when you cough. (기침할 때는 휴지로 입을 가리는 것을 잊지 마세요.),"mouthwash (구강청결제), open wide (입을 크게 벌리다)"
+EN0196,기초,명사,tooth,"이, 치아",My dentist reminded me to brush every tooth gently for two minutes. (치과 의사 선생님은 모든 치아를 2분 동안 부드럽게 닦으라고 상기시켜 주셨다.),"불규칙 복수형: teeth; toothbrush (칫솔), toothpaste (치약)"
+EN0197,기초,명사,hair,"머리카락, 털",She decided to cut her long hair short for the hot summer. (그녀는 더운 여름을 맞아 긴 머리를 짧게 자르기로 했다.),"머리 전체를 말할 때는 불가산(her hair is long), 한 가닥은 a hair"
+EN0198,기초,명사,hand,손,Could you give me a hand lifting this heavy box onto the shelf? (이 무거운 상자를 선반에 올리는 것 좀 도와줄래?),"give a hand (도와주다), handmade (수제의)"
+EN0199,기초,명사,arm,팔,He carried the sleeping toddler safely in his arms. (그는 잠든 아기를 팔에 안전하게 안고 옮겼다.),"arm in arm (팔짱을 끼고), armrest (팔걸이)"
+EN0200,기초,명사,leg,다리,My legs felt sore after climbing three hundred stone steps. (돌계단 300개를 오르고 나니 다리가 뻐근했다.),stretch one's legs (다리를 쭉 펴다/잠시 걷다)
+EN0201,기초,명사,foot,발,Walking barefoot on soft beach sand feels wonderful. (부드러운 해변 모래 위를 맨발로 걷는 느낌은 정말 좋다.),불규칙 복수형: feet; on foot (걸어서)
+EN0202,기초,명사,heart,"심장, 마음",My heart beat faster right before I stepped onto the stage. (무대에 오르기 직전에 내 심장이 더 빠르게 뛰었다.),"by heart (암기하여), kind-hearted (마음씨 따뜻한)"
+EN0203,기초,명사,time,"시간, 때, 횟수",We had a wonderful time picking apples at the country farm. (우리는 시골 농장에서 사과를 따며 멋진 시간을 보냈다.),"on time (정각에), in time (제시간에 늦지 않게)"
+EN0204,기초,명사,minute,"분 (시간 단위), 잠깐",Wait just one minute while I tie my shoelaces. (신발 끈을 묶는 동안 딱 1분만 기다려 줘.),wait a minute (잠깐만); 형용사 '미세한'은 발음이 /maɪˈnjuːt/
+EN0205,기초,명사,hour,시간 (60분),It takes roughly an hour to drive from our town to the coast. (우리 마을에서 해안까지 차로 대략 한 시간이 걸린다.),h가 묵음이므로 부정관사 an 사용 (an hour); rush hour (출퇴근 혼잡 시간)
+EN0206,기초,명사,day,"하루, 낮, 날",Today is a bright and breezy day for flying kites. (오늘은 연을 날리기에 맑고 산들바람이 부는 날이다.),"every day (매일), day off (쉬는 날), daytime (낮 시간)"
+EN0207,기초,명사,week,"주, 일주일",I go swimming twice a week at the neighborhood sports center. (나는 일주일에 두 번 동네 스포츠센터에 수영하러 간다.),weak(약한)과 발음 동일(/wiːk/); weekday (평일)
+EN0208,기초,명사,month,"달, 월, 한 달",October is my favorite month because the autumn leaves turn golden. (단풍이 황금빛으로 물드는 10월은 내가 가장 좋아하는 달이다.),"monthly (매달의), once a month (한 달에 한 번)"
+EN0209,기초,명사,year,"해, 년, 일 년",Our neighborhood holds a lantern festival every year in May. (우리 동네는 매년 5월에 등불 축제를 연다.),"all year round (일 년 내내), New Year's Day (설날/신정)"
+EN0210,기초,명사,morning,"아침, 오전",I like to drink a glass of warm water first thing in the morning. (나는 아침에 일어나자마자 따뜻한 물 한 잔 마시는 것을 좋아한다.),"in the morning (아침에), morning person (아침형 인간)"
+EN0211,기초,명사,afternoon,오후,Let us meet at the sunny cafe this afternoon around three. (오늘 오후 3시쯤 햇볕 잘 드는 카페에서 만나자.),"in the afternoon (오후에), afternoon tea (오후 티타임)"
+EN0212,기초,명사,evening,"저녁, 밤",The sky turned soft pink as we walked home in the evening. (저녁에 집으로 걸어오는 동안 하늘이 은은한 분홍빛으로 물들었다.),in the evening (저녁에); 보통 해 질 녘부터 취침 전까지를 가리킴
+EN0213,기초,명사,night,"밤, 야간",Countless stars sparkled brightly in the clear mountain night. (맑은 산속 밤하늘에 수많은 별이 밝게 반짝였다.),"at night (밤에), tonight (오늘 밤), overnight (하룻밤 동안)"
+EN0214,기초,명사,weekend,주말,Do you have any fun plans for the coming weekend? (다가오는 주말에 재미있는 계획이 있니?),"미국식 on the weekend, 영국식 at the weekend; 반의어: weekday"
+EN0215,기초,명사,weather,"날씨, 기상",Check the weather before deciding whether to hike tomorrow. (내일 등산할지 결정하기 전에 날씨를 확인해 봐.),"불가산 명사 (good weather, bad weather; a weather 불가)"
+EN0216,기초,명사,sun,"해, 태양, 햇빛",The morning sun slowly warmed up the chilly wooden deck. (아침 해가 서늘한 나무 데크를 천천히 데워 주었다.),유일무이하므로 보통 the sun으로 표현; 파생어: sunny (화창한)
+EN0217,기초,명사,moon,달,A bright full moon rose quietly behind the pine trees. (밝은 보름달이 소나무 뒤로 조용히 떠올랐다.),"full moon (보름달), moonlight (달빛)"
+EN0218,기초,명사,star,"별, 인기인",We lay on a picnic blanket and watched the shooting stars. (우리는 돗자리에 누워 떨어지는 별똥별을 바라보았다.),"starry sky (별이 총총한 하늘), five-star hotel (5성급 호텔)"
+EN0219,기초,명사,sky,하늘,Not a single cloud appeared in the deep blue autumn sky. (짙푸른 가을 하늘에 구름 한 점 보이지 않았다.),"in the sky (하늘에), clear sky (맑은 하늘)"
+EN0220,기초,명사,cloud,구름,Fluffy white clouds drifted slowly across the green valley. (폭신한 흰 구름들이 푸른 계곡 위로 천천히 흘러갔다.),파생어: cloudy (흐린); dark clouds (먹구름)
+EN0221,기초,명사,rain,비,A gentle spring rain washed the dust off the sidewalk. (부드러운 봄비가 인도의 먼지를 씻어 내렸다.),"heavy rain (폭우), rainbow (무지개), rainy (비 오는)"
+EN0222,기초,명사,snow,눈 (강설),The children cheered when fresh snow covered the playground. (새하얀 눈이 운동장을 덮자 아이들이 환호했다.),"snowman (눈사람), snowflake (눈송이), snowy (눈 내리는)"
+EN0223,기초,명사,wind,바람,A cool sea wind blew gently through our open car windows. (시원한 바닷바람이 열린 차창 사이로 부드럽게 불어 들어왔다.),명사 발음 /wɪnd/; 파생어: windy (바람이 많이 부는)
+EN0224,기초,명사,water,물,Always carry a bottle of clean water when hiking in summer. (여름에 등산할 때는 항상 깨끗한 물 한 병을 챙겨 다니세요.),불가산 명사: a glass of water; 동사로 '물을 주다' 뜻도 있음
+EN0225,기초,명사,mountain,산,We woke up at dawn to watch the sunrise from the mountain top. (우리는 산 정상에서 일출을 보려고 새벽에 일어났다.),"mountain climbing (등산), mountain trail (등산로)"
+EN0226,기초,명사,river,강,Many cyclists enjoy riding along the smooth river trail on weekends. (많은 자전거 이용자들이 주말에 평탄한 강변 자전거길을 달리는 것을 즐긴다.),"riverbank (강둑), riverside (강가)"
+EN0227,기초,명사,sea,바다,The calm blue sea sparkled beautifully under the noon sun. (잔잔한 푸른 바다가 한낮의 태양 아래 아름답게 반짝였다.),"seaside (바닷가), seafood (해산물); 대양은 ocean"
+EN0228,기초,명사,tree,나무,We rested in the cool shade beneath a tall maple tree. (우리는 키 큰 단풍나무 아래 시원한 그늘에서 쉬었다.),"plant a tree (나무를 심다), pine tree (소나무)"
+EN0229,기초,명사,animal,동물,Every animal at the shelter needs gentle care and love. (보호소의 모든 동물에게는 따뜻한 보살핌과 사랑이 필요하다.),"wild animal (야생 동물), pet (반려동물)"
+EN0230,기초,명사,dog,"개, 강아지",Our dog wags his tail happily every time he sees his leash. (우리 개는 산책 줄을 볼 때마다 기쁘게 꼬리를 흔든다.),어린 강아지는 puppy; walk the dog (개를 산책시키다)
+EN0231,기초,명사,cat,고양이,A sleepy orange cat curled up quietly on the warm windowsill. (졸린 주황색 고양이가 따뜻한 창틀 위에 조용히 몸을 웅크렸다.),새끼 고양이는 kitten; cat nap (짧은 낮잠)
+EN0232,기초,명사,bird,새,A small blue bird built a neat nest in our backyard tree. (작은 파란 새가 우리 뒷마당 나무에 깔끔한 둥지를 지었다.),"early bird (일찍 일어나는 사람), birdwatching (탐조)"
+EN0233,기초,명사,fish,"물고기, 생선",Colorful little fish swam peacefully around the clear pond. (알록달록한 작은 물고기들이 맑은 연못 주위를 평화롭게 헤엄쳤다.),"단수와 복수 형태가 같음(one fish, three fish); go fishing (낚시하러 가다)"
+EN0234,기초,명사,horse,말 (동물),The brown horse trotted smoothly across the sunny green pasture. (갈색 말이 햇볕이 드는 푸른 목초지를 부드럽게 달려갔다.),"horseback riding (승마), dark horse (뜻밖의 강자)"
+EN0235,기초,명사,rabbit,토끼,A white rabbit hopped quietly into the vegetable garden. (하얀 토끼 한 마리가 텃밭으로 조용히 깡충 뛰어 들어왔다.),어린 토끼나 애칭은 bunny
+EN0236,기초,명사,bear,곰,We saw a huge brown bear catching salmon at the wildlife park. (우리는 야생동물 공원에서 커다란 갈색 곰이 연어를 잡는 것을 보았다.),"polar bear (북극곰), teddy bear (곰 인형); 동사로 '견디다' 뜻도 있음"
+EN0237,기초,명사,city,도시,Public buses make it easy to explore every corner of this city. (시내버스가 있어서 이 도시 구석구석을 둘러보기 쉽다.),"복수형: cities; city hall (시청), downtown (시내 중심가)"
+EN0238,기초,명사,street,"거리, 도로",Small cafes and bookstores line both sides of this quiet street. (작은 카페와 서점들이 이 조용한 거리 양쪽에 늘어서 있다.),"across the street (길 건너편에), street market (노천 시장)"
+EN0239,기초,명사,park,공원,Families spread picnic mats on the grass at the neighborhood park. (가족들이 동네 공원 잔디밭에 소풍 돗자리를 폈다.),national park (국립공원); 동사로 '주차하다' 뜻도 있음
+EN0240,기초,명사,school,학교,My niece walks to school with her friends every weekday morning. (내 조카는 평일 아침마다 친구들과 함께 학교에 걸어간다.),"go to school (등교하다), elementary school (초등학교)"
+EN0241,기초,명사,library,도서관,You can borrow up to five storybooks from our local library. (우리 동네 도서관에서는 이야기책을 최대 5권까지 빌릴 수 있다.),bookstore(서점)와 혼동 주의; librarian (사서)
+EN0242,기초,명사,hospital,병원,The new community hospital is only ten minutes away by bus. (새 지역 병원은 버스로 겨우 10분 거리에 있다.),작은 동네 의원은 clinic; in the hospital (입원 중인)
+EN0243,기초,명사,hotel,호텔,We booked a quiet hotel room overlooking the harbor. (우리는 항구가 내려다보이는 조용한 호텔 방을 예약했다.),"check in (체크인하다), check out (체크아웃하다)"
+EN0244,기초,명사,station,"역, 정거장",Let us meet near exit three of the main subway station. (중앙 지하철역 3번 출구 근처에서 만나자.),"train station (기차역), bus station (버스 터미널), gas station (주유소)"
+EN0245,기초,명사,airport,공항,We left early so we would reach the airport two hours before boarding. (탑승 두 시간 전에 공항에 도착하려고 우리는 일찍 출발했다.),"airport shuttle (공항 셔틀버스), departure gate (출발 게이트)"
+EN0246,기초,명사,restaurant,"식당, 레스토랑",That cozy Italian restaurant makes handmade pasta every day. (저 아늑한 이탈리안 식당은 매일 수제 파스타를 만든다.),발음 주의: /ˈrestərɑːnt/; make a reservation (예약하다)
+EN0247,기초,명사,car,"자동차, 승용차",Please buckle your seatbelt as soon as you get in the car. (차에 타자마자 안전벨트를 매 주세요.),"by car (차로), car wash (세차), parking lot (주차장)"
+EN0248,기초,명사,bus,버스,The green neighborhood bus comes every eight minutes on weekdays. (초록색 마을버스는 평일에 8분마다 온다.),"bus stop (버스 정류장), take a bus / by bus (버스를 타고)"
+EN0249,기초,명사,train,"기차, 열차",Riding the express train to Busan is both fast and comfortable. (부산행 고속열차를 타는 것은 빠르고 편안하다.),"catch a train (기차를 타다), miss a train (기차를 놓치다)"
+EN0250,기초,명사,bicycle,자전거,He checked the tires on his bicycle before riding along the lake. (그는 호숫가를 달리기 전에 자전거 타이어를 점검했다.),일상 줄임말: bike; ride a bicycle (자전거를 타다)
+EN0251,기초,형용사,big,"큰, 커다란",Our family bought a big watermelon to share at the picnic. (우리 가족은 소풍에서 나눠 먹으려고 큰 수박을 하나 샀다.),반의어: small / little; 비교급 bigger (g 중복)
+EN0252,기초,형용사,small,"작은, 소규모의",There is a small bookstore hidden right beside the bakery. (빵집 바로 옆에 작은 서점이 숨어 있다.),반의어: big / large; tiny는 '아주 작은'
+EN0253,기초,형용사,long,"긴, 오랜",We took a long walk along the river after sunset. (우리는 해가 진 뒤 강변을 따라 길게 산책했다.),반의어: short; 명사형: length (길이)
+EN0254,기초,형용사,short,"짧은, 키가 작은",Let us take a short coffee break before we continue cleaning. (청소를 계속하기 전에 짧게 커피 한 잔 하며 쉬자.),"반의어: long (길이·시간), tall (키)"
+EN0255,기초,형용사,tall,"키가 큰, 높은",Two tall pine trees provide nice shade over our porch. (키 큰 소나무 두 그루가 현관 위에 기분 좋은 그늘을 만들어 준다.),사람·나무·건물처럼 폭보다 높이가 두드러질 때 주로 사용
+EN0256,기초,형용사,high,"높은, 고도의",Fluffy white clouds floated above the high mountain ridge. (폭신한 흰 구름이 높은 산등성이 위로 떠다녔다.),반의어: low; 명사형: height (높이)
+EN0257,기초,형용사,low,"낮은, 적은",Please keep the stove heat low while the soup simmers. (국이 은근히 끓는 동안 가스레인지 불을 낮게 유지해 주세요.),반의어: high; in a low voice (낮은 목소리로)
+EN0258,기초,형용사,wide,"넓은, 폭이 넓은",This neighborhood park has a wide walking path for strollers. (이 동네 공원에는 유모차가 지나가기 좋은 넓은 산책로가 있다.),"반의어: narrow (좁은); 명사형: width (폭, 너비)"
+EN0259,기초,형용사,narrow,"좁은, 폭이 좁은",We walked slowly down the narrow stone alley in the old village. (우리는 옛 마을의 좁은 돌담 골목을 천천히 걸어 내려갔다.),반의어: wide / broad; narrowly (가까스로)
+EN0260,기초,형용사,heavy,"무거운, (비·눈이) 많이 오는",My suitcase feels heavy because I packed too many winter sweaters. (겨울 스웨터를 너무 많이 챙겨서 여행 가방이 무겁게 느껴진다.),"반의어: light (가벼운); heavy rain (폭우), heavy traffic (극심한 교통체증)"
+EN0261,기초,형용사,light,"가벼운, 밝은, 연한",I prefer a light salad for lunch on warm summer days. (나는 더운 여름날 점심으로 가벼운 샐러드를 더 좋아한다.),반의어: heavy (무거운) / dark (어두운)
+EN0262,기초,형용사,fast,빠른,The airport express is a fast and convenient way to reach the city. (공항철도는 시내로 가는 빠르고 편리한 방법이다.),형용사와 부사 형태가 같음 (fastly라는 단어는 없음); 반의어: slow
+EN0263,기초,형용사,slow,"느린, 천천히 움직이는",Traffic is usually slow along the bridge during Friday evenings. (금요일 저녁에는 다리 위 교통이 보통 느리다.),반의어: fast / quick; slow down (속도를 줄이다)
+EN0264,기초,형용사,hard,"딱딱한, 어려운, 열심히 하는",Wait a few days because these pears are still too hard to eat. (이 배들은 아직 먹기엔 너무 딱딱하니 며칠 기다려.),반의어: soft (부드러운) / easy (쉬운)
+EN0265,기초,형용사,soft,"부드러운, 푹신한, 잔잔한",She wrapped herself in a soft cotton blanket on the couch. (그녀는 소파에서 부드러운 면 담요를 몸에 둘렀다.),반의어: hard / rough; soft voice (부드러운 목소리)
+EN0266,기초,형용사,round,"둥근, 원형의",We placed a round wooden mirror above the hallway dresser. (우리는 복도 서랍장 위에 둥근 나무 거울을 걸었다.),"round trip (왕복 여행), year-round (일 년 내내)"
+EN0267,기초,형용사,red,"빨간, 붉은",Ripe red strawberries look delicious in the market basket. (잘 익은 빨간 딸기들이 시장 바구니 안에서 먹음직스러워 보인다.),"red light (빨간 신호등), turn red (얼굴이 붉어지다)"
+EN0268,기초,형용사,blue,"파란, 푸른, 우울한",He wore a light blue linen shirt to the seaside brunch. (그는 바닷가 브런치 모임에 연한 파란색 린넨 셔츠를 입었다.),"feel blue (기분이 우울하다), sky blue (하늘색)"
+EN0269,기초,형용사,green,"초록색의, 푸른, 친환경의",Fresh green leaves started appearing on every tree along the street. (거리의 모든 나무에 싱그러운 초록 잎이 돋아나기 시작했다.),"green tea (녹차), green light (초록 신호등/허가)"
+EN0270,기초,형용사,yellow,"노란, 노란색의",Bright yellow wildflowers bloomed across the hillside in April. (4월에 화사한 노란 들꽃들이 언덕 가득 피어났다.),"yellow cab (노란 택시), egg yolk (달걀노른자)"
+EN0271,기초,형용사,white,"하얀, 흰색의",She bought a fresh pair of clean white sneakers for spring. (그녀는 봄을 맞아 깨끗한 흰색 운동화 한 켤레를 새로 샀다.),반의어: black; black and white (흑백의)
+EN0272,기초,형용사,black,"검은, 까만",My uncle drinks strong black coffee every morning without cream. (삼촌은 매일 아침 크림 없이 진한 블랙커피를 마신다.),반의어: white; pitch black (칠흑같이 어두운)
+EN0273,기초,형용사,happy,"행복한, 기쁜",Our dog looks so happy whenever we take him to the park. (우리 강아지는 공원에 데려갈 때마다 무척 행복해 보인다.),반의어: sad / unhappy; 파생어: happiness (행복)
+EN0274,기초,형용사,sad,"슬픈, 서운한",We felt a little sad saying goodbye at the train station. (우리는 기차역에서 작별 인사를 하며 조금 서운했다.),반의어: happy / glad; 파생어: sadness (슬픔)
+EN0275,기초,형용사,angry,"화난, 성난",Try to take a deep breath when you feel angry about something. (무언가 때문에 화가 날 때는 깊게 숨을 들이마셔 봐.),be angry with + 사람 / be angry about + 일; 명사형: anger
+EN0276,기초,형용사,tired,"피곤한, 지친","After gardening all afternoon, my parents were tired but pleased. (오후 내내 정원을 가꾼 뒤 부모님은 피곤했지만 뿌듯해하셨다.)","사람이 피곤함을 느낄 때는 tired, 피곤하게 만드는 일은 tiring"
+EN0277,기초,형용사,hungry,배고픈,I am always hungry right after my evening swimming lesson. (나는 저녁 수영 수업 직후에는 항상 배가 고프다.),명사형: hunger (배고픔); starving은 '몹시 배고픈'
+EN0278,기초,형용사,thirsty,"목마른, 갈증이 나는",Walking under the hot afternoon sun made us very thirsty. (뜨거운 오후 햇볕 아래 걸었더니 우리는 무척 목이 말랐다.),명사형: thirst (갈증); quench one's thirst (갈증을 해소하다)
+EN0279,기초,형용사,sick,"아픈, 병든, 속이 메스꺼운",She stayed home and drank warm ginger tea because she felt sick. (그녀는 몸이 아파서 집에 머무르며 따뜻한 생강차를 마셨다.),"get sick (병이 나다), carsick (차멀미하는), homesick (향수병 걸린)"
+EN0280,기초,형용사,healthy,"건강한, 건강에 좋은",Sleeping well and eating fresh vegetables are healthy daily habits. (충분히 자고 신선한 채소를 먹는 것은 건강한 일상 습관이다.),명사형: health (건강); 반의어: unhealthy
+EN0281,기초,형용사,kind,"친절한, 다정한",A kind stranger helped me carry my stroller up the subway stairs. (친절한 행인이 내가 지하철 계단 위로 유모차를 옮기는 것을 도와주었다.),반의어: unkind / mean; 명사로 '종류' 뜻도 자주 쓰임 (all kinds of)
+EN0282,기초,형용사,nice,"좋은, 멋진, 친절한",It was really nice to catch up with you over lunch today. (오늘 점심을 먹으며 오랜만에 근황을 나눠서 정말 좋았다.),일상에서 날씨·음식·사람 모두에 두루 쓰이는 긍정 형용사
+EN0283,기초,형용사,polite,"예의 바른, 공손한",The polite waiter brought extra napkins before we even asked. (예의 바른 직원은 우리가 부탁하기도 전에 여분 냅킨을 가져다주었다.),반의어: impolite / rude (무례한); 부사: politely
+EN0284,기초,형용사,brave,"용감한, 대담한",The little boy was very brave during his first visit to the dentist. (그 어린 소년은 생애 첫 치과 방문에서 아주 용감했다.),유의어: courageous; 명사형: bravery (용기)
+EN0285,기초,형용사,cute,"귀여운, 앙증맞은",Look at that cute kitten chasing a falling leaf on the lawn. (잔디밭에서 떨어지는 나뭇잎을 쫓는 저 귀여운 아기 고양이를 봐.),유의어: adorable (사랑스러운)
+EN0286,기초,형용사,pretty,"예쁜, 꽤",She picked a bunch of pretty daisies for the kitchen table. (그녀는 식탁에 놓으려고 예쁜 데이지 한 다발을 꺾었다.),"부사로 쓰이면 '꽤, 상당히' (pretty good, pretty cold)"
+EN0287,기초,형용사,beautiful,아름다운,We watched a beautiful golden sunset from the beach boardwalk. (우리는 해변 산책로에서 아름다운 황금빛 노을을 바라보았다.),명사형: beauty (아름다움); 부사: beautifully
+EN0288,기초,형용사,hot,"더운, 뜨거운, 매운",Be careful because the ceramic mug is still very hot. (도자기 머그잔이 아직 매우 뜨거우니 조심해.),반의어: cold; 비교급 hotter (t 중복)
+EN0289,기초,형용사,cold,"추운, 차가운",Let us have a glass of cold barley tea after walking home. (집에 걸어온 뒤에 시원한 보리차 한 잔 마시자.),반의어: hot / warm; 명사로 '감기' (catch a cold)
+EN0290,기초,형용사,warm,"따뜻한, 포근한",Freshly baked muffins smell wonderful while they are still warm. (갓 구운 머핀은 아직 따뜻할 때 향이 아주 좋다.),"반의어: cool; warm up (몸을 풀다, 음식을 데우다)"
+EN0291,기초,형용사,cool,"시원한, 서늘한, 멋진",A cool evening breeze came in as soon as we opened the balcony door. (발코니 문을 열자마자 서늘한 저녁 바람이 불어 들어왔다.),"반의어: warm; cool down (식히다, 진정하다)"
+EN0292,기초,형용사,dry,"마른, 건조한","Winter air indoors gets very dry, so we run a humidifier at night. (겨울철 실내 공기는 매우 건조해져서 밤에 가습기를 켠다.)",반의어: wet / humid; dry skin (건성 피부)
+EN0293,기초,형용사,wet,"젖은, 비가 오는",Leave your wet raincoat in the entryway so the floor stays dry. (바닥이 젖지 않게 젖은 우비는 현관에 두어라.),반의어: dry; get wet (비 등에 젖다)
+EN0294,기초,형용사,dirty,"더러운, 지저분한",Please put your dirty gym socks straight into the laundry basket. (더러운 운동 양말은 곧장 빨래 바구니에 넣어 줘.),"반의어: clean (깨끗한); 명사형: dirt (먼지, 흙)"
+EN0295,기초,형용사,bright,"밝은, 화창한, 선명한",Our living room stays bright all day because it faces south. (우리 거실은 남향이라 하루 종일 밝게 유지된다.),반의어: dark / dim; bright smile (환한 미소)
+EN0296,기초,형용사,dark,"어두운, 짙은",Bring a small flashlight if you walk along the park trail after dark. (어두워진 뒤 공원 산책로를 걸을 때는 작은 손전등을 챙기세요.),반의어: bright / light; dark chocolate (다크 초콜릿)
+EN0297,기초,형용사,loud,"소리가 큰, 시끄러운",Please turn down the television because the volume is too loud. (소리가 너무 크니 텔레비전 볼륨을 좀 줄여 줘.),반의어: quiet / soft; out loud (소리 내어)
+EN0298,기초,형용사,quiet,"조용한, 한적한",We found a quiet cafe with wooden tables to read for an hour. (우리는 한 시간 동안 책을 읽으려고 나무 테이블이 있는 조용한 카페를 찾았다.),quite(꽤)와 철자 혼동 주의; 반의어: noisy / loud
+EN0299,기초,형용사,sweet,"달콤한, 다정한",These autumn persimmons are naturally sweet and crunchy. (이 가을 단감은 자연스럽게 달콤하고 아삭하다.),반의어: bitter (쓴) / sour (신); sweet tooth (단것을 좋아하는 식성)
+EN0300,기초,형용사,sour,"신, 시큼한, (음식이) 상한",Add a spoonful of honey if the lemonade tastes too sour. (레모네이드가 너무 시면 꿀을 한 숟가락 넣어 봐.),sweet and sour (새콤달콤한); go sour (음식이 쉬다)
+EN0301,기초,형용사,spicy,"매운, 양념이 강한",She enjoys spicy rice cakes even though they make her sweat. (그녀는 땀이 나는데도 매운 떡볶이를 즐겨 먹는다.),명사형: spice (향신료); 반의어: mild (순한)
+EN0302,기초,형용사,salty,"짠, 소금기가 있는",Drinking water helps when you eat salty snacks like pretzels. (프레첼 같은 짠 간식을 먹을 때는 물을 마시는 것이 도움이 된다.),명사형: salt (소금); bland (싱거운)
+EN0303,기초,형용사,fresh,"신선한, 갓 만든, 상쾌한",Nothing beats the smell of fresh bread early in the morning. (이른 아침 갓 구운 빵 냄새를 이길 것은 아무것도 없다.),"fresh air (신선한 공기), fresh fruit (신선한 과일); 반의어: stale"
+EN0304,기초,형용사,new,"새로운, 새것의",A new neighborhood bakery opened just around the corner yesterday. (어제 바로 모퉁이 돌면 있는 곳에 새 동네 빵집이 문을 열었다.),반의어: old; brand-new (완전 새것의)
+EN0305,기초,형용사,old,"오래된, 낡은, 나이가 든",We donated our old storybooks to the community center. (우리는 오래된 동화책들을 주민센터에 기부했다.),"반의어: new (사물), young (사람)"
+EN0306,기초,형용사,young,"어린, 젊은","When I was young, I spent every summer swimming in the stream. (어렸을 때 나는 매년 여름 개울에서 수영하며 보냈다.)","반의어: old; 명사형: youth (청춘, 젊은 시절)"
+EN0307,기초,형용사,good,"좋은, 착한, 능숙한",Stretching before jogging is a good way to prevent ankle pain. (조깅 전에 스트레칭하는 것은 발목 통증을 예방하는 좋은 방법이다.),불규칙 비교 변화: good-better-best; be good at (~을 잘하다)
+EN0308,기초,형용사,bad,"나쁜, 안 좋은, 상한",The picnic was canceled because of the bad weather forecast. (나쁜 일기 예보 때문에 소풍이 취소되었다.),불규칙 비교 변화: bad-worse-worst; go bad (음식이 상하다)
+EN0309,기초,형용사,early,"이른, 초창기의",We caught an early train so we could reach the coast before noon. (우리는 정오 전에 해안에 도착하려고 이른 기차를 탔다.),반의어: late; 형용사와 부사로 모두 사용
+EN0310,기초,형용사,late,"늦은, 말기의","Sorry for being late, the bus got stuck in heavy rain. (늦어서 미안해, 버스가 폭우 때문에 막혔어.)",반의어: early / punctual; be late for (~에 늦다)
+EN0311,기초,형용사,easy,"쉬운, 편안한",This pancake recipe is so easy that even beginners can make it. (이 팬케이크 레시피는 아주 쉬워서 초보자도 만들 수 있다.),"반의어: difficult / hard; Take it easy (진정해, 무리하지 마)"
+EN0312,기초,형용사,difficult,"어려운, 힘든",Finding a parking spot near the beach is difficult in August. (8월에는 해변 근처에서 주차 자리를 찾기가 어렵다.),반의어: easy / simple; 명사형: difficulty (어려움)
+EN0313,기초,형용사,cheap,"싼, 저렴한",Local vegetables are fresh and cheap at the morning market. (아침 시장에서는 지역 채소가 신선하고 저렴하다.),반의어: expensive; inexpensive / affordable이 더 부드러운 표현
+EN0314,기초,형용사,expensive,비싼,Fresh cherries are usually quite expensive out of season. (제철이 아닐 때는 생체리가 보통 꽤 비싸다.),반의어: cheap / inexpensive; 명사형: expense (비용)
+EN0315,기초,형용사,busy,"바쁜, 붐비는",The neighborhood supermarket gets very busy on Saturday mornings. (동네 슈퍼마켓은 토요일 아침마다 매우 붐빈다.),반의어: free / quiet; be busy -ing (~하느라 바쁘다)
+EN0316,기초,부사,always,"항상, 늘",My grandmother always keeps homemade cookies in a glass jar. (할머니는 항상 유리병에 수제 쿠키를 담아 두신다.),"빈도부사(100%): 일반동사 앞, be동사·조동사 뒤에 위치"
+EN0317,기초,부사,usually,"보통, 대개",I usually drink a warm cup of tea right after dinner. (나는 보통 저녁 식사 직후에 따뜻한 차 한 잔을 마신다.),빈도부사(약 80%); as usual (평소처럼)
+EN0318,기초,부사,often,"자주, 종종",We often ride our bicycles along the quiet riverside path. (우리는 조용한 강변 길을 따라 자주 자전거를 탄다.),How often ~? (얼마나 자주 ~하나요?); 유의어: frequently
+EN0319,기초,부사,sometimes,"가끔, 때때로",Sometimes I like to wake up early and watch the sunrise. (가끔은 일찍 일어나서 일출을 보는 것을 좋아한다.),sometime(언젠가)과 구별 주의; 문장 맨 앞·중간 모두 가능
+EN0320,기초,부사,never,"결코 ~않다, 한 번도 ~않다",She never forgets to bring a reusable cup to the coffee shop. (그녀는 커피숍에 다회용 컵을 가져가는 것을 결코 잊지 않는다.),자체가 부정어이므로 not과 함께 쓰지 않음
+EN0321,기초,부사,soon,"곧, 머지않아","Dinner will be ready soon, so please wash your hands. (저녁이 곧 준비될 테니 손을 씻어 줘.)","as soon as (~하자마자), see you soon (곧 보자)"
+EN0322,기초,부사,now,"지금, 이제","The rain has stopped now, so we can walk to the park. (이제 비가 그쳤으니 공원까지 걸어갈 수 있다.)","right now (당장 지금), from now on (지금부터)"
+EN0323,기초,부사,already,"이미, 벌써",I have already packed my raincoat and sneakers for the trip. (나는 여행을 위해 우비와 운동화를 이미 다 챙겼다.),"긍정문에 주로 쓰며, 부정문·의문문에서는 보통 yet을 사용"
+EN0324,기초,부사,still,"여전히, 아직도","Even in late March, the morning air still feels chilly. (3월 말인데도 아침 공기는 여전히 쌀쌀하게 느껴진다.)","형용사로 '가만히 있는, 잔잔한' 뜻도 있음 (stand still)"
+EN0325,기초,부사,again,"다시, 또 한 번",The homemade stew was so good that I want to make it again. (직접 만든 스튜가 너무 맛있어서 다시 만들고 싶다.),"once again (다시 한 번), again and again (반복해서)"
+EN0326,기초,부사,together,"함께, 같이",Our family loves cooking handmade dumplings together on holidays. (우리 가족은 명절에 함께 손만두를 빚어 요리하는 것을 좋아한다.),반의어: alone / separately; get together (모이다)
+EN0327,기초,부사,alone,"혼자서, 홀로",Sometimes I enjoy sitting alone in a sunny cafe with a novel. (가끔은 햇볕 드는 카페에 혼자 앉아 소설 읽는 것을 즐긴다.),"alone은 물리적으로 혼자 있는 상태, lonely는 외로운 감정"
+EN0328,기초,부사,here,"여기에, 이쪽으로",Come over here and look at the tiny frog on the leaf. (이쪽으로 와서 나뭇잎 위의 아주 작은 개구리를 봐.),반의어: there (저기에); Here you are (여기 있습니다)
+EN0329,기초,부사,there,"거기에, 저쪽에",You can leave your hiking boots right there by the shelf. (등산화는 바로 저기 선반 옆에 두면 돼.),There is / are (~이 있다) 구문으로도 매우 자주 사용
+EN0330,기초,부사,outside,"밖에, 야외에서",The children ran outside immediately when the first snow fell. (첫눈이 내리자 아이들은 곧장 밖으로 달려 나갔다.),반의어: inside (안에); 명사·전치사로도 쓰임
+EN0331,기초,부사,inside,"안에, 실내에",Please step inside before the sudden shower starts pouring. (갑작스러운 소나기가 쏟아지기 전에 실내로 들어오세요.),반의어: outside; inside out (안팎이 뒤집힌)
+EN0332,기초,부사,quickly,"빠르게, 신속히",Dark clouds gathered quickly over the beach in the afternoon. (오후에 해변 위로 먹구름이 빠르게 몰려들었다.),형용사: quick; 반의어: slowly
+EN0333,기초,부사,slowly,"천천히, 서서히",Pour the hot water slowly over the ground coffee beans. (갈아 놓은 커피 원두 위로 뜨거운 물을 천천히 부으세요.),형용사: slow; 반의어: quickly / rapidly
+EN0334,기초,부사,very,"매우, 아주",This handmade woolen scarf feels very soft against my neck. (이 수제 모직 목도리는 목에 닿는 느낌이 아주 부드럽다.),"원급 형용사·부사를 수식하며, 비교급 앞에는 much를 사용"
+EN0335,기초,부사,almost,거의,Hurry up because the bakery is almost out of croissants. (빵집에 크루아상이 거의 다 떨어졌으니 서둘러.),"almost always (거의 항상), almost everyone (거의 모든 사람)"
+EN0336,기초,전치사,in,"~ 안에, ~에 (월·계절·도시)",Keep the fresh herbs in the refrigerator so they stay crisp. (신선한 허브가 아삭하게 유지되도록 냉장고 안에 보관해 줘.),넓은 장소(도시·국가)와 월·계절·연도 앞에 사용
+EN0337,기초,전치사,on,"~ 위에 (접촉), ~에 (요일·날짜)",I left your lunchbox on the kitchen counter next to the fruit bowl. (과일 그릇 옆 주방 조리대 위에 네 도시락을 두었어.),"표면에 닿아 있는 위, 특정 요일(on Monday)·날짜(on May 5)에 사용"
+EN0338,기초,전치사,at,~에 (특정 지점·시각),Let us meet at the main entrance of the park at ten o'clock. (10시에 공원 정문에서 만나자.),"구체적 시각(at 7:00), 좁은 지점(at the bus stop)에 사용"
+EN0339,기초,전치사,under,"~ 아래에, ~ 밑에",The shy cat loves hiding under the warm sofa blanket. (수줍은 고양이는 따뜻한 소파 담요 아래에 숨는 것을 좋아한다.),반의어: over / above; 바로 아래를 가리킬 때 자주 사용
+EN0340,기초,전치사,over,"~ 위로, ~ 너머에, ~ 이상",A colorful wooden bridge stretches over the clear stream. (알록달록한 나무다리가 맑은 개울 위로 뻗어 있다.),덮거나 가로질러 넘어가는 느낌; over 10 minutes (10분 이상)
+EN0341,기초,전치사,above,"~보다 위에, ~ 상공에",Hang the framed calendar slightly above the study desk. (액자에 넣은 달력을 공부 책상보다 약간 위에 걸어 줘.),반의어: below; 접촉 없이 단순히 위치가 더 높을 때 사용
+EN0342,기초,전치사,below,"~보다 아래에, ~ 이하로",Temperatures often drop below zero during January nights. (1월 밤에는 기온이 영하로 자주 떨어진다.),반의어: above; below zero (영하)
+EN0343,기초,전치사,behind,"~ 뒤에, ~ 배후에",A small vegetable garden sits right behind our grandparents' house. (조부모님 댁 바로 뒤에 작은 텃밭이 자리 잡고 있다.),반의어: in front of (~ 앞에)
+EN0344,기초,전치사,beside,~ 옆에,She sat quietly beside her little brother and read him a story. (그녀는 남동생 옆에 조용히 앉아 동화책을 읽어 주었다.),"besides(게다가, ~외에도)와 철자 구별 주의; 유의어: next to"
+EN0345,기초,전치사,between,~ 사이에 (주로 둘 사이),The cozy bakery is located right between the pharmacy and the bank. (그 아늑한 빵집은 약국과 은행 바로 사이에 위치해 있다.),between A and B (A와 B 사이에); 셋 이상 사이는 보통 among
+EN0346,기초,전치사,near,"~ 가까이에, ~ 근처에",Is there a good noodle shop anywhere near this subway exit? (이 지하철 출구 근처에 맛있는 국숫집이 있나요?),반의어: far from; 파생어: nearby (인근의)
+EN0347,기초,전치사,through,"~을 통과하여, ~을 통해",Sunlight filtered gently through the tall bamboo forest. (햇살이 키 큰 대나무 숲 사이를 부드럽게 통과해 비추었다.),공간·터널·숲 등을 관통해 지나가는 뉘앙스; 발음 /θruː/
+EN0348,기초,전치사,across,"~을 가로질러, ~ 건너편에",Wait for the green signal before walking across the crosswalk. (횡단보도를 가로질러 건너기 전에 초록불을 기다리세요.),across from (~ 맞은편에); 평면 위를 건너가는 이미지
+EN0349,기초,전치사,along,~을 따라서,Cherry blossom trees bloom beautifully along the quiet canal. (조용한 물길을 따라 벚나무들이 아름답게 피어난다.),get along with (~와 잘 지내다)
+EN0350,기초,전치사,during,~ 동안에,We stayed cozy indoors during the heavy summer rainstorm. (우리는 여름철 심한 폭우가 내리는 동안 실내에서 포근하게 지냈다.),뒤에 특정 기간을 나타내는 명사가 옴 (during summer); 숫자 기간은 for
+EN0351,필수,동사,admire,"감탄하다, 존경하다",We stopped along the hillside to admire the blooming cherry trees. (우리는 만개한 벚나무에 감탄하려고 언덕길에 잠시 멈췄다.),"명사형: admiration (감탄, 존경); 형용사: admirable"
+EN0352,필수,동사,advise,"조언하다, 권고하다",The doctor advised me to drink warm tea and rest my voice. (의사 선생님은 나에게 따뜻한 차를 마시고 목을 쉬라고 조언하셨다.),"동사는 advise(/ædˈvaɪz/), 명사 '조언'은 advice(/ædˈvaɪs/, 불가산)"
+EN0353,필수,동사,afford,(금전적·시간적) 여유가 되다,"By cooking at home more often, we can afford a summer beach trip. (집에서 요리를 더 자주 하면 여름 해변 여행을 갈 여유가 생긴다.)",보통 can/could와 함께 afford to do 형태로 사용; 형용사: affordable
+EN0354,필수,동사,agree,"동의하다, 찬성하다",Everyone in the family agreed to adopt a gentle rescue dog. (가족 모두가 온순한 유기견을 입양하는 데 동의했다.),"agree with + 사람/의견, agree to + 제안; 반의어: disagree"
+EN0355,필수,동사,allow,"허락하다, 허용하다",This neighborhood park does not allow bicycles on the narrow walking path. (이 동네 공원은 좁은 산책로에서 자전거 통행을 허용하지 않는다.),allow + 목적어 + to부정사; 유의어: permit
+EN0356,필수,동사,apologize,사과하다,He called right away to apologize for arriving late to dinner. (그는 저녁 식사에 늦은 것을 사과하려고 곧바로 전화했다.),apologize to + 사람 + for + 이유; 명사형: apology (사과)
+EN0357,필수,동사,appear,"나타나다, ~처럼 보이다",A bright double rainbow appeared over the valley after the shower. (소나기가 지나간 뒤 계곡 위로 선명한 쌍무지개가 나타났다.),"반의어: disappear (사라지다); 명사형: appearance (출현, 외모)"
+EN0358,필수,동사,arrange,"정리하다, 배열하다, 마련하다",She loves to arrange fresh wildflowers in a clear glass vase. (그녀는 투명한 유리 화병에 신선한 들꽃을 꽂아 꾸미는 것을 좋아한다.),"명사형: arrangement (배열, 준비); flower arrangement (꽃꽂이)"
+EN0359,필수,동사,avoid,"피하다, 회피하다",We took the quiet back street to avoid the heavy weekend traffic. (우리는 심한 주말 교통 체증을 피하려고 조용한 뒷길로 갔다.),avoid + 동명사(-ing) 형태만 가능 (to부정사 불가)
+EN0360,필수,동사,bake,(오븐에) 굽다,My aunt taught me how to bake chewy oatmeal cookies from scratch. (이모는 나에게 처음부터 쫀득한 오트밀 쿠키 굽는 법을 가르쳐 주셨다.),"파생어: bakery (빵집), baker (제빵사); 주로 빵·과자·케이크에 사용"
+EN0361,필수,동사,belong,"속하다, ~의 소유이다",Does this striped umbrella belong to anyone in your family? (이 줄무늬 우산은 너희 가족 중 누구의 것이니?),belong to (~에 속하다/소유이다); 수동태로 쓰지 않음
+EN0362,필수,동사,borrow,빌리다,May I borrow your garden scissors for just five minutes? (정원 가위를 딱 5분만 빌릴 수 있을까요?),borrow A from B (B에게서 A를 빌리다); 반의어: lend (빌려주다)
+EN0363,필수,동사,bother,"귀찮게 하다, 신경 쓰다",I am sorry to bother you while you are eating lunch. (점심 식사하시는 중에 방해해서 죄송합니다.),Do not bother (일부러 수고하지 마세요); 유의어: disturb / annoy
+EN0364,필수,동사,breathe,"숨 쉬다, 호흡하다",Step onto the balcony and breathe the crisp morning mountain air. (발코니로 나가서 상쾌한 아침 산 공기를 마셔 봐.),"동사는 breathe(/briːð/), 명사 '숨/호흡'은 breath(/breθ/)"
+EN0365,필수,동사,celebrate,"축하하다, 기념하다",We baked a homemade berry tart to celebrate our dad's birthday. (우리는 아빠 생신을 축하하려고 수제 베리 타르트를 구웠다.),"명사형: celebration (축하 행사, 기념)"
+EN0366,필수,동사,chew,씹다,Always chew your food slowly so your stomach feels comfortable. (속이 편안하도록 음식을 항상 천천히 씹어 드세요.),"chewing gum (껌), chewy (쫀득한)"
+EN0367,필수,동사,climb,"오르다, 등반하다",It took two hours to climb the rocky trail to the hilltop lookout. (언덕 꼭대기 전망대까지 바위길을 오르는 데 두 시간이 걸렸다.),끝의 b는 묵음(/klaɪm/); climb the stairs (계단을 오르다)
+EN0368,필수,동사,complain,"불평하다, 항의하다",Nobody complained about the long walk because the scenery was lovely. (풍경이 아름다워서 긴 산책에 불평하는 사람은 아무도 없었다.),complain about (~에 대해 불평하다); 명사형: complaint (불만)
+EN0369,필수,동사,continue,"계속하다, 이어지다",The light rain will probably continue until early tomorrow morning. (가랑비는 아마 내일 이른 아침까지 계속될 것이다.),continue + to부정사 / 동명사 둘 다 가능; 유의어: keep going
+EN0370,필수,동사,cough,기침하다,Warm honey lemon water helped when I started to cough at night. (밤에 기침이 나기 시작했을 때 따뜻한 꿀 레몬차가 도움이 되었다.),발음 주의: /kɔːf/; 명사로 '기침' (have a bad cough)
+EN0371,필수,동사,count,"세다, 중요하다",Let us count the picnic chairs to make sure everyone has a seat. (모두 앉을 자리가 있는지 소풍 의자를 세어 보자.),count on (~을 믿고 의지하다); countable (셀 수 있는)
+EN0372,필수,동사,cover,"덮다, 가리다",Please cover the leftover pasta with a lid before chilling it. (남은 파스타는 식히기 전에 뚜껑으로 덮어 줘.),"be covered with (~로 덮여 있다); 명사로 '뚜껑, 표지'"
+EN0373,필수,동사,cross,"건너다, 가로지르다",Look both ways carefully before you cross the neighborhood street. (동네 길을 건너기 전에 양쪽을 주의 깊게 살피세요.),"crosswalk (횡단보도), cross one's fingers (행운을 빌다)"
+EN0374,필수,동사,cry,"울다, 외치다",Chopping raw onions always makes my eyes water as if I want to cry. (생양파를 썰면 울려는 것처럼 항상 눈물이 난다.),과거형 cried; cry out (큰 소리로 외치다)
+EN0375,필수,동사,dance,춤추다,The toddlers began to dance cheerfully as soon as the music played. (음악이 나오자마자 아기들이 신나게 춤추기 시작했다.),dance to the music (음악에 맞춰 춤추다); 파생어: dancer
+EN0376,필수,동사,deliver,"배달하다, 전달하다",The local farm will deliver fresh organic eggs to our door every Monday. (지역 농장에서 매주 월요일 우리 집 문 앞까지 신선한 유기농 달걀을 배달해 줄 것이다.),명사형: delivery (배달); food delivery (음식 배달)
+EN0377,필수,동사,describe,"묘사하다, 설명하다",Can you describe the lost backpack so the station staff can find it? (역 직원이 찾을 수 있게 잃어버린 배낭을 묘사해 줄 수 있니?),"명사형: description (묘사, 설명)"
+EN0378,필수,동사,disappear,"사라지다, 보이지 않게 되다",The morning mist will disappear quickly once the sun rises higher. (해가 더 높이 뜨면 아침 안개는 금세 사라질 것이다.),반의어: appear (나타나다); 자동사로 수동태 불가
+EN0379,필수,동사,discover,"발견하다, 알게 되다",We walked down a quiet lane and discovered a charming tea house. (우리는 조용한 골목을 걷다가 매력적인 찻집을 발견했다.),명사형: discovery (발견); 원래 있던 것을 찾아내는 의미
+EN0380,필수,동사,enter,"들어가다, 입장하다",Please take off your muddy shoes before you enter the living room. (거실에 들어가기 전에 진흙 묻은 신발을 벗어 주세요.),타동사이므로 enter into the room이 아니라 enter the room으로 사용
+EN0381,필수,동사,escape,"탈출하다, 벗어나다",Many city residents head to the mountains to escape the summer heat. (많은 도시 주민들이 여름 더위를 피해 산으로 향한다.),escape from (~에서 벗어나다); fire escape (비상계단)
+EN0382,필수,동사,exchange,"교환하다, 바꾸다",Could I exchange this medium sweater for a large size? (이 중간 사이즈 스웨터를 큰 사이즈로 교환할 수 있을까요?),exchange A for B (A를 B로 교환하다); currency exchange (환전)
+EN0383,필수,동사,exercise,운동하다,Trying to exercise for thirty minutes daily helps me sleep deeper. (매일 30분씩 운동하려고 노력하면 더 깊게 잠드는 데 도움이 된다.),명사로 '운동' (get regular exercise)
+EN0384,필수,동사,expect,"기대하다, 예상하다",We expect our relatives to arrive right before dinner tonight. (우리는 친척들이 오늘 저녁 식사 직전에 도착할 것으로 예상한다.),expect + 목적어 + to부정사; 명사형: expectation (기대)
+EN0385,필수,동사,feed,"먹이를 주다, 밥을 먹이다",Could you feed our goldfish while we are away this weekend? (이번 주말에 우리가 집을 비운 동안 금붕어 먹이 좀 줄 수 있니?),불규칙 변화: feed-fed-fed; feed the cat (고양이에게 밥을 주다)
+EN0386,필수,동사,fold,"접다, (빨래를) 개다",Let us fold the clean towels while they are still warm from the dryer. (깨끗한 수건이 건조기에서 나와 아직 따뜻할 때 개자.),반의어: unfold (펼치다); folding chair (접이식 의자)
+EN0387,필수,동사,freeze,"얼다, 얼리다",I like to freeze ripe bananas to blend into morning smoothies. (나는 아침 스무디로 갈아 마시려고 잘 익은 바나나를 얼려 두는 것을 좋아한다.),불규칙 변화: freeze-froze-frozen; freezing (몹시 추운)
+EN0388,필수,동사,gather,"모이다, 모으다",Neighbors gather at the community park every Saturday for the market. (이웃들은 장터가 열리는 매주 토요일마다 동네 공원에 모인다.),명사형: gathering (모임); family gathering (가족 모임)
+EN0389,필수,동사,greet,"인사하다, 맞이하다",The friendly bakery owner always greets regular customers by name. (친절한 빵집 주인은 단골손님들을 항상 이름으로 반갑게 맞이한다.),"명사형: greeting (인사, 안부)"
+EN0390,필수,동사,guess,"추측하다, 짐작하다",Can you guess what flavor of ice cream I picked for dessert? (내가 후식으로 무슨 맛 아이스크림을 골랐는지 맞혀 볼래?),"I guess so (그런 것 같아), take a guess (한 번 추측해 봐)"
+EN0391,필수,명사,apartment,아파트,Their sunny apartment overlooks a quiet river and bike trail. (그들의 햇볕 잘 드는 아파트는 조용한 강과 자전거길을 내려다보고 있다.),영국식 표현: flat; apartment building (아파트 건물)
+EN0392,필수,명사,balcony,"발코니, 베란다",She grows fresh mint and rosemary in small pots on her balcony. (그녀는 발코니의 작은 화분에서 신선한 민트와 로즈마리를 키운다.),on the balcony (발코니에서); 복수형: balconies
+EN0393,필수,명사,basement,"지하실, 지하층",We store our camping tents and winter sleds neatly in the basement. (우리는 캠핑 텐트와 겨울 썰매를 지하실에 깔끔하게 보관한다.),반의어: attic (다락방); basement parking (지하 주차장)
+EN0394,필수,명사,blanket,"담요, 이불",Bring a thick picnic blanket so we can sit comfortably on the grass. (잔디밭에 편하게 앉을 수 있게 두꺼운 돗자리용 담요를 챙겨 와.),"electric blanket (전기요), wool blanket (양모 담요)"
+EN0395,필수,명사,ceiling,천장,A quiet fan hung from the high wooden ceiling in the cottage. (오두막의 높은 나무 천장에 조용한 선풍기가 달려 있었다.),반의어: floor (바닥); 철자 주의: c 뒤에는 ei (ceiling)
+EN0396,필수,명사,closet,"옷장, 벽장",He hung his winter coats inside the hallway closet after spring arrived. (봄이 오자 그는 겨울 코트들을 복도 벽장 안에 걸어 두었다.),영국에서는 독립된 옷장을 wardrobe라고 자주 부름
+EN0397,필수,명사,couch,"소파, 긴 의자",Our cat claimed the softest corner of the living room couch. (우리 고양이가 거실 소파에서 가장 푹신한 구석 자리를 차지했다.),유의어: sofa; couch potato (소파에 누워 TV만 보는 사람)
+EN0398,필수,명사,curtain,커튼,Draw the curtains in the morning to let bright sunlight fill the room. (아침에 환한 햇살이 방에 가득 차도록 커튼을 열어 줘.),"draw/close the curtains (커튼을 치다/열다), shower curtain (샤워 커튼)"
+EN0399,필수,명사,drawer,서랍,You will find clean spoons and chopsticks in the top kitchen drawer. (깨끗한 숟가락과 젓가락은 부엌 맨 위 서랍에 있어.),발음 주의: /drɔːr/; chest of drawers (서랍장)
+EN0400,필수,명사,elevator,"엘리베이터, 승강기",Let us take the elevator up because we are carrying heavy groceries. (무거운 장바구니를 들고 있으니 엘리베이터를 타고 올라가자.),영국식 표현: lift; take the stairs (계단을 이용하다)
+EN0401,필수,명사,entrance,"입구, 현관",Wait by the main entrance of the museum so we do not miss each other. (서로 엇갈리지 않도록 박물관 정문 입구에서 기다려 줘.),반의어: exit (출구); 동사형: enter (들어가다)
+EN0402,필수,명사,fridge,냉장고,There is cold watermelon waiting in the fridge after our walk. (산책하고 돌아오면 냉장고에 시원한 수박이 기다리고 있어.),refrigerator의 일상 줄임말; freezer (냉동실)
+EN0403,필수,명사,furniture,가구,Simple oak furniture makes their small living room feel warm and open. (단순한 참나무 가구 덕분에 그들의 작은 거실이 따뜻하고 넓어 보인다.),대표적 불가산 명사 (a piece of furniture; furnitures 불가)
+EN0404,필수,명사,garage,"차고, 정비소",My father keeps all his bicycle repair tools neatly in the garage. (아버지는 자전거 수리 도구들을 모두 차고에 깔끔하게 보관하신다.),garage sale (차고·마당에서 여는 중고 물품 판매)
+EN0405,필수,명사,hallway,"복도, 현관 통로",A soft nightlight glows gently along the hallway after bedtime. (취침 시간 이후 복도를 따라 은은한 수면등이 부드럽게 켜진다.),유의어: corridor (건물 등의 긴 복도)
+EN0406,필수,명사,laundry,"빨래, 세탁물",Sunny windy mornings are the best time to dry laundry outdoors. (햇볕이 좋고 바람 부는 아침이 야외에서 빨래 말리기에 가장 좋다.),"do the laundry (빨래하다), laundry basket (빨래 바구니)"
+EN0407,필수,명사,mattress,매트리스,Choosing a supportive mattress made a huge difference in my morning energy. (허리를 잘 받쳐 주는 매트리스를 고르니 아침 컨디션이 크게 달라졌다.),"firm mattress (단단한 매트리스), air mattress (에어 매트리스)"
+EN0408,필수,명사,oven,오븐,Preheat the oven for ten minutes before roasting the sweet potatoes. (고구마를 굽기 전에 오븐을 10분간 예열하세요.),"oven mitt (오븐 장갑), microwave oven (전자레인지)"
+EN0409,필수,명사,pillow,베개,She fluffed her cotton pillow before settling down with a storybook. (그녀는 동화책을 읽기 위해 자리 잡기 전에 면 베개를 톡톡 두드렸다.),"pillowcase (베갯잇), throw pillow (장식용 쿠션)"
+EN0410,필수,명사,sink,"싱크대, 세면대",Please rinse the dishes in the kitchen sink right after dinner. (저녁 식사 직후에 부엌 싱크대에서 그릇들을 헹궈 줘.),bathroom sink (세면대); 동사로 '가라앉다' 뜻도 있음
+EN0411,필수,명사,stove,"가스레인지, 난로",A big pot of hearty vegetable soup was simmering on the stove. (든든한 채소 수프가 담긴 큰 냄비가 가스레인지 위에서 보글보글 끓고 있었다.),"gas stove (가스레인지), turn off the stove (가스 불을 끄다)"
+EN0412,필수,명사,towel,"수건, 타월",Grab a dry bath towel from the hallway cabinet after your shower. (샤워한 뒤 복도 수납장에서 마른 목욕 수건을 꺼내 써.),"paper towel (키친타월), beach towel (비치타월)"
+EN0413,필수,명사,appetite,"식욕, 입맛",Walking in the crisp mountain breeze always gives me a big appetite. (상쾌한 산바람을 맞으며 걸으면 항상 식욕이 왕성해진다.),"lose one's appetite (입맛을 잃다), good appetite (좋은 식욕)"
+EN0414,필수,명사,apron,앞치마,He tied on a striped linen apron before frying the dumplings. (그는 만두를 굽기 전에 줄무늬 린넨 앞치마를 둘렀다.),put on an apron (앞치마를 입다)
+EN0415,필수,명사,bakery,"빵집, 제과점",A warm buttery scent drifts out of the neighborhood bakery every morning. (매일 아침 동네 빵집에서 따뜻하고 고소한 버터 향기가 흘러나온다.),동사 bake(굽다)에서 파생; 복수형: bakeries
+EN0416,필수,명사,beverage,"음료, 마실 것",This lunch set includes your choice of a warm or iced beverage. (이 점심 세트에는 따뜻한 음료나 차가운 음료 중 하나가 포함된다.),drink보다 약간 격식 있는 표현; food and beverage (식음료)
+EN0417,필수,명사,dessert,"디저트, 후식",We ordered fresh mango sherbet to share for dessert after dinner. (우리는 저녁 식사 후 후식으로 나눠 먹을 신선한 망고 셔벗을 주문했다.),"desert(사막, s 하나)와 철자·강세 구별 주의 (dessert는 둘째 음절 강세)"
+EN0418,필수,명사,diet,"식단, 식습관, 다이어트",Adding colorful vegetables to your daily diet boosts your energy naturally. (매일의 식단에 다채로운 채소를 더하면 자연스럽게 활력이 높아진다.),"balanced diet (균형 잡힌 식단), go on a diet (식이요법을 하다)"
+EN0419,필수,명사,flavor,"맛, 풍미",Roasting sesame seeds lightly brings out a rich nutty flavor. (참깨를 살짝 볶으면 깊고 고소한 풍미가 살아난다.),영국식 철자: flavour; favorite flavor (가장 좋아하는 맛)
+EN0420,필수,명사,garlic,마늘,Minced garlic adds a wonderful aroma to almost every Korean soup. (다진 마늘은 거의 모든 한국 국물 요리에 훌륭한 향을 더해 준다.),"a clove of garlic (마늘 한 쪽), garlic bread (마늘빵)"
+EN0421,필수,명사,grocery,식료품 (주로 복수 groceries),Let us stop by the local grocery store to pick up milk and fruit. (우유와 과일을 사러 동네 식료품점에 들르자.),"grocery shopping (장보기), groceries (식료품들)"
+EN0422,필수,명사,honey,"꿀, 여보",Stir a spoonful of warm honey into your ginger tea when your throat hurts. (목이 아플 때는 생강차에 따뜻한 꿀을 한 숟가락 저어 마셔 봐.),불가산 명사 (a jar of honey); 가족·연인 호칭으로도 사용
+EN0423,필수,명사,ingredient,"재료, 성분",Simple fresh ingredients are the real secret to a tasty home meal. (단순하고 신선한 재료가 맛있는 집밥의 진짜 비결이다.),주로 복수형 ingredients로 쓰임; main ingredient (주재료)
+EN0424,필수,명사,menu,"메뉴, 식단표",Could we look at the seasonal menu before ordering our drinks? (음료를 주문하기 전에 계절 메뉴를 볼 수 있을까요?),"on the menu (메뉴에 있는), kids' menu (어린이 메뉴)"
+EN0425,필수,명사,noodle,"국수, 면 (주로 복수 noodles)",My grandfather loves slurping hot buckwheat noodles on rainy afternoons. (할아버지는 비 오는 오후에 따뜻한 메밀국수 먹는 것을 좋아하신다.),"instant noodles (라면), noodle soup (국수 요리)"
+EN0426,필수,명사,nutrition,"영양, 영양 섭취",Good nutrition and regular sleep help growing children stay active. (균형 잡힌 영양과 규칙적인 수면은 성장기 아이들이 활발하게 지내도록 돕는다.),형용사: nutritious (영양가 높은); nutrition facts (영양 성분표)
+EN0427,필수,명사,onion,양파,Slowly cooked sweet onions make homemade curry taste deeply rich. (천천히 볶은 달콤한 양파는 집에서 만든 카레 맛을 깊고 진하게 만든다.),"green onion / spring onion (파, 쪽파), onion rings (양파링)"
+EN0428,필수,명사,pancake,"팬케이크, 전",We love flipping fluffy pancakes together on slow Sunday mornings. (우리는 여유로운 일요일 아침에 함께 폭신한 팬케이크 굽는 것을 좋아한다.),"kimchi pancake (김치전), pancake syrup (팬케이크 시럽)"
+EN0429,필수,명사,pepper,"후추, 고추, 피망",Sprinkle freshly ground black pepper over the creamy mushroom soup. (크림 버섯 수프 위에 갓 간 흑후추를 뿌려 주세요.),"black pepper (후추), bell pepper (파프리카/피망), chili pepper (고추)"
+EN0430,필수,명사,potato,감자,My mother roasted golden potatoes with rosemary for our family dinner. (어머니는 가족 저녁 식사를 위해 로즈마리를 곁들여 노릇한 감자를 구우셨다.),"복수형: potatoes; sweet potato (고구마), mashed potatoes (으깬 감자)"
+EN0431,필수,명사,recipe,"요리법, 레시피",My grandmother wrote down her treasured stew recipe in a small notebook. (할머니는 소중한 찌개 레시피를 작은 공책에 적어 주셨다.),발음 주의: /ˈresəpi/; follow a recipe (레시피를 따르다)
+EN0432,필수,명사,sandwich,샌드위치,I packed a crisp egg and lettuce sandwich for our train ride. (나는 기차 여행을 위해 아삭한 달걀 양상추 샌드위치를 챙겼다.),복수형: sandwiches; club sandwich (클럽 샌드위치)
+EN0433,필수,명사,sauce,"소스, 양념장",Dip the crispy dumplings lightly into the soy vinegar sauce. (바삭한 만두를 간장 식초 양념장에 살짝 찍어 드세요.),"soy sauce (간장), tomato sauce (토마토소스)"
+EN0434,필수,명사,tomato,토마토,Cherry tomatoes grown on the sunny terrace tasted wonderfully sweet. (햇볕 잘 드는 테라스에서 키운 방울토마토는 놀랄 만큼 달콤했다.),복수형: tomatoes; cherry tomato (방울토마토)
+EN0435,필수,명사,vegetable,"채소, 야채",Washing each leafy vegetable under cold running water keeps it crisp. (잎채소를 차가운 흐르는 물에 씻으면 아삭함이 유지된다.),발음 주의: 3음절 /ˈvedʒtəbəl/; 일상 구어체: veggie
+EN0436,필수,동사,hang,"걸다, 매달다, (빨래를) 널다",Let us hang the damp beach towels on the sunny railing to dry. (젖은 비치타월을 말리려고 햇볕 드는 난간에 널자.),불규칙 변화: hang-hung-hung; hang out (어울려 놀다)
+EN0437,필수,동사,hurry,서두르다,We do not need to hurry because the ferry leaves in forty minutes. (여객선이 40분 뒤에 출발하니 서두를 필요가 없다.),"hurry up (서둘러!), in a hurry (서둘러서, 급히)"
+EN0438,필수,동사,imagine,상상하다,Just imagine waking up to the sound of gentle ocean waves every day. (매일 잔잔한 파도 소리를 들으며 잠에서 깨는 것을 상상해 봐.),imagine + 동명사(-ing); 명사형: imagination (상상력)
+EN0439,필수,동사,invite,"초대하다, 권하다",We decided to invite our new neighbors over for homemade brunch. (우리는 새 이웃들을 수제 브런치에 초대하기로 했다.),invite + 사람 + to + 장소/행사; 명사형: invitation (초대장)
+EN0440,필수,동사,join,"함께하다, 가입하다, 참여하다",Would you like to join us for a sunset walk along the lake? (호숫가 노을 산책에 우리와 함께할래?),"타동사: join a club (동아리에 가입하다), join in (참여하다)"
+EN0441,필수,동사,jump,"뛰다, 점프하다",The playful puppy tried to jump over the shallow rain puddle. (장난꾸러기 강아지가 얕은 빗물 웅덩이를 뛰어넘으려 했다.),"jump rope (줄넘기), jump for joy (기뻐서 펄쩍 뛰다)"
+EN0442,필수,동사,kick,(발로) 차다,The kids laughed as they kicked the soccer ball across the lawn. (아이들은 잔디밭을 가로질러 축구공을 차며 웃었다.),"kick off (시작하다), kick back (편히 쉬다)"
+EN0443,필수,동사,knock,"노크하다, 두드리다",Always knock gently before opening your sister's bedroom door. (여동생 방문을 열기 전에는 항상 부드럽게 노크해.),k는 묵음(/nɑːk/); knock on the door (문을 두드리다)
+EN0444,필수,동사,lock,잠그다,Double-check that you lock the patio door before heading to bed. (잠자리에 들기 전에 테라스 문을 잠갔는지 한 번 더 확인해.),반의어: unlock (열다); 명사로 '자물쇠'
+EN0445,필수,동사,melt,"녹다, 녹이다",Eat your ice cream cone quickly before it starts to melt in the sun. (햇볕에 녹기 시작하기 전에 아이스크림 콘을 빨리 먹어.),반의어: freeze (얼다); melted butter (녹인 버터)
+EN0446,필수,동사,mix,"섞다, 혼합하다","Mix the flour, eggs, and warm milk smoothly in a large bowl. (큰 그릇에 밀가루, 달걀, 따뜻한 우유를 부드럽게 섞으세요.)",mix up (혼동하다); 명사형: mixture (혼합물)
+EN0447,필수,동사,notice,"알아차리다, 주목하다",Did you notice that the maple trees are already turning orange? (단풍나무가 벌써 주황빛으로 물들고 있는 걸 알아차렸니?),"명사로 '공지, 안내문'; 형용사: noticeable (눈에 띄는)"
+EN0448,필수,동사,pack,"(짐을) 싸다, 포장하다",Remember to pack a warm cardigan because evenings by the sea get cool. (바닷가 저녁은 서늘해지니 따뜻한 카디건을 챙겨 싸는 걸 잊지 마.),반의어: unpack (짐을 풀다); pack a lunch (도시락을 싸다)
+EN0449,필수,동사,pour,"붓다, 따르다, (비가) 쏟아지다",Let me pour you another cup of hot roasted barley tea. (따뜻한 보리차 한 잔 더 따라 줄게.),It is pouring outside (밖에 비가 억수같이 쏟아지고 있어)
+EN0450,필수,동사,practice,"연습하다, 실천하다",She tries to practice the acoustic guitar for twenty minutes every evening. (그녀는 매일 저녁 20분씩 어쿠스틱 기타를 연습하려고 노력한다.),practice + 동명사(-ing); 영국식 동사 철자는 practise
+EN0451,필수,동사,prefer,"더 좋아하다, 선호하다",I prefer quiet autumn hikes over crowded summer beaches. (나는 붐비는 여름 해변보다 조용한 가을 산행을 더 좋아한다.),prefer A to B (B보다 A를 선호하다); 과거형 preferred (r 중복)
+EN0452,필수,동사,protect,"보호하다, 지키다",Wearing sunglasses helps protect your eyes from harsh midday glare. (선글라스를 쓰면 강한 한낮의 눈부심으로부터 눈을 보호하는 데 도움이 된다.),protect A from B (B로부터 A를 보호하다); 명사형: protection
+EN0453,필수,동사,recommend,"추천하다, 권하다",Could you recommend a cozy family-friendly cafe around this neighborhood? (이 동네 근처에 아늑하고 가족이 가기 좋은 카페를 추천해 주실 수 있나요?),"명사형: recommendation (추천); 철자 주의: c 하나, m 두 개"
+EN0454,필수,동사,relax,"긴장을 풀다, 편히 쉬다",Soaking my feet in warm water helps me relax after a long walk. (오래 걸은 뒤 따뜻한 물에 발을 담그면 긴장이 풀리고 편해진다.),형용사: relaxing (편안하게 해 주는) / relaxed (편안해진)
+EN0455,필수,동사,repair,"수리하다, 고치다",The local shoemaker did a wonderful job repairing my favorite leather boots. (동네 구두 수선공이 내가 아끼는 가죽 부츠를 아주 멋지게 수선해 주셨다.),유의어: fix (더 일상적 표현); under repair (수리 중인)
+EN0456,필수,동사,sweep,"쓸다, 청소하다",My father goes out every autumn morning to sweep fallen leaves off the steps. (아버지는 가을 아침마다 계단에 떨어진 낙엽을 쓸러 나가신다.),불규칙 변화: sweep-swept-swept; sweep the floor (바닥을 쓸다)
+EN0457,필수,동사,wipe,"닦다, 훔치다",Could you wipe the kitchen table with a clean damp cloth? (깨끗한 젖은 행주로 식탁 좀 닦아 줄래?),"wipe off / wipe down (깨끗이 닦아내다), wet wipe (물티슈)"
+EN0458,필수,명사,allergy,알레르기,Please tell the waiter right away if you have a peanut allergy. (땅콩 알레르기가 있다면 직원에게 즉시 말씀해 주세요.),형용사: allergic (be allergic to ~에 알레르기가 있다)
+EN0459,필수,명사,ankle,발목,She twisted her ankle slightly while jogging on the uneven park path. (그녀는 울퉁불퉁한 공원 길에서 조깅하다가 발목을 살짝 삐었다.),sprain one's ankle (발목을 삐다); wrist (손목)와 짝지어 암기
+EN0460,필수,명사,bandage,"붕대, 반창고",Wash the small scrape cleanly and put a fresh bandage over it. (작은 찰과상을 깨끗이 씻고 그 위에 새 반창고를 붙이세요.),일상에서 작은 일회용 반창고는 adhesive bandage 또는 Band-Aid
+EN0461,필수,명사,clinic,"의원, 동네 병원, 진료소",There is a friendly neighborhood eye clinic right across from the station. (역 바로 건너편에 친절한 동네 안과 의원이 있다.),"대형 종합병원은 hospital, 소규모 전문 의원은 clinic"
+EN0462,필수,명사,dentist,"치과 의사, 치과",I visit the dentist every six months for a routine cleaning. (나는 정기 스케일링을 받기 위해 6개월마다 치과에 간다.),"dental clinic (치과 의원), dental floss (치실)"
+EN0463,필수,명사,fever,"열, 발열",Drink plenty of fluids and rest in bed until your fever goes down. (열이 내릴 때까지 수분을 충분히 섭취하고 침대에서 쉬세요.),"have a fever / run a fever (열이 나다), high fever (고열)"
+EN0464,필수,명사,headache,"두통, 골칫거리",Stepping outside for fresh air quickly eased my afternoon headache. (바깥에 나가 신선한 공기를 마시니 오후 두통이 금세 가라앉았다.),"have a headache (두통이 있다); ache(통증) 결합어: toothache, stomachache"
+EN0465,필수,명사,medicine,"약, 의학",Remember to take your cold medicine right after eating a warm meal. (따뜻한 식사를 한 직후에 감기약을 먹는 것을 잊지 마.),약은 eat이 아니라 take medicine으로 표현
+EN0466,필수,명사,muscle,근육,Light swimming helps build back muscles without straining your joints. (가벼운 수영은 관절에 무리를 주지 않고 등 근육을 키우는 데 도움이 된다.),발음 주의: c는 묵음(/ˈmʌsəl/); sore muscles (근육통)
+EN0467,필수,명사,pharmacy,약국,The corner pharmacy stays open late on Sundays for neighborhood residents. (모퉁이 약국은 동네 주민들을 위해 일요일에도 늦게까지 문을 연다.),"유의어: drugstore(미국), chemist(영국); pharmacist (약사)"
+EN0468,필수,명사,stomach,"위, 배, 복부",Warm peppermint tea feels very soothing when you have an upset stomach. (속이 불편할 때 따뜻한 페퍼민트 차를 마시면 속이 아주 편안해진다.),발음 주의: 끝이 /k/ 소리(/ˈstʌmək/); empty stomach (빈속)
+EN0469,필수,명사,symptom,"증상, 징후",A dry cough and tiredness are common early symptoms of a winter cold. (마른기침과 피로감은 겨울 감기의 흔한 초기 증상이다.),발음 주의: p는 약하게 발음(/ˈsɪmptəm/); mild symptom (가벼운 증상)
+EN0470,필수,명사,baggage,"수하물, 여행 짐",Passengers can collect their checked baggage at carousel number four. (승객들은 4번 수하물 찾는 곳에서 위탁 수하물을 찾을 수 있다.),불가산 명사 (baggages 불가); baggage claim (수하물 수취대)
+EN0471,필수,명사,breeze,"산들바람, 미풍",A gentle spring breeze carried the sweet scent of lilac blossoms. (부드러운 봄 산들바람이 라일락 꽃의 달콤한 향기를 실어 날랐다.),wind보다 부드럽고 기분 좋은 바람; 형용사: breezy
+EN0472,필수,명사,calendar,"달력, 일정표",I marked our family camping weekend with a bright star on the wall calendar. (벽걸이 달력에 우리 가족 캠핑 주말을 밝은 별표로 표시해 두었다.),철자 주의: 끝이 -dar (calendar); lunar calendar (음력)
+EN0473,필수,명사,campsite,"캠핑장, 야영지",We set up our green tent at a quiet campsite beside the pine forest. (우리는 소나무 숲 옆 조용한 캠핑장에 초록색 텐트를 쳤다.),camp + site 합성어; go camping (캠핑 가다)
+EN0474,필수,명사,climate,기후,This southern island enjoys a mild climate with warm winters. (이 남쪽 섬은 겨울이 따뜻한 온화한 기후를 지니고 있다.),"weather는 하루하루의 날씨, climate는 한 지역의 장기적인 기후"
+EN0475,필수,명사,crosswalk,횡단보도,Drivers must always slow down and stop for pedestrians at a crosswalk. (운전자는 횡단보도에서 보행자를 위해 항상 속도를 줄이고 멈춰야 한다.),영국식 표현: pedestrian crossing / zebra crossing
+EN0476,필수,명사,destination,"목적지, 여행지",Jeju Island is a popular autumn destination for walkers and food lovers. (제주도는 산책을 즐기는 사람과 미식가들에게 인기 있는 가을 여행지다.),"final destination (최종 목적지), reach one's destination (목적지에 닿다)"
+EN0477,필수,명사,forecast,"예보, 예측","According to the morning weather forecast, sunny skies will last all week. (아침 일기 예보에 따르면 일주일 내내 맑은 하늘이 이어질 것이다.)",weather forecast (일기 예보); 동사로도 쓰임
+EN0478,필수,명사,highway,"고속도로, 간선도로",We stopped at a highway rest area to stretch our legs and buy snacks. (우리는 다리를 풀고 간식을 사려고 고속도로 휴게소에 들렀다.),유의어: expressway / freeway; highway rest area (고속도로 휴게소)
+EN0479,필수,명사,island,섬,A short twenty-minute ferry ride takes you straight to the peaceful island. (20분간 짧게 여객선을 타면 평화로운 그 섬에 바로 도착한다.),발음 주의: s는 묵음(/ˈaɪlənd/)
+EN0480,필수,명사,journey,"여정, 여행",The scenic train journey through the snowy valley felt like a fairytale. (눈 덮인 계곡을 지나는 경치 좋은 기차 여정은 동화처럼 느껴졌다.),trip보다 길거나 이동 과정 자체를 강조하는 느낌; safe journey (안전한 여정)
+EN0481,필수,명사,luggage,"여행 가방, 짐",Packing light makes it much easier to carry your luggage up station stairs. (짐을 가볍게 싸면 역 계단으로 여행 가방을 옮기기가 훨씬 수월하다.),불가산 명사 (a piece of luggage; luggages 불가); 유의어: baggage
+EN0482,필수,명사,neighborhood,"동네, 이웃 지역",Walking our dog every morning helped us get to know the whole neighborhood. (매일 아침 강아지를 산책시키며 동네 전체를 잘 알게 되었다.),in the neighborhood (동네 근처에); 영국식 철자: neighbourhood
+EN0483,필수,명사,passenger,"승객, 탑승객",Every passenger on the tour bus received a small map of the coastal town. (관광버스의 모든 승객은 해안 마을의 작은 지도를 한 장씩 받았다.),passenger seat (조수석)
+EN0484,필수,명사,passport,여권,Always check that your passport is inside your bag before leaving for the airport. (공항으로 출발하기 전에 여권이 가방 안에 있는지 항상 확인하세요.),"passport photo (여권 사진), passport control (입국 심사대)"
+EN0485,필수,명사,picnic,"소풍, 피크닉","We packed kimbap, fresh tangerines, and tea for a spring riverside picnic. (우리는 봄 강변 소풍을 위해 김밥, 신선한 귤, 차를 챙겼다.)","go on a picnic (소풍을 가다), picnic basket (소풍 바구니)"
+EN0486,필수,명사,souvenir,기념품,I bought a handmade ceramic magnet as a souvenir from our village trip. (나는 마을 여행 기념품으로 수제 도자기 자석을 하나 샀다.),발음 주의: /ˌsuːvəˈnɪr/; souvenir shop (기념품 가게)
+EN0487,필수,명사,sunshine,"햇살, 햇빛",Bright morning sunshine streamed onto the breakfast table and cheered everyone up. (환한 아침 햇살이 아침 식탁 위로 쏟아져 모두의 기분을 북돋아 주었다.),불가산 명사; 유의어: sunlight
+EN0488,필수,명사,ticket,"표, 티켓, 승차권",Let us book our weekend train tickets early before all the window seats fill up. (창가 자리가 다 차기 전에 주말 기차표를 일찍 예매하자.),"round-trip ticket (왕복표), one-way ticket (편도표)"
+EN0489,필수,명사,traffic,"교통, 차량 통행",Leaving thirty minutes earlier helped us avoid the Monday morning traffic. (30분 일찍 출발한 덕분에 월요일 아침 교통 체증을 피할 수 있었다.),"불가산 명사; traffic jam (교통 체증), traffic light (신호등)"
+EN0490,필수,명사,vacation,"휴가, 방학",Our family is looking forward to a relaxing five-day summer vacation by the lake. (우리 가족은 호숫가에서 보내는 편안한 5일간의 여름휴가를 손꼽아 기다리고 있다.),go on vacation (휴가를 가다); 영국식 표현: holiday
+EN0491,필수,형용사,affordable,"가격이 알맞은, 감당할 수 있는",That family-run diner serves hearty and affordable home-style lunches. (저 가족 운영 식당은 든든하고 가격도 알맞은 가정식 점심을 판다.),동사 afford(여유가 되다)에서 파생; cheap보다 긍정적인 뉘앙스
+EN0492,필수,형용사,anxious,"불안한, 걱정하는, 간절히 바라는",Our rescue puppy still feels a bit anxious whenever loud thunder rolls outside. (우리 유기견은 밖에서 큰 천둥이 칠 때마다 아직도 약간 불안해한다.),"명사형: anxiety (불안, 염려); 유의어: worried / nervous"
+EN0493,필수,형용사,bitter,"쓴, (바람 등이) 살을 에는 듯한",Steeping green tea leaves too long can make the cup taste bitter. (녹차 잎을 너무 오래 우리면 차가 쓴맛이 날 수 있다.),반의어: sweet (달콤한); bitter cold (매서운 추위)
+EN0494,필수,형용사,cheerful,"쾌활한, 명랑한, 밝은",Her cheerful voice over the phone always brightens my rainy afternoons. (전화 너머 들리는 그녀의 명랑한 목소리는 비 오는 오후를 항상 환하게 해 준다.),유의어: bright / upbeat; cheer up (힘내다)
+EN0495,필수,형용사,chilly,"쌀쌀한, 으스스한",Zip up your windbreaker because the autumn air gets chilly after dusk. (해가 지고 나면 가을 공기가 쌀쌀해지니 바람막이 지퍼를 올려 입어.),cold보다 가볍게 쌀쌀한 느낌; chilly breeze (쌀쌀한 바람)
+EN0496,필수,형용사,comfortable,"편안한, 쾌적한",Wear comfortable walking shoes when you plan to explore the old town on foot. (구시가지를 걸어서 둘러볼 계획이라면 편안한 운동화를 신으세요.),반의어: uncomfortable; 명사형: comfort (편안함)
+EN0497,필수,형용사,convenient,"편리한, 가까운",Having a grocery store right across the street is super convenient. (길 건너편 바로 앞에 식료품점이 있어서 정말 편리하다.),반의어: inconvenient; convenience store (편의점)
+EN0498,필수,형용사,crowded,"붐비는, 혼잡한",The seaside promenade gets very crowded during sunny holiday weekends. (화창한 연휴 주말에는 해변 산책로가 매우 붐빈다.),be crowded with (~로 붐비다); 명사형: crowd (군중)
+EN0499,필수,형용사,curious,"호기심이 많은, 궁금한",The curious kitten sniffed every corner of the cardboard grocery box. (호기심 많은 아기 고양이가 식료품 종이 상자 구석구석 냄새를 맡았다.),be curious about (~에 대해 궁금해하다); 명사형: curiosity
+EN0500,필수,형용사,delicious,아주 맛있는,Thank you for cooking such a warm and delicious homemade dinner. (이렇게 따뜻하고 맛있는 집밥 저녁을 차려 줘서 고마워.),유의어: tasty / yummy; very delicious보다 absolutely delicious가 자연스러움
+EN0501,필수,형용사,exhausted,"기진맥진한, 녹초가 된","After moving boxes all Saturday, everyone felt completely exhausted. (토요일 내내 이삿짐 상자를 나르고 나니 모두가 완전히 녹초가 되었다.)",tired보다 훨씬 강한 피로; 지치게 만드는 일은 exhausting
+EN0502,필수,형용사,familiar,"익숙한, 친숙한",Walking past my old elementary school brought back many familiar memories. (예전 초등학교 앞을 지나가니 익숙한 추억들이 많이 떠올랐다.),be familiar with (~을 잘 알다); 반의어: unfamiliar
+EN0503,필수,형용사,foggy,"안개가 낀, 흐릿한",Drive slowly with your headlights on because the coastal road is foggy. (해안 도로에 안개가 끼어 있으니 전조등을 켜고 천천히 운전하세요.),명사형: fog (안개); 비교급 foggier
+EN0504,필수,형용사,fragile,"깨지기 쉬운, 연약한",Wrap those handmade ceramic teacups in soft paper because they are fragile. (저 수제 도자기 찻잔들은 깨지기 쉬우니 부드러운 종이로 감싸 줘.),택배 상자 스티커 문구: Fragile — Handle with Care (파손 주의)
+EN0505,필수,형용사,generous,"관대한, 넉넉한, 후한",Our neighborhood cafe always gives generous portions of fresh fruit salad. (우리 동네 카페는 항상 신선한 과일 샐러드를 넉넉한 양으로 준다.),반의어: stingy / mean; 명사형: generosity (관대함)
+EN0506,필수,형용사,grateful,"감사하는, 고마워하는",I am truly grateful for the kind neighbor who watered our plants. (우리 화분에 물을 주신 친절한 이웃분께 진심으로 감사드린다.),be grateful to + 사람 + for + 일; 유의어: thankful
+EN0507,필수,형용사,humid,"습한, 후덥지근한",July afternoons often feel hot and humid right before a summer shower. (7월 오후는 여름 소나기가 오기 직전에 종종 덥고 습하게 느껴진다.),반의어: dry; 명사형: humidity (습도)
+EN0508,필수,형용사,lonely,"외로운, 쓸쓸한",Adopting a gentle cat kept my grandmother from feeling lonely at home. (온순한 고양이를 입양한 덕분에 할머니께서 집에서 외로워하지 않으신다.),-ly로 끝나지만 부사가 아니라 형용사; alone(혼자인 상태)과 구별
+EN0509,필수,형용사,messy,"지저분한, 어질러진",Baking homemade pizza is fun even if the kitchen counter gets a little messy. (주방 조리대가 조금 어질러져도 집에서 피자를 굽는 것은 재미있다.),반의어: tidy / neat (깔끔한); 명사형: mess (엉망인 상태)
+EN0510,필수,형용사,peaceful,"평화로운, 고요한",Listening to birds sing at dawn makes our backyard feel wonderfully peaceful. (새벽에 새 지저귀는 소리를 들으면 우리 뒷마당이 놀랄 만큼 평화롭게 느껴진다.),명사형: peace (평화); 유의어: calm / tranquil
+EN0511,필수,부사,abroad,"해외로, 외국에서",My cousin plans to travel abroad for the first time next autumn. (내 사촌은 내년 가을에 생애 처음으로 해외여행을 갈 계획이다.),부사이므로 go to abroad가 아니라 go abroad로 사용
+EN0512,필수,부사,accidentally,"우연히, 실수로",I accidentally left my umbrella on the bench at the bus stop. (실수로 버스 정류장 벤치에 우산을 두고 왔다.),유의어: by accident / by mistake; 반의어: on purpose (일부러)
+EN0513,필수,부사,downstairs,"아래층으로, 아래층에",Come downstairs quickly because the waffles are hot off the iron. (와플이 막 구워져 따뜻하니 빨리 아래층으로 내려와.),반의어: upstairs (위층으로/위층에); 전치사 to 없이 사용
+EN0514,필수,부사,eventually,"결국, 마침내","After a cloudy morning, the warm afternoon sun eventually broke through. (흐린 아침이 지난 뒤 결국 따뜻한 오후 햇살이 구름을 뚫고 비추었다.)",유의어: finally / in the end
+EN0515,필수,부사,fortunately,"다행히도, 운 좋게도","Fortunately, the rain stopped just ten minutes before the outdoor concert began. (다행히도 야외 음악회가 시작되기 딱 10분 전에 비가 그쳤다.)",반의어: unfortunately (불행히도); 유의어: luckily
+EN0516,필수,부사,nearby,"가까운 곳에, 인근에",Let us grab fresh fruit from the farmers' stand located nearby. (가까운 곳에 있는 농산물 직판장에서 신선한 과일을 사자.),형용사로도 사용 가능 (a nearby park 인근 공원)
+EN0517,필수,부사,occasionally,"가끔, 이따금",We occasionally treat ourselves to homemade waffles on rainy weekends. (우리는 비 오는 주말에 가끔 집에서 와플을 만들어 먹으며 기분을 낸다.),"유의어: sometimes / once in a while; 철자 주의: c 두 개, s 하나"
+EN0518,필수,부사,upstairs,"위층으로, 위층에",She carried the clean laundry basket upstairs to the bedrooms. (그녀는 깨끗한 빨래 바구니를 위층 침실들로 들고 올라갔다.),반의어: downstairs; upstairs neighbor (위층 이웃)
+EN0519,필수,접속사,although,"비록 ~일지라도, ~임에도 불구하고","Although the mountain breeze was cool, walking briskly kept us warm. (산바람이 서늘했지만 활기차게 걸으니 몸이 따뜻하게 유지되었다.)",뒤에 주어+동사 절이 옴; although와 but은 한 문장에 함께 쓰지 않음
+EN0520,필수,접속사,unless,"~하지 않는 한, 만약 ~이 아니면",We will hold the neighborhood picnic outdoors unless heavy rain starts. (폭우가 내리지 않는 한 동네 소풍을 야외에서 열 것이다.),if ... not과 같은 의미이므로 unless 절 안에 부정어를 중복하지 않도록 주의
+EN0521,필수,명사,agenda,"안건, 의제",Let us review the main items on today's meeting agenda. (오늘 회의 안건의 주요 항목을 검토합시다.),"on the agenda(안건에 오른), hidden agenda(숨은 의도)"
+EN0522,필수,명사,budget,예산,We need to cut unnecessary costs to stay within budget. (예산 범위 내에 머무르려면 불필요한 비용을 줄여야 합니다.),"within budget(예산 내에서), tight budget(빠듯한 예산)"
+EN0523,필수,명사,client,"고객, 의뢰인",Our team prepared a clear presentation for the new client. (우리 팀은 신규 고객을 위해 명확한 발표 자료를 준비했습니다.),"유의어: customer(일반 소비자), client는 주로 전문 서비스 의뢰인"
+EN0524,필수,명사,colleague,직장 동료,I asked a senior colleague for advice on the report. (나는 보고서에 대해 선배 동료에게 조언을 구했습니다.),유의어: coworker / 파생어: collegial(동료애가 있는)
+EN0525,필수,명사,deadline,마감 기한,Please submit your final draft before Friday's deadline. (금요일 마감 기한 전에 최종 초안을 제출해 주세요.),"meet a deadline(마감을 지키다), miss a deadline(마감을 놓치다)"
+EN0526,필수,명사,feedback,"피드백, 의견",Constructive feedback helps every member grow faster. (건설적인 피드백은 모든 구성원이 더 빠르게 성장하도록 돕습니다.),불가산 명사로 a feedback이라 쓰지 않고 some feedback 사용
+EN0527,필수,명사,interview,"면접, 인터뷰",She practiced common questions ahead of her job interview. (그녀는 취업 면접을 앞두고 자주 나오는 질문을 연습했습니다.),"파생어: interviewer(면접관), interviewee(면접자)"
+EN0528,필수,명사,manager,"관리자, 매니저",The project manager assigns tasks according to each strength. (프로젝트 매니저는 각자의 강점에 따라 업무를 배정합니다.),"파생어: manage(관리하다), management(경영, 관리)"
+EN0529,필수,명사,schedule,"일정, 스케줄",We finished the software update ahead of schedule. (우리는 예정된 일정보다 앞서 소프트웨어 업데이트를 마쳤습니다.),"ahead of schedule(예정보다 앞선), behind schedule(일정이 지연된)"
+EN0530,필수,명사,strategy,전략,A clear marketing strategy is vital for entering new markets. (명확한 마케팅 전략은 신규 시장 진입에 필수적입니다.),"파생어: strategic(전략적인) / 유의어: plan, tactic"
+EN0531,필수,동사,launch,"출시하다, 착수하다",The company plans to launch its electric sedan next spring. (그 회사는 내년 봄에 전기 세단을 출시할 계획입니다.),명사로도 쓰임: product launch(제품 출시)
+EN0532,필수,명사,proposal,"제안, 제안서",The board approved our proposal to expand remote work. (이사회는 원격 근무를 확대하자는 우리 제안서를 승인했습니다.),"동사: propose(제안하다) / 유의어: suggestion, offer"
+EN0533,필수,명사,career,"경력, 직업",He built a successful career in renewable energy engineering. (그는 재생 에너지 공학 분야에서 성공적인 경력을 쌓았습니다.),"career path(진로), career change(이직, 전직)"
+EN0534,필수,명사,department,"부서, 학과",Please forward this invoice to the accounting department. (이 청구서를 회계 부서로 전달해 주시기 바랍니다.),"약어: dept. / 유의어: division, section"
+EN0535,필수,명사,employee,"직원, 고용인",Every new employee completes a two-week orientation course. (모든 신입 직원은 2주간의 오리엔테이션 과정을 이수합니다.),반의어: employer(고용주) / 동사: employ(고용하다)
+EN0536,필수,명사,employer,"고용주, 회사",A responsible employer prioritizes workplace safety and fairness. (책임감 있는 고용주는 직장 내 안전과 공정성을 최우선으로 둡니다.),"파생어: employment(고용), unemployment(실업)"
+EN0537,필수,명사,salary,"급여, 연봉",They offered a competitive salary along with annual bonuses. (그들은 연간 보너스와 함께 경쟁력 있는 연봉을 제안했습니다.),"비교: wage(시급·주급), salary(월급·연봉)"
+EN0538,필수,명사,task,"업무, 과업",Breaking a large task into smaller steps reduces stress. (큰 업무를 작은 단계로 나누면 스트레스가 줄어듭니다.),"유의어: assignment, duty / multitasking(다중 작업)"
+EN0539,필수,명사,staff,"직원들, 인력",The hotel staff greeted every guest with warm professionalism. (호텔 직원들은 모든 투숙객을 따뜻한 전문성으로 맞이했습니다.),집합 명사로 직원 전체를 뜻하며 개별 직원은 a staff member
+EN0540,필수,명사,skill,"기술, 숙련도",Strong communication skills are valued in nearly every field. (뛰어난 의사소통 기술은 거의 모든 분야에서 높이 평가됩니다.),"파생어: skilled(숙련된), skillful(능숙한)"
+EN0541,필수,명사,profession,"전문직, 직업",Medicine is a demanding profession that requires lifelong study. (의학은 평생 공부가 필요한 힘든 전문직입니다.),"파생어: professional(전문적인, 전문가)"
+EN0542,필수,동사,promote,"홍보하다, 승진시키다, 촉진하다",The campaign aims to promote eco-friendly habits among commuters. (그 캠페인은 통근자들 사이에 친환경 습관을 장려하는 것을 목표로 합니다.),"파생어: promotion(승진, 홍보) / be promoted to(~로 승진하다)"
+EN0543,필수,동사,retire,"은퇴하다, 퇴직하다","After thirty years of teaching, my mentor decided to retire. (30년간의 교직 생활 후 나의 멘토는 은퇴하기로 결심했습니다.)","파생어: retirement(은퇴), retired(은퇴한)"
+EN0544,필수,동사,manage,"관리하다, 가까스로 해내다",She managed to finish the audit despite the short notice. (그녀는 촉박한 통보에도 불구하고 감사를 가까스로 마쳤습니다.),manage to + 동사원형(가까스로 ~해내다)
+EN0545,필수,동사,organize,"조직하다, 정리하다, 주최하다",Volunteers helped organize the regional job fair last weekend. (자원봉사자들이 지난 주말 지역 취업 박람회 개최를 도왔습니다.),"파생어: organization(조직, 단체), organized(체계적인)"
+EN0546,필수,동사,provide,"제공하다, 공급하다",The manual provides step-by-step instructions for beginners. (그 매뉴얼은 초보자를 위한 단계별 지침을 제공합니다.),provide A with B = provide B for A(A에게 B를 제공하다)
+EN0547,필수,동사,require,"요구하다, 필요로 하다",This position requires fluency in both Korean and English. (이 직무는 한국어와 영어 모두의 유창함을 요구합니다.),"파생어: requirement(요구 조건, 필수 요건)"
+EN0548,필수,동사,offer,"제안하다, 제공하다",The library offers free workshops on digital literacy every month. (도서관은 매달 디지털 문해력에 관한 무료 워크숍을 제공합니다.),"job offer(채용 제안), special offer(특별 할인 행사)"
+EN0549,필수,동사,approve,"승인하다, 찬성하다",The director approved the travel request within an hour. (부장은 한 시간 만에 출장 요청을 승인했습니다.),파생어: approval(승인) / 반의어: disapprove(반대하다)
+EN0550,필수,동사,submit,"제출하다, 복종하다",Applicants must submit their resumes through the online portal. (지원자들은 온라인 포털을 통해 이력서를 제출해야 합니다.),"파생어: submission(제출, 제출물) / 유의어: hand in, turn in"
+EN0551,필수,명사,benefit,"혜택, 이점, 수당",Regular stretching brings long-term benefits to office workers. (규칙적인 스트레칭은 직장인에게 장기적인 이점을 가져다줍니다.),동사로도 쓰임: benefit from(~로부터 혜택을 얻다) / 형용사: beneficial
+EN0552,필수,명사,consumer,소비자,Modern consumers pay close attention to product sustainability. (현대 소비자들은 제품의 지속 가능성에 세심한 주의를 기울입니다.),동사: consume(소비하다) / 명사: consumption(소비)
+EN0553,필수,명사,contract,"계약, 계약서",Read every clause carefully before signing the lease contract. (임대 계약서에 서명하기 전에 모든 조항을 주의 깊게 읽으세요.),"sign a contract(계약서에 서명하다), renew a contract(계약을 갱신하다)"
+EN0554,필수,명사,credit,"신용, 공로, 학점",She deserves full credit for solving the delivery bottleneck. (그녀는 배송 병목 현상을 해결한 공로를 온전히 인정받을 자격이 있습니다.),"take credit for(~의 공을 차지하다), credit score(신용 점수)"
+EN0555,필수,명사,currency,"통화, 화폐",Travelers should check the exchange rate before buying local currency. (여행자는 현지 화폐를 환전하기 전에 환율을 확인해야 합니다.),"foreign currency(외화), digital currency(디지털 화폐)"
+EN0556,필수,명사,economy,"경제, 절약",Small businesses play a crucial role in the local economy. (소상공인은 지역 경제에서 핵심적인 역할을 수행합니다.),"파생어: economic(경제의), economical(절약하는, 경제적인)"
+EN0557,필수,동사,export,수출하다,South Korea exports semiconductors and electric vehicles worldwide. (한국은 전 세계로 반도체와 전기차를 수출합니다.),반의어: import(수입하다) / 명사일 때 강세가 첫 음절
+EN0558,필수,동사,import,"수입하다, 불러오다",The roastery imports specialty coffee beans directly from Ethiopia. (그 로스터리는 에티오피아에서 스페셜티 원두를 직접 수입합니다.),IT에서는 데이터나 파일을 '불러오다'라는 뜻으로도 자주 쓰임
+EN0559,필수,형용사,global,"세계적인, 전반적인",Supply chain delays can affect global electronics prices overnight. (공급망 지연은 하룻밤 사이에 전 세계 전자제품 가격에 영향을 미칠 수 있습니다.),파생어: globalization(세계화) / 반의어: local(지역의)
+EN0560,필수,명사,impact,"영향, 충격",Remote work has had a lasting impact on urban commuting patterns. (원격 근무는 도시 통근 패턴에 지속적인 영향을 미쳤습니다.),"have an impact on(~에 영향을 미치다) / 유의어: effect, influence"
+EN0561,필수,명사,income,"소득, 수입",Tracking monthly income and spending is the first step to saving. (월간 소득과 지출을 기록하는 것이 저축의 첫걸음입니다.),"household income(가구 소득), passive income(불로소득, 수동 소득)"
+EN0562,필수,동사,invest,투자하다,The city will invest heavily in public transit over the next decade. (시는 향후 10년간 대중교통에 대규모로 투자할 것입니다.),"invest in(~에 투자하다) / 파생어: investment(투자), investor(투자자)"
+EN0563,필수,명사,policy,"정책, 방침, 약관",Please check the store's refund policy before opening the box. (상자를 열기 전에 매장의 환불 정책을 확인하세요.),"privacy policy(개인정보 처리방침), public policy(공공 정책)"
+EN0564,필수,명사,profit,"이익, 수익",Higher efficiency helped the bakery double its annual profit. (효율성 향상 덕분에 그 제과점은 연간 수익을 두 배로 늘렸습니다.),"반의어: loss(손실) / 파생어: profitable(수익성 있는), nonprofit(비영리의)"
+EN0565,필수,명사,resource,"자원, 자료",Clean fresh water is a precious natural resource we must protect. (깨끗한 담수는 우리가 지켜야 할 소중한 천연자원입니다.),"human resources(인적 자원, HR), resourceful(지략이 풍부한)"
+EN0566,필수,명사,supply,"공급, 물자","When supply falls below demand, market prices usually rise. (공급이 수요보다 부족해지면 시장 가격은 보통 상승합니다.)",supply and demand(수요와 공급) / 동사: supply(공급하다)
+EN0567,필수,명사,demand,"수요, 요구",Demand for skilled data analysts has grown steadily this year. (숙련된 데이터 분석가에 대한 수요가 올해 꾸준히 증가했습니다.),"in high demand(수요가 높은) / 형용사: demanding(힘든, 요구가 많은)"
+EN0568,필수,명사,tax,세금,Freelancers must file their income tax returns every May. (프리랜서는 매년 5월에 종합소득세 신고를 해야 합니다.),"value-added tax(부가가치세, VAT), tax exemption(면세)"
+EN0569,필수,명사,trade,"무역, 거래, 직종",Fair trade policies help farmers earn a stable livelihood. (공정 무역 정책은 농부들이 안정적인 생계를 유지하도록 돕습니다.),"trade-off(상충 관계, 타협), free trade(자유 무역)"
+EN0570,필수,명사,expense,"비용, 지출",Keep all receipts so the firm can cover your travel expenses. (회사가 출장 비용을 정산할 수 있도록 모든 영수증을 보관하세요.),"at the expense of(~을 희생하여) / 유의어: cost, expenditure"
+EN0571,필수,동사,purchase,"구매하다, 구입하다",Customers can purchase tickets online up to one hour before departure. (고객은 출발 1시간 전까지 온라인으로 티켓을 구매할 수 있습니다.),buy보다 격식 있는 표현 / 명사로도 쓰임: make a purchase
+EN0572,필수,명사,value,"가치, 가격",Good design adds lasting value to everyday household objects. (좋은 디자인은 일상 생활용품에 오래가는 가치를 더합니다.),"파생어: valuable(귀중한), invaluable(값을 매길 수 없을 만큼 귀한)"
+EN0573,필수,명사,citizen,"시민, 국민",Every citizen has both rights and responsibilities in a democracy. (민주주의에서 모든 시민은 권리와 의무를 모두 가집니다.),파생어: citizenship(시민권)
+EN0574,필수,명사,community,"지역 사회, 공동체",The community garden brings neighbors of all ages together. (지역 사회 텃밭은 모든 연령대의 이웃을 하나로 모읍니다.),"local community(지역 사회), online community(온라인 커뮤니티)"
+EN0575,필수,명사,government,"정부, 통치",The government introduced new subsidies for solar panel installations. (정부는 태양광 패널 설치를 위한 새로운 보조금을 도입했습니다.),"동사: govern(통치하다) / 명사: governance(거버넌스, 지배구조)"
+EN0576,필수,명사,industry,"산업, 업계, 근면",The logistics industry is rapidly adopting automated sorting robots. (물류 산업은 자동화 분류 로봇을 빠르게 도입하고 있습니다.),형용사 구분: industrial(산업의) vs industrious(근면한)
+EN0577,필수,명사,region,"지역, 지방",This coastal region is famous for its mild winters and seafood. (이 해안 지역은 온화한 겨울과 해산물로 유명합니다.),"파생어: regional(지역의) / 유의어: area, district, zone"
+EN0578,필수,명사,environment,환경,A calm study environment makes it much easier to stay focused. (차분한 학습 환경은 집중력을 유지하는 것을 훨씬 쉽게 만듭니다.),"파생어: environmental(환경의), environmentalist(환경 운동가)"
+EN0579,필수,명사,issue,"문제, 쟁점, 발행호",Engineers fixed the login issue before peak traffic arrived. (엔지니어들은 최대 트래픽이 몰리기 전에 로그인 문제를 해결했습니다.),"동사: issue(발급하다, 발표하다) / at issue(논쟁 중인)"
+EN0580,필수,명사,opportunity,기회,Attending the conference was a great opportunity to meet researchers. (그 학회에 참석한 것은 연구자들을 만날 좋은 기회였습니다.),seize an opportunity(기회를 잡다) / 유의어: chance
+EN0581,필수,명사,option,"선택지, 옵션",We explored several financing options before choosing the safest one. (우리는 가장 안전한 방안을 고르기 전에 여러 자금 조달 선택지를 검토했습니다.),파생어: optional(선택적인) / 반의어: mandatory(필수적인)
+EN0582,필수,명사,quality,"품질, 자질",Strict inspection ensures consistent quality across every batch. (엄격한 검사는 모든 생산 묶음에서 일관된 품질을 보장합니다.),반의어 대조: quality(질) vs quantity(양)
+EN0583,필수,명사,quantity,"수량, 양",Ordering materials in large quantities lowers the unit cost. (자재를 대량으로 주문하면 단가가 낮아집니다.),in large quantities(대량으로) / 파생어: quantitative(정량적인)
+EN0584,필수,명사,rate,"비율, 속도, 요금",The clinic saw a sharp drop in the infection rate this quarter. (그 병원은 이번 분기에 감염률이 급격히 하락하는 것을 확인했습니다.),"interest rate(이자율), exchange rate(환율), at any rate(어쨌든)"
+EN0585,필수,명사,risk,"위험, 리스크",Diversifying your savings helps reduce overall financial risk. (저축을 분산하는 것은 전반적인 재무 위험을 줄이는 데 도움이 됩니다.),"take a risk(위험을 감수하다), at risk(위험에 처한)"
+EN0586,필수,명사,role,역할,Good lighting plays a vital role in reducing eye strain. (좋은 조명은 눈의 피로를 줄이는 데 핵심적인 역할을 합니다.),play a role in(~에서 역할을 하다)
+EN0587,필수,명사,service,"서비스, 봉사, 근무",Prompt customer service builds lasting trust in a brand. (신속한 고객 서비스는 브랜드에 대한 지속적인 신뢰를 쌓습니다.),"public service(공공 서비스), out of service(고장 난, 운행 중단된)"
+EN0588,필수,명사,situation,"상황, 처지",Stay calm and assess the situation before making a hasty decision. (성급한 결정을 내리기 전에 침착함을 유지하고 상황을 평가하세요.),"유의어: circumstance, condition"
+EN0589,필수,명사,solution,"해결책, 용액",Both sides worked late to find a practical solution to the dispute. (양측은 분쟁에 대한 실용적인 해결책을 찾기 위해 늦게까지 일했습니다.),solution to(~에 대한 해결책) / 동사: solve(해결하다)
+EN0590,필수,명사,source,"출처, 원천, 근원",Always cite a reliable source when quoting statistics in an essay. (에세이에 통계를 인용할 때는 항상 신뢰할 수 있는 출처를 밝히세요.),"renewable energy source(재생 에너지원), open-source(오픈소스)"
+EN0591,필수,명사,standard,"기준, 표준",All exported toys must meet strict international safety standards. (수출되는 모든 장난감은 엄격한 국제 안전 기준을 충족해야 합니다.),"standard of living(생활 수준), up to standard(기준에 부합하는)"
+EN0592,필수,명사,status,"상태, 지위",You can track your delivery status using the order number. (주문 번호를 이용해 배송 상태를 조회할 수 있습니다.),"social status(사회적 지위), status quo(현상 유지)"
+EN0593,필수,명사,structure,"구조, 건축물",A logical essay structure guides readers smoothly through your point. (논리적인 에세이 구조는 독자를 주장의 흐름에 따라 매끄럽게 이끕니다.),"파생어: structural(구조적인), infrastructure(기반 시설)"
+EN0594,필수,명사,system,"체계, 시스템, 제도",The hospital upgraded its reservation system to shorten wait times. (병원은 대기 시간을 줄이기 위해 예약 시스템을 업그레이드했습니다.),파생어: systematic(체계적인)
+EN0595,필수,명사,target,"목표, 대상",Our sales team exceeded its quarterly target by twelve percent. (우리 영업팀은 분기 목표를 12퍼센트 초과 달성했습니다.),"target audience(목표 독자층·고객층), on target(목표대로 진행 중인)"
+EN0596,필수,명사,term,"용어, 기간, 조건",Please review the payment terms listed at the bottom of the page. (페이지 하단에 기재된 결제 조건을 검토해 주세요.),"in terms of(~의 관점에서), long-term(장기적인)"
+EN0597,필수,명사,trend,"추세, 경향, 유행",Minimalist packaging is a growing trend in the cosmetics market. (미니멀한 포장은 화장품 시장에서 확산 중인 추세입니다.),set a trend(유행을 선도하다) / 형용사: trendy(유행하는)
+EN0598,필수,명사,method,"방법, 방식",Active recall is a proven method for retaining new vocabulary. (능동적 회상은 새로운 어휘를 오래 기억하는 검증된 방법입니다.),"유의어: approach, technique, way / 파생어: methodology(방법론)"
+EN0599,필수,명사,research,"연구, 조사",Recent research shows that short naps can improve afternoon focus. (최근 연구는 짧은 낮잠이 오후 집중력을 높일 수 있음을 보여줍니다.),불가산 명사로 do/conduct research 사용 / 파생어: researcher(연구자)
+EN0600,필수,명사,summary,"요약, 개요",Include a brief executive summary at the beginning of the report. (보고서 첫머리에 간략한 핵심 요약을 포함하세요.),in summary(요약하자면) / 동사: summarize(요약하다)
+EN0601,필수,명사,theory,"이론, 학설","The idea sounds promising in theory, yet it needs field testing. (그 아이디어는 이론상으로는 유망해 보이지만 현장 시험이 필요합니다.)",in theory(이론상으로는) vs in practice(실제로는) / 형용사: theoretical
+EN0602,필수,명사,evidence,"증거, 근거",Scientists gathered strong evidence supporting the climate model. (과학자들은 그 기후 모델을 뒷받침하는 강력한 증거를 수집했습니다.),불가산 명사 / 형용사: evident(분명한)
+EN0603,필수,명사,lecture,"강의, 강연",Professor Kim delivered an engaging lecture on behavioral economics. (김 교수님은 행동경제학에 관한 흥미로운 강의를 진행했습니다.),"attend a lecture(강의를 듣다), give/deliver a lecture(강의하다)"
+EN0604,필수,명사,concept,"개념, 구상",The diagram helped students grasp a difficult physics concept. (그 도표는 학생들이 어려운 물리학 개념을 이해하는 데 도움이 되었습니다.),"파생어: conceptual(개념적인) / 유의어: notion, idea"
+EN0605,필수,명사,device,"장치, 기기",Sync your notes automatically across every mobile device you own. (소유한 모든 모바일 기기에서 메모를 자동으로 동기화하세요.),"유의어: gadget, appliance / wearable device(웨어러블 기기)"
+EN0606,필수,명사,feature,"기능, 특징",Offline gesture control is the standout feature of this app. (오프라인 제스처 제어는 이 앱의 돋보이는 기능입니다.),"동사: feature(~을 특징으로 하다, 특집으로 다루다)"
+EN0607,필수,명사,network,"네트워크, 연결망",A reliable wireless network is essential for smooth video calls. (안정적인 무선 네트워크는 원활한 화상 통화에 필수적입니다.),"동사: network(인맥을 쌓다, 연결하다)"
+EN0608,필수,명사,platform,"플랫폼, 승강장",Creators use the platform to share educational videos worldwide. (크리에이터들은 전 세계에 교육 영상을 공유하기 위해 그 플랫폼을 사용합니다.),cross-platform(크로스 플랫폼의)
+EN0609,필수,명사,privacy,"사생활, 개인정보 보호",On-device processing protects user privacy without needing servers. (온디바이스 처리는 서버 없이도 사용자 개인정보를 보호합니다.),형용사: private(사적인) / invade someone's privacy(사생활을 침해하다)
+EN0610,필수,동사,achieve,"달성하다, 성취하다",Consistent daily practice helps you achieve ambitious language goals. (꾸준한 매일의 연습은 야심 찬 언어 목표를 달성하도록 돕습니다.),"파생어: achievement(성취, 업적) / 유의어: accomplish, attain"
+EN0611,필수,동사,adapt,"적응하다, 개조하다",Teams that adapt quickly to market shifts stay competitive. (시장 변화에 빠르게 적응하는 팀이 경쟁력을 유지합니다.),"adapt to(~에 적응하다) / 혼동 주의: adopt(채택하다, 입양하다)"
+EN0612,필수,동사,admit,"인정하다, 입장을 허가하다",He was brave enough to admit his mistake during the review. (그는 검토 회의 중 자신의 실수를 인정할 만큼 용감했습니다.),"admit + 동명사(~한 것을 인정하다) / 파생어: admission(인정, 입장)"
+EN0613,필수,동사,adopt,"채택하다, 입양하다",More schools are starting to adopt interactive digital textbooks. (더 많은 학교가 양방향 디지털 교과서를 채택하기 시작했습니다.),"파생어: adoption(채택, 입양) / 혼동 주의: adapt(적응하다)"
+EN0614,필수,동사,appreciate,"감사하다, 진가를 알아보다",We truly appreciate your patience while we resolved the outage. (장애를 해결하는 동안 기다려 주신 점 진심으로 감사드립니다.),appreciate + 사물/동명사(사람을 목적어로 쓰지 않음) / 명사: appreciation
+EN0615,필수,동사,approach,"접근하다, 다가가다",Try to approach the puzzle from a fresh angle if you get stuck. (막힐 때는 새로운 각도에서 그 문제에 접근해 보세요.),타동사로 approach to라고 쓰지 않음 / 명사: approach(접근법)
+EN0616,필수,동사,assume,"추정하다, 당연하게 여기다, 맡다",Never assume that everyone understands technical jargon automatically. (모든 사람이 전문 용어를 당연히 이해할 것이라고 추정하지 마세요.),"파생어: assumption(가정, 추정)"
+EN0617,필수,동사,attempt,시도하다,The climbers will attempt to reach the summit before noon. (등반가들은 정오 전에 정상에 오르기를 시도할 것입니다.),attempt to + 동사원형 / 명사로도 쓰임: make an attempt
+EN0618,필수,동사,attract,"끌어들이다, 매료시키다",The new science museum attracts thousands of visitors every week. (새 과학 박물관은 매주 수천 명의 방문객을 끌어들입니다.),"파생어: attractive(매력적인), attraction(명소, 매력)"
+EN0619,필수,동사,combine,"결합하다, 겸비하다",The course combines clear grammar lessons with practical speaking drills. (그 강좌는 명쾌한 문법 수업과 실용적인 말하기 훈련을 결합합니다.),"combine A with B / 파생어: combination(조합, 결합)"
+EN0620,필수,동사,communicate,"의사소통하다, 전달하다",Clear emails help remote teams communicate without misunderstandings. (명확한 이메일은 원격 팀이 오해 없이 소통하도록 돕습니다.),"파생어: communication(의사소통), communicative(소통에 적극적인)"
+EN0621,필수,동사,compare,"비교하다, 비유하다",Always compare battery life and warranty terms before buying a laptop. (노트북을 사기 전에 항상 배터리 수명과 보증 조건을 비교하세요.),"compare A with B(비교하다), compare A to B(비유하다) / 명사: comparison"
+EN0622,필수,동사,compete,경쟁하다,Local cafes compete by offering freshly roasted single-origin beans. (지역 카페들은 갓 볶은 싱글 오리진 원두를 제공하며 경쟁합니다.),"파생어: competition(경쟁), competitive(경쟁력 있는), competitor(경쟁자)"
+EN0623,필수,동사,concentrate,"집중하다, 농축하다",Turning off phone alerts makes it easier to concentrate on reading. (휴대폰 알림을 끄면 독서에 집중하기가 더 쉬워집니다.),concentrate on(~에 집중하다) / 명사: concentration(집중력)
+EN0624,필수,동사,confirm,"확인하다, 확정하다",Please reply by noon to confirm your attendance at the seminar. (세미나 참석 여부를 확정하려면 정오까지 회신해 주세요.),"파생어: confirmation(확인, 확정) / 유의어: verify"
+EN0625,필수,동사,confuse,"혼동하다, 혼란스럽게 하다",Similar spellings often confuse learners who are new to English. (비슷한 철자는 영어를 처음 배우는 학습자들을 자주 혼란스럽게 합니다.),"confuse A with B(A를 B와 혼동하다) / 형용사: confused, confusing"
+EN0626,필수,동사,connect,"연결하다, 관련짓다",The new rail line connects the airport directly to central Seoul. (새 철도 노선은 공항과 서울 도심을 직접 연결합니다.),"파생어: connection(연결, 인맥) / 반의어: disconnect(연결을 끊다)"
+EN0627,필수,동사,consider,"고려하다, 여기다",We should consider both speed and accuracy when picking an algorithm. (알고리즘을 고를 때 속도와 정확성을 모두 고려해야 합니다.),consider + 동명사(~하는 것을 고려하다) / 형용사: considerate(사려 깊은)
+EN0628,필수,동사,contain,"포함하다, 들어 있다, 억제하다",This herbal tea contains no caffeine or artificial sweeteners. (이 허브차에는 카페인이나 인공 감미료가 들어 있지 않습니다.),"파생어: container(용기, 컨테이너) / 유의어: include"
+EN0629,필수,동사,contribute,"기여하다, 기부하다, 원인이 되다",Every volunteer contributed valuable time to the neighborhood cleanup. (모든 자원봉사자가 동네 정화 활동에 소중한 시간을 기여했습니다.),"contribute to + 명사/동명사 / 파생어: contribution(기여, 공헌)"
+EN0630,필수,동사,convince,"설득하다, 납득시키다",Clear test results convinced the team to adopt the simpler design. (명확한 테스트 결과 덕분에 팀은 더 단순한 설계를 채택하기로 납득했습니다.),convince A of B / convince A to + 동사 / 형용사: convincing(설득력 있는)
+EN0631,필수,동사,cooperate,"협력하다, 협조하다",Neighboring towns agreed to cooperate on flood prevention projects. (인접 마을들은 홍수 예방 사업에 협력하기로 합의했습니다.),"파생어: cooperation(협력), cooperative(협조적인)"
+EN0632,필수,동사,decline,"거절하다, 감소하다, 하락하다",She politely declined the invitation due to a prior family commitment. (그녀는 선약된 가족 일정 때문에 그 초대를 정중히 거절했습니다.),"명사로도 쓰임: in decline(쇠퇴 중인) / 유의어: refuse, decrease"
+EN0633,필수,동사,defend,"방어하다, 옹호하다",The lawyer worked tirelessly to defend the whistleblower's rights. (변호사는 내부 고발자의 권리를 옹호하기 위해 쉼 없이 일했습니다.),"파생어: defense(방어), defensive(방어적인)"
+EN0634,필수,동사,delay,"지연시키다, 미루다",Heavy fog forced the airport to delay several morning departures. (짙은 안개로 인해 공항은 여러 오전 출발편을 지연시켜야 했습니다.),"delay + 동명사 / 유의어: postpone, put off"
+EN0635,필수,동사,deny,"부인하다, 거부하다",The spokesperson denied any plans to close the regional branch. (대변인은 지역 지점을 폐쇄할 계획이 있다는 설을 부인했습니다.),"deny + 동명사 / 파생어: denial(부인, 거부)"
+EN0636,필수,동사,depend,"의존하다, ~에 달려 있다",The final hiking route will depend on tomorrow's weather forecast. (최종 등산 경로는 내일 일기 예보에 따라 달라질 것입니다.),"depend on(~에 의존하다) / 파생어: dependent(의존적인), independent(독립적인)"
+EN0637,필수,동사,deserve,"~할 자격이 있다, ~을 받을 만하다","After months of intense training, the athletes deserve a proper rest. (몇 달간의 강도 높은 훈련 끝에 선수들은 충분한 휴식을 누릴 자격이 있습니다.)",진행형으로 잘 쓰지 않는 상태 동사
+EN0638,필수,동사,determine,"결정하다, 알아내다, 결심하다",Blood tests help doctors determine the exact cause of fatigue. (혈액 검사는 의사가 피로의 정확한 원인을 알아내는 데 도움을 줍니다.),be determined to(~하기로 굳게 결심하다) / 명사: determination(결단력)
+EN0639,필수,동사,develop,"개발하다, 발전시키다, 생기다",Engineers worked together to develop a quieter cooling fan. (엔지니어들은 더 조용한 냉각 팬을 개발하기 위해 협업했습니다.),"파생어: development(개발, 발전), developer(개발자)"
+EN0640,필수,동사,discuss,"논의하다, 토론하다",Let us discuss the quarterly figures during tomorrow's briefing. (내일 브리핑 시간에 분기 실적 수치를 논의합시다.),타동사로 discuss about이라 쓰지 않음 / 명사: discussion(토론)
+EN0641,필수,동사,display,"전시하다, 표시하다, 드러내다",The smart watch can display your heart rate in bright sunlight. (그 스마트워치는 밝은 햇빛 아래에서도 심박수를 표시할 수 있습니다.),"on display(전시 중인) / 유의어: exhibit, show"
+EN0642,필수,동사,encourage,"격려하다, 장려하다",Mentors encourage students to ask curious questions without hesitation. (멘토들은 학생들이 망설임 없이 호기심 어린 질문을 하도록 격려합니다.),"encourage A to + 동사 / 반의어: discourage(낙담시키다, 막다)"
+EN0643,필수,동사,ensure,"보장하다, 확실하게 하다",Double-checking the cables will ensure a stable audio recording. (케이블을 재확인하면 안정적인 음성 녹음을 보장할 수 있습니다.),"혼동 주의: assure(안심시키다), insure(보험에 들다)"
+EN0644,필수,동사,establish,"설립하다, 확립하다",The founders established clear ethical guidelines from day one. (창업자들은 첫날부터 명확한 윤리 지침을 확립했습니다.),"파생어: establishment(설립, 기관), established(확립된, 유서 깊은)"
+EN0645,필수,동사,exist,"존재하다, 살아가다",Several rare wildflowers still exist in this protected mountain valley. (여러 희귀 야생화가 이 보호 산악 계곡에 여전히 존재합니다.),"자동사로 수동태 불가 / 파생어: existence(존재), existing(기존의)"
+EN0646,필수,동사,expand,"확장하다, 확대하다",The bookstore plans to expand its children's reading corner next month. (그 서점은 다음 달 어린이 독서 코너를 확장할 계획입니다.),"파생어: expansion(확장) / 반의어: shrink(줄어들다), contract(수축하다)"
+EN0647,필수,동사,explore,"탐험하다, 탐구하다",We spent Saturday afternoon exploring coastal trails on Jeju Island. (우리는 토요일 오후를 제주도의 해안 산책로를 탐방하며 보냈습니다.),"파생어: exploration(탐험, 탐구), explorer(탐험가)"
+EN0648,필수,동사,express,"표현하다, 나타내다",Journal writing helps many people express complex feelings clearly. (일기 쓰기는 많은 사람이 복잡한 감정을 명확히 표현하도록 돕습니다.),"파생어: expression(표현, 표정) / 형용사: express(급행의, 신속한)"
+EN0649,필수,동사,improve,"개선하다, 향상시키다",Listening to short audio clips daily can steadily improve pronunciation. (매일 짧은 오디오 클립을 들으면 발음을 꾸준히 향상시킬 수 있습니다.),"파생어: improvement(개선, 향상) / 유의어: enhance"
+EN0650,필수,동사,include,포함하다,The ticket price includes museum entry and a guided audio tour. (티켓 가격에는 박물관 입장과 오디오 가이드 투어가 포함되어 있습니다.),반의어: exclude(제외하다) / 전치사: including(~을 포함하여)
+EN0651,중급,동사,delegate,"위임하다, 권한을 넘기다",Effective leaders know when to delegate routine tasks to teammates. (유능한 리더는 일상적인 업무를 팀원에게 언제 위임해야 할지 압니다.),"명사: delegate(대표자), delegation(위임, 대표단)"
+EN0652,중급,동사,negotiate,"협상하다, 교섭하다",Both companies met in Busan to negotiate a multi-year supply deal. (양사는 다년 공급 계약을 협상하기 위해 부산에서 만났습니다.),"파생어: negotiation(협상), negotiator(협상가)"
+EN0653,중급,명사,quarter,"분기, 4분의 1",Cloud subscription revenue rose sharply during the third quarter. (클라우드 구독 매출은 3분기 동안 급격히 증가했습니다.),"형용사/부사: quarterly(분기별의, 분기마다) / Q1~Q4로 표기"
+EN0654,중급,동사,recruit,"채용하다, 모집하다",The studio aims to recruit experienced mobile audio engineers this fall. (그 스튜디오는 올가을 경력 있는 모바일 오디오 엔지니어를 채용하려 합니다.),"명사: recruitment(채용), recruit(신입 사원, 신병)"
+EN0655,중급,동사,reschedule,"일정을 변경하다, 다시 잡다",Could we reschedule Thursday's review session to Friday afternoon? (목요일 검토 회의를 금요일 오후로 일정을 변경할 수 있을까요?),접두사 re-(다시) + schedule(일정)
+EN0656,중급,명사,revenue,"매출, 수익, 세입",Higher retention helped boost recurring revenue without extra ad spend. (유지율 상승은 추가 광고비 없이 반복 매출을 끌어올리는 데 도움이 되었습니다.),비교: revenue(총매출) vs profit(비용을 뺀 순이익)
+EN0657,중급,명사,workflow,"업무 흐름, 워크플로",Automating invoice reminders simplified our monthly accounting workflow. (청구서 알림을 자동화하자 월간 회계 업무 흐름이 간소화되었습니다.),streamline a workflow(업무 흐름을 효율화하다)
+EN0658,중급,동사,allocate,"할당하다, 배분하다",The committee will allocate extra funds to rural bridge repairs. (위원회는 지방 교량 보수에 추가 예산을 배분할 것입니다.),"allocate A to B / 명사: allocation(할당, 배분)"
+EN0659,중급,명사,asset,"자산, 귀중한 인재·장점",Multilingual team members are a tremendous asset to any global firm. (다국어 구사 팀원은 모든 글로벌 기업에 엄청난 자산입니다.),"반의어: liability(부채, 부담) / intangible asset(무형 자산)"
+EN0660,중급,명사,campaign,"캠페인, 운동, 판촉 활동",The public health campaign encouraged commuters to walk short distances. (그 공중 보건 캠페인은 통근자들이 짧은 거리를 걷도록 장려했습니다.),launch a campaign(캠페인을 시작하다)
+EN0661,중급,명사,commerce,"상업, 무역, 통상",Mobile payments have transformed cross-border e-commerce over the past decade. (모바일 결제는 지난 10년간 국경 간 전자상거래를 변화시켰습니다.),"형용사: commercial(상업적인, 광고) / Chamber of Commerce(상공회의소)"
+EN0662,중급,명사,crisis,"위기, 중대 국면",Transparent communication is vital when guiding an organization through a crisis. (조직이 위기를 헤쳐 나가도록 이끌 때는 투명한 소통이 필수적입니다.),복수형 주의: crises / financial crisis(금융 위기)
+EN0663,중급,명사,inflation,"인플레이션, 물가 상승",Persistent inflation eroded household purchasing power across major cities. (지속적인 물가 상승은 주요 도시 가계의 구매력을 약화시켰습니다.),반의어: deflation(디플레이션) / 동사: inflate(부풀리다)
+EN0664,중급,명사,regulation,"규제, 규정",Updated aviation regulations require stricter inspections on lithium batteries. (개정된 항공 규정은 리튬 배터리에 대한 더 엄격한 검사를 요구합니다.),"동사: regulate(규제하다, 조절하다) / regulatory(규제의)"
+EN0665,중급,형용사,sustainable,"지속 가능한, 친환경적인",Architects chose sustainable bamboo flooring for the renovated library. (건축가들은 리모델링된 도서관에 지속 가능한 대나무 바닥재를 선택했습니다.),동사: sustain(유지하다) / 명사: sustainability(지속 가능성)
+EN0666,중급,명사,incentive,"유인책, 장려금, 동기",Tax rebates offer a strong incentive to switch to electric delivery vans. (세금 환급은 전기 배송 밴으로 전환할 강력한 유인책을 제공합니다.),"financial incentive(금전적 인센티브), provide an incentive to(~할 동기를 부여하다)"
+EN0667,중급,명사,initiative,"주도권, 진취성, 신규 계획",She took the initiative to document onboarding steps for future hires. (그녀는 향후 입사자들을 위해 온보딩 절차를 문서화하는 데 주도적으로 나섰습니다.),"take the initiative(주도권을 잡다, 솔선수범하다)"
+EN0668,중급,명사,margin,"여백, 마진, 수익률, 차이",Lower shipping fees helped preserve a healthy profit margin this season. (배송비 절감 덕분에 이번 시즌 건전한 수익률을 유지할 수 있었습니다.),"margin of error(오차 범위), narrow margin(근소한 차이)"
+EN0669,중급,명사,sector,"부문, 분야, 구역",Hiring expanded fastest in the clean energy and healthcare sectors. (채용은 청정에너지와 헬스케어 부문에서 가장 빠르게 확대되었습니다.),public sector(공공 부문) vs private sector(민간 부문)
+EN0670,중급,명사,shortage,"부족, 품귀",A severe drought caused a temporary shortage of fresh orchard fruit. (극심한 가뭄으로 인해 신선한 과수원 과일의 일시적인 품귀가 발생했습니다.),"반의어: surplus(잉여, 흑자) / labor shortage(인력 부족)"
+EN0671,중급,명사,surplus,"잉여, 과잉, 흑자",The community kitchen donated surplus bread to local shelters every evening. (지역 공유 주방은 매일 저녁 남은 빵을 지역 쉼터에 기부했습니다.),"trade surplus(무역 흑자) / 반의어: deficit(적자), shortage(부족)"
+EN0672,중급,명사,subsidy,"보조금, 지원금",Small farms received a government subsidy to install drip irrigation. (소규모 농가들은 점적 관개 설비를 설치하기 위해 정부 보조금을 받았습니다.),동사: subsidize(보조금을 지급하다)
+EN0673,중급,명사,stake,"지분, 이해관계, 말뚝","With the company's reputation at stake, quality checks were doubled. (회사의 평판이 걸려 있었기에 품질 검사가 두 배로 강화되었습니다.)","at stake(위태로운, 걸려 있는) / stakeholder(이해관계자)"
+EN0674,중급,명사,stock,"재고, 주식, 육수",The popular winter boots are currently out of stock in medium sizes. (인기 있는 겨울 부츠는 현재 중간 사이즈 재고가 소진된 상태입니다.),"in stock(재고가 있는), out of stock(품절된), stock market(주식 시장)"
+EN0675,중급,명사,turnover,"이직률, 매출액, 회전율",Flexible hours and fair pay dramatically reduced staff turnover. (유연 근무제와 공정한 보수는 직원 이직률을 획기적으로 낮췄습니다.),"staff turnover(직원 이직률), annual turnover(연간 총매출)"
+EN0676,중급,명사,tenant,"세입자, 임차인",The landlord must notify the tenant thirty days before any inspection. (집주인은 점검 30일 전에 세입자에게 통지해야 합니다.),"반의어: landlord(집주인, 임대인) / tenancy(임차, 임대 기간)"
+EN0677,중급,명사,transaction,"거래, 매매, 처리",Every online card transaction is verified through two-factor security. (모든 온라인 카드 거래는 이중 보안을 통해 검증됩니다.),동사: transact(거래하다) / transaction fee(거래 수수료)
+EN0678,중급,명사,vendor,"판매업체, 공급업체, 노점상",We compared bids from four software vendors before signing the agreement. (우리는 계약서에 서명하기 전에 네 곳의 소프트웨어 공급업체 입찰가를 비교했습니다.),"유의어: supplier, seller / street vendor(노점상)"
+EN0679,중급,명사,venture,"벤처 사업, 모험적 시도",Two former classmates launched a clean-tech venture in Daejeon. (전직 동창 두 명이 대전에서 친환경 기술 벤처 사업을 시작했습니다.),"joint venture(합작 투자), venture capital(벤처 캐피털)"
+EN0680,중급,명사,warehouse,"창고, 물류센터",Barcodes help workers locate boxes inside the automated warehouse quickly. (바코드는 작업자가 자동화 물류센터 안에서 상자를 빠르게 찾도록 돕습니다.),warehousing(창고 보관업)
+EN0681,중급,형용사,wholesale,"도매의, 대규모의",Buying coffee filters at wholesale prices saved the cafe thousands annually. (커피 필터를 도매가로 구매하자 그 카페는 연간 수천 달러를 절약했습니다.),반의어: retail(소매의) / 명사·부사로도 쓰임
+EN0682,중급,명사,workforce,"노동력, 전체 직원",Continuous upskilling prepares the workforce for emerging AI tools. (지속적인 역량 강화는 전체 인력이 새롭게 등장하는 AI 도구에 대비하도록 합니다.),"유의어: labor force, personnel"
+EN0683,중급,명사,wage,"임금, 급료",The regional council voted to raise the minimum hourly wage next year. (지역 의회는 내년에 시간당 최저 임금을 인상하기로 의결했습니다.),minimum wage(최저 임금) / 동사: wage a campaign(캠페인을 벌이다)
+EN0684,중급,명사,welfare,"복지, 후생, 안녕",Animal welfare standards have improved steadily across modern sanctuaries. (현대 보호소 전반에서 동물 복지 기준이 꾸준히 향상되었습니다.),"social welfare(사회 복지), child welfare(아동 복지)"
+EN0685,중급,명사,patent,"특허, 특허권",The engineering lab filed a patent for its ultra-thin cooling membrane. (그 공학 연구소는 초박형 냉각 막에 대한 특허를 출원했습니다.),"file a patent(특허를 출원하다), patent pending(특허 출원 중)"
+EN0686,중급,명사,penalty,"벌금, 처벌, 불이익",Late tax filings may incur an automatic financial penalty. (세금 신고가 지연되면 자동으로 금전적 가산세가 부과될 수 있습니다.),"동사: penalize(불이익을 주다, 처벌하다)"
+EN0687,중급,명사,obligation,"의무, 책임",You can try the free workshop with no obligation to subscribe afterward. (추후 구독해야 할 의무 없이 무료 워크숍을 체험해 보실 수 있습니다.),형용사: obligatory(의무적인) / under an obligation(의무가 있는)
+EN0688,중급,명사,treaty,"조약, 협정",Twenty coastal nations signed a treaty to curb ocean plastic waste. (20개 연안 국가는 해양 플라스틱 폐기물을 줄이기 위한 조약에 서명했습니다.),"peace treaty(평화 조약) / 유의어: pact, accord"
+EN0689,중급,명사,verdict,"평결, 판정, 결론","After three days of deliberation, the jury delivered a unanimous verdict. (사흘간의 숙의 끝에 배심원단은 만장일치 평결을 내렸습니다.)",reach a verdict(평결에 도달하다)
+EN0690,중급,동사,violate,"위반하다, 침해하다",Sharing confidential client records would violate our security policy. (기밀 고객 기록을 공유하는 것은 우리 보안 정책을 위반하는 행위입니다.),"파생어: violation(위반, 침해) / 유의어: breach, infringe"
+EN0691,중급,동사,enforce,"시행하다, 집행하다, 강제하다",Park rangers strictly enforce campfire bans during dry spring winds. (공원 관리인들은 건조한 봄바람이 불 때 모닥불 금지령을 엄격히 집행합니다.),"파생어: enforcement(집행, 시행), law enforcement(법 집행 기관)"
+EN0692,중급,동사,prohibit,금지하다,Local bylaws prohibit commercial drones from flying near hospital helipads. (지역 조례는 상업용 드론이 병원 헬기장 근처를 비행하는 것을 금지합니다.),prohibit A from + 동명사 / 명사: prohibition(금지)
+EN0693,중급,동사,restrict,"제한하다, 한정하다",Access to the server room is restricted to authorized maintenance staff. (서버실 출입은 인가된 유지보수 직원으로 제한됩니다.),"파생어: restriction(제한, 규제), restrictive(제한적인)"
+EN0694,중급,동사,grant,"승인하다, 수여하다, 인정하다",The foundation agreed to grant scholarships to ten rural science students. (재단은 농어촌 이공계 학생 10명에게 장학금을 수여하기로 합의했습니다.),take ~ for granted(~을 당연하게 여기다) / 명사: research grant(연구비 지원금)
+EN0695,중급,동사,guarantee,"보장하다, 보증하다",We guarantee a full refund if the shipment arrives damaged. (배송품이 파손된 채 도착하면 전액 환불을 보장합니다.),명사로도 쓰임: money-back guarantee(환불 보증)
+EN0696,중급,동사,waive,"면제하다, 포기하다",The bank agreed to waive the wire transfer fee for student accounts. (은행은 학생 계좌의 송금 수수료를 면제해 주기로 동의했습니다.),"명사: waiver(권리 포기서, 면제) / 혼동 주의: wave(파도, 흔들다)"
+EN0697,중급,동사,withdraw,"철회하다, 인출하다, 물러나다",You can withdraw cash without commission at any partner ATM. (제휴 ATM 어디서나 수수료 없이 현금을 인출할 수 있습니다.),"과거/과거분사: withdrew - withdrawn / 명사: withdrawal(인출, 철수)"
+EN0698,중급,동사,withhold,"보류하다, 주지 않다, 숨기다",The agency decided to withhold the witness's name for safety reasons. (기관은 안전상의 이유로 증인의 실명을 공개 보류하기로 결정했습니다.),과거/과거분사: withheld - withheld / withholding tax(원천징수세)
+EN0699,중급,동사,resign,"사임하다, 사직하다",The chief editor chose to resign after twelve years at the magazine. (편집장은 그 잡지사에서 12년간 일한 뒤 사임하기로 결정했습니다.),"resign from(~에서 사임하다) / 명사: resignation(사임, 사직서)"
+EN0700,중급,동사,supervise,"감독하다, 관리하다",Senior nurses supervise newly licensed staff during their first ward rotation. (수간호사들은 신규 면허 간호사들의 첫 병동 순환 근무를 감독합니다.),"파생어: supervisor(감독자, 상사), supervision(감독)"
+EN0701,중급,동사,sponsor,"후원하다, 주최하다",Local bakeries proudly sponsor the neighborhood youth marathon every autumn. (지역 빵집들은 매년 가을 동네 청소년 마라톤을 자랑스럽게 후원합니다.),"명사: sponsor(후원자), sponsorship(후원)"
+EN0702,중급,동사,register,"등록하다, 기록하다",Early visitors who register online receive a digital exhibition map. (온라인으로 사전 등록하는 방문객은 디지털 전시 지도를 받습니다.),파생어: registration(등록) / cash register(금전 등록기)
+EN0703,중급,동사,qualify,"자격을 얻다, 자격을 주다",Applicants with three years of clinical practice qualify for the exam. (3년의 임상 경력을 갖춘 지원자는 해당 시험 응시 자격을 얻습니다.),qualify for(~의 자격을 얻다) / 명사: qualification(자격)
+EN0704,중급,동사,consult,"상담하다, 자문하다, 참고하다",Consult a licensed pharmacist before combining over-the-counter remedies. (일반 의약품을 함께 복용하기 전에 약사와 상담하세요.),"파생어: consultant(컨설턴트, 자문위원), consultation(상담)"
+EN0705,중급,동사,collaborate,"협업하다, 공동 작업하다",Designers and engineers collaborate daily to refine touch responsiveness. (디자이너와 엔지니어는 터치 반응성을 다듬기 위해 매일 협업합니다.),collaborate with A on B / 명사: collaboration(협업)
+EN0706,중급,동사,compensate,"보상하다, 보완하다",The airline offered travel vouchers to compensate passengers for the delay. (항공사는 지연에 대해 승객들에게 보상하기 위해 여행 바우처를 제공했습니다.),"compensate for(~을 보완·보상하다) / 명사: compensation(보상, 급여)"
+EN0707,중급,동사,distribute,"배포하다, 유통하다, 분배하다",Volunteers helped distribute warm blankets before the cold wave arrived. (자원봉사자들은 한파가 닥치기 전에 따뜻한 담요를 배부하는 것을 도왔습니다.),"파생어: distribution(유통, 분포), distributor(유통업체)"
+EN0708,중급,동사,estimate,"추정하다, 견적을 내다",Contractors estimate the roof renovation will take roughly ten days. (시공업체는 지붕 개보수에 대략 열흘이 걸릴 것으로 추정합니다.),"명사: estimate(견적서, 추정치), estimation(추정, 평가)"
+EN0709,중급,동사,execute,"실행하다, 수행하다",A brilliant plan means little unless the team can execute it reliably. (팀이 안정적으로 실행할 수 없다면 훌륭한 계획도 큰 의미가 없습니다.),"파생어: execution(실행), executive(임원, 경영진)"
+EN0710,중급,동사,incorporate,"통합하다, 포함하다, 법인화하다",The revised edition incorporates helpful tips suggested by beta readers. (개정판은 베타 독자들이 제안한 유용한 팁을 반영하고 있습니다.),incorporate A into B(A를 B에 통합하다) / 약어: Inc.(주식회사)
+EN0711,중급,동사,inspect,"점검하다, 검사하다",Technicians inspect every elevator cable on the first Monday of each month. (기술자들은 매월 첫째 월요일마다 모든 엘리베이터 케이블을 점검합니다.),"파생어: inspection(점검, 검사), inspector(검사관)"
+EN0712,중급,동사,maximize,"극대화하다, 최대화하다",Clever shelf layouts maximize natural daylight inside small apartments. (영리한 선반 배치는 소형 아파트 내부의 자연 채광을 극대화합니다.),반의어: minimize(최소화하다) / 명사: maximum(최대치)
+EN0713,중급,동사,minimize,"최소화하다, 축소하다",Clear warning signs help minimize workplace accidents on loading docks. (명확한 경고 표지판은 하역장의 산업 재해를 최소화하는 데 도움이 됩니다.),"형용사: minimal(최소한의), minimum(최소의)"
+EN0714,중급,동사,propose,"제안하다, 청혼하다",The architects proposed adding shaded benches along the riverside path. (건축가들은 강변 산책로를 따라 그늘 벤치를 추가하자고 제안했습니다.),propose + 동명사/that절 / 명사: proposal(제안서)
+EN0715,중급,동사,retain,"유지하다, 보유하다, 기억하다",Spaced repetition helps learners retain newly studied words much longer. (간격 반복 학습은 학습자가 새로 배운 단어를 훨씬 오래 기억하도록 돕습니다.),"파생어: retention(유지, 보유, 기억력)"
+EN0716,중급,동사,suspend,"일시 중단하다, 정직시키다, 매달다",The ferry operator had to suspend evening crossings due to high swells. (여객선 운영사는 높은 너울 때문에 야간 운항을 일시 중단해야 했습니다.),"파생어: suspension(중단, 정학, 서스펜션)"
+EN0717,중급,동사,terminate,"종료하다, 해지하다",Either party may terminate the rental agreement with sixty days' notice. (어느 당사자든 60일 전 통보로 임대 계약을 해지할 수 있습니다.),"파생어: termination(종료, 해지), terminal(터미널, 말기의)"
+EN0718,중급,동사,undertake,"착수하다, 떠맡다, 약속하다",The university will undertake a five-year study on urban heat islands. (대학은 도시 열섬 현상에 관한 5년 연구에 착수할 것입니다.),과거/과거분사: undertook - undertaken / 유의어: take on
+EN0719,중급,동사,yield,"산출하다, 양보하다, 굴복하다",Patient soil care can yield healthier harvests without synthetic sprays. (꾸준한 토양 관리는 화학 분무제 없이도 더 건강한 수확을 산출할 수 있습니다.),"명사: yield(수확량, 투자 수익률) / yield to(~에 양보하다)"
+EN0720,중급,형용사,corporate,"기업의, 법인의",Many firms now publish annual reports detailing their corporate climate goals. (많은 기업이 이제 자사의 기업 기후 목표를 상세히 담은 연례 보고서를 발간합니다.),"명사: corporation(기업, 법인)"
+EN0721,중급,형용사,domestic,"국내의, 가정의",Domestic tourism rebounded quickly during the extended autumn holiday. (긴 가을 연휴 동안 국내 관광이 빠르게 회복되었습니다.),"반의어: international, foreign, overseas / GDP(국내총생산)"
+EN0722,중급,형용사,efficient,"효율적인, 능률적인",Batch-cooking on Sunday is an efficient way to eat well all week. (일요일에 미리 한꺼번에 요리하는 것은 일주일 내내 잘 챙겨 먹는 효율적인 방법입니다.),명사: efficiency(효율성) / 반의어: inefficient(비효율적인)
+EN0723,중급,형용사,eligible,"자격이 있는, 적격의",Full-time students are eligible for a fifty percent museum discount. (정규 학생들은 박물관 입장료 50퍼센트 할인 자격이 있습니다.),be eligible for(~의 자격이 있다) / 명사: eligibility(자격)
+EN0724,중급,형용사,fiscal,"재정의, 회계의",The fiscal year for this organization runs from April through March. (이 기관의 회계연도는 4월부터 다음 해 3월까지입니다.),"fiscal year(회계연도), fiscal policy(재정 정책)"
+EN0725,중급,형용사,legitimate,"정당한, 합법적인, 타당한",Customers raised legitimate concerns about unexpected subscription renewals. (고객들은 예상치 못한 구독 자동 갱신에 대해 타당한 우려를 제기했습니다.),"반의어: illegitimate(불법적인, 부당한) / 명사: legitimacy(정당성)"
+EN0726,중급,형용사,liable,"법적 책임이 있는, ~하기 쉬운",The carrier is not liable for delays caused by severe typhoons. (운송업체는 극심한 태풍으로 인한 지연에 대해서는 법적 책임을 지지 않습니다.),"be liable for(~에 책임이 있다), be liable to(~하기 쉽다) / 명사: liability"
+EN0727,중급,형용사,mandatory,"의무적인, 필수의",Safety helmets are mandatory for everyone entering the construction site. (건설 현장에 출입하는 모든 사람은 안전모 착용이 의무입니다.),"반의어: optional(선택적인), voluntary(자발적인) / 유의어: compulsory"
+EN0728,중급,형용사,official,"공식적인, 공무상의",Wait for the official announcement before updating your travel bookings. (여행 예약을 변경하기 전에 공식 발표를 기다리세요.),"명사: official(공무원, 관계자) / 부사: officially(공식적으로)"
+EN0729,중급,형용사,ongoing,"진행 중인, 계속되는",Ongoing maintenance keeps the coastal railway reliable throughout winter. (지속적인 유지보수는 겨울철 내내 해안 철도를 안정적으로 유지합니다.),"유의어: continuous, in progress"
+EN0730,중급,형용사,productive,"생산적인, 결실 있는",We had a productive workshop and finalized the release roadmap together. (우리는 생산적인 워크숍을 갖고 출시 로드맵을 함께 확정했습니다.),명사: productivity(생산성) / 반의어: unproductive(비생산적인)
+EN0731,중급,형용사,reliable,"신뢰할 수 있는, 믿음직한",A reliable backup routine protects years of research notes from hardware failure. (신뢰할 수 있는 백업 루틴은 수년간의 연구 노트를 하드웨어 고장으로부터 보호합니다.),동사: rely(의지하다) / 명사: reliability(신뢰성)
+EN0732,중급,형용사,senior,"선임의, 고위급의, 연장자의",A senior architect reviewed the structural drawings before construction began. (수석 건축가가 착공 전에 구조 도면을 검토했습니다.),"반의어: junior(후배의, 하급의) / senior citizen(노년층)"
+EN0733,중급,형용사,substantial,"상당한, 실질적인",Insulating old windows led to a substantial drop in winter heating costs. (오래된 창문을 단열 처리하자 겨울 난방비가 상당히 줄었습니다.),"유의어: considerable, significant / 명사: substance(물질, 실체)"
+EN0734,중급,형용사,tangible,"유형의, 실질적인, 만질 수 있는",Daily practice produces tangible improvements in listening speed within weeks. (매일의 연습은 몇 주 안에 듣기 속도에서 뚜렷한 향상을 만들어 냅니다.),반의어: intangible(무형의) / tangible assets(유형 자산)
+EN0735,중급,형용사,transparent,"투명한, 명백한",Transparent pricing with zero hidden fees earns lasting customer loyalty. (숨겨진 수수료 없는 투명한 가격 정책은 지속적인 고객 충성도를 얻습니다.),명사: transparency(투명성) / 반의어: opaque(불투명한)
+EN0736,중급,형용사,urban,"도시의, 도심의",Pocket parks add welcome shade and greenery to dense urban blocks. (소공원은 밀집된 도심 구역에 반가운 그늘과 녹지를 더해 줍니다.),반의어: rural(시골의) / suburban(교외의)
+EN0737,중급,형용사,rural,"시골의, 농촌의",High-speed fiber lines are finally reaching remote rural towns this year. (초고속 광통신망이 올해 드디어 외딴 농촌 마을들에도 닿고 있습니다.),반의어: urban(도시의)
+EN0738,중급,형용사,viable,"실행 가능한, 생존 가능한",Solar microgrids offer a viable power option for small offshore islands. (태양광 마이크로그리드는 작은 연안 섬들에 실행 가능한 전력 대안을 제공합니다.),"명사: viability(실행 가능성) / 유의어: feasible, workable"
+EN0739,중급,부사,overseas,"해외로, 해외에서",The craft studio now ships handmade ceramics to collectors overseas. (그 공예 스튜디오는 이제 수제 도자기를 해외 수집가들에게 배송합니다.),형용사로도 쓰임: overseas market(해외 시장) / 유의어: abroad
+EN0740,중급,형용사,abstract,"추상적인, 관념적인",Concrete examples make abstract grammar rules much easier to remember. (구체적인 예문은 추상적인 문법 규칙을 훨씬 기억하기 쉽게 만듭니다.),반의어: concrete(구체적인) / 명사: abstract(논문 초록)
+EN0741,중급,동사,analyze,분석하다,Researchers will analyze soil samples collected from twelve forest sites. (연구자들은 열두 곳의 산림 지대에서 채취한 토양 표본을 분석할 것입니다.),"명사: analysis(분석, 복수형 analyses), analyst(분석가)"
+EN0742,중급,명사,argument,"주장, 논거, 논쟁",Her essay presented a persuasive argument backed by historical records. (그녀의 에세이는 역사적 기록으로 뒷받침된 설득력 있는 논거를 제시했습니다.),"동사: argue(주장하다, 논쟁하다)"
+EN0743,중급,동사,assess,"평가하다, 산정하다",Short diagnostic quizzes help tutors assess each learner's weak spots. (짧은 진단 퀴즈는 튜터가 각 학습자의 약점을 평가하도록 돕습니다.),명사: assessment(평가) / 유의어: evaluate
+EN0744,중급,동사,conclude,"결론짓다, 마무리하다","From the survey data, we can conclude that night commuters prefer audio study. (설문 데이터로 볼 때 야간 통근자들이 오디오 학습을 선호한다고 결론지을 수 있습니다.)",명사: conclusion(결론) / in conclusion(결론적으로)
+EN0745,중급,명사,contrast,"대조, 대비",High color contrast improves text readability in bright outdoor light. (높은 색상 대비는 밝은 야외 빛에서 텍스트 가독성을 높여 줍니다.),in contrast to(~와 대조적으로) / 동사: contrast(대조하다)
+EN0746,중급,명사,criteria,"기준, 판단 척도",Judges scored every submission using three clear evaluation criteria. (심사위원들은 세 가지 명확한 평가 기준을 사용하여 모든 출품작을 채점했습니다.),"단수형은 criterion, 복수형은 criteria"
+EN0747,중급,동사,define,"정의하다, 규정하다",Start the presentation by asking how we define long-term success. (우리가 장기적인 성공을 어떻게 정의하는지 물으며 발표를 시작하세요.),"명사: definition(정의, 해상도), definite(명확한)"
+EN0748,중급,동사,demonstrate,"입증하다, 시연하다, 시위하다",The engineer will demonstrate hands-free page turning on stage today. (엔지니어는 오늘 무대에서 핸즈프리 페이지 넘기기를 시연할 것입니다.),"명사: demonstration(시연, 입증, 시위)"
+EN0749,중급,명사,emphasis,"강조, 중점",The new curriculum places greater emphasis on spoken fluency than memorization. (새 교육과정은 암기보다 구어 유창성에 더 큰 중점을 둡니다.),place/put emphasis on(~을 강조하다) / 동사: emphasize(강조하다)
+EN0750,중급,동사,evaluate,"평가하다, 감정하다",Independent labs evaluate every helmet model for impact absorption. (독립 시험 기관은 모든 헬멧 모델의 충격 흡수 성능을 평가합니다.),"명사: evaluation(평가) / 유의어: assess, appraise"
+EN0751,중급,명사,hypothesis,"가설, 전제",Controlled experiments are designed to test a single clear hypothesis. (통제 실험은 하나의 명확한 가설을 검증하도록 설계됩니다.),"복수형: hypotheses / 형용사: hypothetical(가설의, 가상의)"
+EN0752,중급,동사,interpret,"해석하다, 통역하다",Two readers may interpret the ending of the novel in different ways. (두 독자는 그 소설의 결말을 서로 다른 방식으로 해석할 수 있습니다.),"파생어: interpretation(해석), interpreter(통역사)"
+EN0753,중급,명사,perspective,"관점, 시각, 원근법",Living abroad for a year gave him a broader perspective on community life. (1년간 해외에서 지낸 경험은 그에게 공동체 삶에 대한 더 넓은 시각을 주었습니다.),"from a ~ perspective(~의 관점에서), put ~ into perspective(균형 있게 바라보다)"
+EN0754,중급,명사,debate,"토론, 논쟁",The city council held an open debate on expanding pedestrian zones. (시의회는 보행자 전용 구역 확대에 관한 공개 토론을 열었습니다.),동사: debate(토론하다) / 형용사: debatable(논란의 여지가 있는)
+EN0755,중급,명사,discipline,"학문 분야, 규율, 자제력",Building a daily study habit takes steady self-discipline more than luck. (매일 공부하는 습관을 만드는 데는 운보다 꾸준한 자기 규율이 필요합니다.),"interdisciplinary(학제 간의), disciplined(규율 잡힌)"
+EN0756,중급,명사,framework,"틀, 구조, 프레임워크",This decision framework helps teams weigh risks before launching features. (이 의사결정 틀은 팀이 기능을 출시하기 전에 위험을 따져 보도록 돕습니다.),"conceptual framework(개념적 틀), legal framework(법적 체계)"
+EN0757,중급,명사,insight,"통찰력, 이해",User interviews offered valuable insight into why beginners paused lessons. (사용자 인터뷰는 초보자가 학습을 멈추는 이유에 대한 귀중한 통찰을 주었습니다.),gain insight into(~에 대한 통찰을 얻다) / 형용사: insightful(통찰력 있는)
+EN0758,중급,명사,premise,"전제, 구내",The entire calculation rests on the premise that fuel costs stay stable. (전체 계산은 연료비가 안정적으로 유지된다는 전제에 기반합니다.),"복수형 premises는 '(건물·토지) 구내, 사업장'이라는 뜻으로도 쓰임"
+EN0759,중급,명사,principle,"원리, 원칙, 신념",Simplicity is the guiding principle behind every interface we build. (단순함은 우리가 만드는 모든 인터페이스의 핵심 원칙입니다.),"혼동 주의: principal(교장, 주요한, 원금) / in principle(원칙적으로)"
+EN0760,중급,명사,phenomenon,"현상, 경이로운 일",Scientists are tracking a rare atmospheric phenomenon above the polar sea. (과학자들은 극지방 바다 위에서 드문 대기 현상을 추적하고 있습니다.),복수형 주의: phenomena / 형용사: phenomenal(경이로운)
+EN0761,중급,명사,statistics,"통계, 통계학",National traffic statistics show fewer nighttime collisions since brighter signs arrived. (국가 교통 통계는 더 밝은 표지판이 도입된 이후 야간 충돌이 줄었음을 보여줍니다.),"형용사: statistical(통계적인), 명사: statistician(통계학자)"
+EN0762,중급,명사,survey,"설문 조사, 개관, 측량",More than five thousand commuters answered our anonymous transit survey. (5천 명이 넘는 통근자들이 우리의 익명 교통 설문 조사에 응답했습니다.),"conduct a survey(설문 조사를 실시하다) / 동사: survey(조사하다, 둘러보다)"
+EN0763,중급,명사,thesis,"논문, 논지",She spent two semesters refining her master's thesis on bilingual memory. (그녀는 이중언어 기억에 관한 석사 논문을 다듬는 데 두 학기를 보냈습니다.),복수형: theses / thesis statement(논지 문장)
+EN0764,중급,명사,transcript,"성적 증명서, 녹취록, 대본",Each podcast episode includes a searchable text transcript for review. (각 팟캐스트 에피소드에는 복습용으로 검색 가능한 텍스트 대본이 포함됩니다.),"동사: transcribe(받아 적다, 전사하다) / academic transcript(성적표)"
+EN0765,중급,명사,tuition,"등록금, 수업료",Merit scholarships covered half of his annual engineering tuition. (성적 우수 장학금이 그의 연간 공대 등록금의 절반을 충당해 주었습니다.),tuition fee(수업료)
+EN0766,중급,명사,undergraduate,"학부생, 대학생","As an undergraduate, he volunteered at the campus astronomy observatory. (학부생 시절 그는 캠퍼스 천문대에서 자원봉사를 했습니다.)",대조: graduate student(대학원생)
+EN0767,중급,명사,vocabulary,"어휘, 단어장",Reading diverse articles expands your active vocabulary naturally over time. (다양한 기사를 읽으면 시간이 지남에 따라 능동 어휘가 자연스럽게 확장됩니다.),active vocabulary(직접 구사하는 어휘) vs passive vocabulary(읽고 이해하는 어휘)
+EN0768,중급,명사,outline,"개요, 윤곽",Drafting a clear outline saves hours when writing a long technical report. (명확한 개요를 먼저 잡으면 긴 기술 보고서를 쓸 때 여러 시간을 아낄 수 있습니다.),"동사: outline(개요를 서술하다, 윤곽을 그리다)"
+EN0769,중급,명사,specimen,"표본, 견본",The botanical museum preserves dried leaf specimens from over a century ago. (식물 박물관은 100년 넘게 된 건조 잎 표본들을 보존하고 있습니다.),"유의어: sample, example"
+EN0770,중급,명사,spectrum,"스펙트럼, 폭넓은 범위",The festival welcomes music fans across the entire age spectrum. (그 축제는 전 연령대에 걸친 음악 팬들을 환영합니다.),across the spectrum(전 영역에 걸쳐) / 복수형: spectra 또는 spectrums
+EN0771,중급,동사,clarify,"명확히 하다, 해명하다",Could you clarify the difference between these two licensing tiers? (이 두 라이선스 등급 사이의 차이점을 명확히 설명해 주실 수 있나요?),"명사: clarification(해명, 명확화) / 유의어: explain, clear up"
+EN0772,중급,동사,illustrate,"설명하다, 예시를 들다, 삽화를 넣다",Simple bar charts illustrate quarterly shifts better than dense tables. (간단한 막대그래프는 빽빽한 표보다 분기별 변화를 더 잘 보여줍니다.),"파생어: illustration(삽화, 예시), illustrator(일러스트레이터)"
+EN0773,중급,동사,imply,"암시하다, 의미하다",Her brief pause seemed to imply hesitation about the tight timeline. (그녀의 짧은 멈춤은 빠듯한 일정에 대한 망설임을 암시하는 듯했습니다.),"명사: implication(함축, 영향) / 형용사: implicit(암묵적인)"
+EN0774,중급,동사,indicate,"나타내다, 가리키다, 시사하다",Early test logs indicate that battery drain dropped by thirty percent. (초기 테스트 로그는 배터리 소모가 30퍼센트 줄었음을 나타냅니다.),"명사: indication(징후), indicator(지표, 지시등)"
+EN0775,중급,동사,inquire,"문의하다, 조사하다",Guests may inquire at the reception desk about shuttle bus departures. (투숙객은 리셉션 데스크에서 셔틀버스 출발 시각을 문의할 수 있습니다.),"inquire about(~에 대해 문의하다) / 명사: inquiry(문의, 조사)"
+EN0776,중급,동사,instruct,"지시하다, 가르치다",Safety videos instruct passengers on how to fasten seat belts properly. (안전 영상은 승객들에게 안전벨트를 올바르게 매는 법을 안내합니다.),"파생어: instruction(지침, 교육), instructor(강사)"
+EN0777,중급,동사,investigate,"조사하다, 수사하다, 연구하다",Biologists investigate how deep-sea creatures survive extreme pressure. (생물학자들은 심해 생물이 극한의 압력을 어떻게 견디는지 연구합니다.),"파생어: investigation(조사, 수사), investigator(조사관)"
+EN0778,중급,동사,justify,"정당화하다, 타당함을 증명하다",Long-term energy savings easily justify the upfront cost of insulation. (장기적인 에너지 절감 효과는 초기 단열 비용을 충분히 정당화합니다.),"파생어: justification(정당화, 타당한 이유), justifiable(정당화될 수 있는)"
+EN0779,중급,동사,publish,"출판하다, 발표하다, 게시하다",The lab will publish its open dataset alongside the peer-reviewed paper. (연구실은 동료 심사 논문과 함께 공개 데이터셋을 발표할 것입니다.),"파생어: publication(출판물, 발행), publisher(출판사)"
+EN0780,중급,동사,quote,"인용하다, 견적을 내다",Always place quotation marks around any sentence you quote directly. (직접 인용하는 문장에는 항상 따옴표를 붙이세요.),"명사: quote(인용구, 견적), quotation(인용)"
+EN0781,중급,동사,refer,"언급하다, 참고하다, 회부하다",Please refer to Appendix B for the complete list of keyboard shortcuts. (전체 키보드 단축키 목록은 부록 B를 참고하시기 바랍니다.),"refer to(~을 참고하다, 언급하다) / 명사: reference(참고, 추천서)"
+EN0782,중급,동사,revise,"수정하다, 개정하다, 복습하다",Authors often revise their opening paragraph three or four times. (저자들은 종종 도입 문단을 서너 번씩 수정합니다.),"명사: revision(개정, 수정, 복습)"
+EN0783,중급,동사,specify,"명시하다, 구체적으로 밝히다",Please specify any dietary allergies when completing the retreat form. (워크숍 신청서를 작성할 때 음식 알레르기가 있다면 명시해 주세요.),"형용사: specific(구체적인) / 명사: specification(사양, 명세)"
+EN0784,중급,동사,speculate,"추측하다, 투기하다",It is too early to speculate on the cause before examining the evidence. (증거를 검토하기 전에 원인을 추측하기에는 아직 이릅니다.),"파생어: speculation(추측, 투기), speculative(추측성의)"
+EN0785,중급,동사,summarize,요약하다,Try to summarize each textbook chapter in five clear bullet points. (교과서 각 장을 다섯 개의 명확한 핵심 항목으로 요약해 보세요.),명사: summary(요약) / 유의어: sum up
+EN0786,중급,동사,synthesize,"종합하다, 합성하다",Good literature reviews synthesize findings from dozens of independent studies. (훌륭한 문헌 고찰은 수십 편의 독립 연구 결과를 종합합니다.),"명사: synthesis(종합, 합성) / 형용사: synthetic(합성의)"
+EN0787,중급,동사,translate,"번역하다, 바꾸다, 이어지다",Consistent small habits eventually translate into remarkable skill gains. (꾸준한 작은 습관은 결국 놀라운 실력 향상으로 이어집니다.),"translate A into B / 명사: translation(번역), translator(번역가)"
+EN0788,중급,명사,algorithm,"알고리즘, 연산 절차",A smarter recommendation algorithm surfaces relevant study decks automatically. (더 똑똑한 추천 알고리즘은 관련 학습 덱을 자동으로 띄워 줍니다.),형용사: algorithmic(알고리즘의)
+EN0789,중급,동사,automate,자동화하다,We wrote a lightweight script to automate daily database checks. (우리는 일일 데이터베이스 점검을 자동화하기 위해 가벼운 스크립트를 작성했습니다.),"파생어: automation(자동화), automatic(자동의)"
+EN0790,중급,명사,backup,"백업, 예비, 지원",Always keep an encrypted offline backup of your essential tax records. (중요한 세금 기록은 항상 암호화된 오프라인 백업으로 보관하세요.),"동사구: back up(백업하다, 뒷받침하다)"
+EN0791,중급,명사,bandwidth,"대역폭, 처리 여력",Streaming high-definition lectures smoothly requires generous network bandwidth. (고화질 강의를 끊김 없이 스트리밍하려면 넉넉한 네트워크 대역폭이 필요합니다.),비유적으로 '시간·정신적 여력(mental bandwidth)'을 뜻하기도 함
+EN0792,중급,동사,broadcast,"방송하다, 널리 알리다",The public station will broadcast the symphony concert live tonight. (공영 방송국은 오늘 밤 교향악단 연주회를 생중계할 것입니다.),과거/과거분사: broadcast(또는 broadcasted) / 명사: broadcasting(방송)
+EN0793,중급,형용사,compatible,"호환되는, 양립할 수 있는",Check whether the stylus is compatible with your tablet model first. (스타일러스가 태블릿 모델과 호환되는지 먼저 확인하세요.),be compatible with(~와 호환되다) / 반의어: incompatible
+EN0794,중급,동사,configure,"구성하다, 설정하다",Users can configure gesture sensitivity directly inside the settings screen. (사용자는 설정 화면에서 제스처 감도를 직접 구성할 수 있습니다.),"명사: configuration(구성, 환경 설정)"
+EN0795,중급,명사,database,"데이터베이스, 자료 저장소",The local database stores thousands of vocabulary cards for instant lookup. (로컬 데이터베이스는 즉시 검색할 수 있도록 수천 장의 단어 카드를 저장합니다.),query a database(데이터베이스를 조회하다)
+EN0796,중급,동사,encrypt,암호화하다,Modern messaging apps encrypt private chats automatically on your phone. (현대 메신저 앱은 휴대폰에서 개인 대화를 자동으로 암호화합니다.),명사: encryption(암호화) / 반의어: decrypt(복호화하다)
+EN0797,중급,명사,interface,"인터페이스, 접점",A clean touch interface lets first-time users navigate without a manual. (깔끔한 터치 인터페이스는 처음 쓰는 사용자도 설명서 없이 탐색하게 해 줍니다.),"UI(User Interface), API(Application Programming Interface)"
+EN0798,중급,동사,optimize,최적화하다,Engineers worked to optimize memory usage so older phones stay snappy. (엔지니어들은 구형 폰도 쾌적하게 작동하도록 메모리 사용량을 최적화했습니다.),명사: optimization(최적화) / 형용사: optimal(최적의)
+EN0799,중급,동사,update,"업데이트하다, 최신화하다",Remember to update your operating system promptly for security patches. (보안 패치를 위해 운영체제를 신속하게 업데이트하는 것을 잊지 마세요.),명사로도 쓰임: software update(소프트웨어 업데이트)
+EN0800,중급,동사,upgrade,"업그레이드하다, 등급을 올리다",Adding extra memory was the cheapest way to upgrade my desktop computer. (추가 메모리를 장착하는 것이 데스크톱 컴퓨터를 업그레이드하는 가장 저렴한 방법이었습니다.),반의어: downgrade(등급을 낮추다)
+EN0801,중급,동사,verify,"검증하다, 확인하다",Please check your inbox and click the link to verify your address. (받은편지함을 확인하고 링크를 눌러 주소를 인증해 주세요.),"명사: verification(검증, 인증) / 유의어: confirm, validate"
+EN0802,중급,동사,install,설치하다,It takes less than two minutes to install the offline voice pack. (오프라인 음성 팩을 설치하는 데는 2분도 채 걸리지 않습니다.),명사: installation(설치) / 반의어: uninstall(제거하다)
+EN0803,중급,동사,integrate,"통합하다, 융합하다",The new reader app can integrate audio playback with synchronized highlighting. (새 리더 앱은 오디오 재생과 동기화 하이라이트 기능을 통합할 수 있습니다.),명사: integration(통합) / integrate A with B
+EN0804,중급,동사,migrate,"이주하다, 이전하다",The engineering team will migrate legacy servers over a quiet weekend. (엔지니어링 팀은 한산한 주말에 구형 서버를 이전할 것입니다.),"명사: migration(이주, 데이터 이전), migrant(이주자)"
+EN0805,중급,동사,monitor,"모니터링하다, 감시하다, 관찰하다",Sensors continuously monitor air humidity inside the rare book archive. (센서들이 희귀 도서 보관실 내부의 공기 습도를 지속적으로 모니터링합니다.),"명사: monitor(화면, 감시 장치)"
+EN0806,중급,동사,simulate,"시뮬레이션하다, 모의실험하다",Flight trainers simulate sudden crosswinds so pilots can practice safely. (비행 훈련 장치는 조종사가 안전하게 연습할 수 있도록 갑작스러운 측풍을 모의실험합니다.),"명사: simulation(시뮬레이션, 모의실험), simulator(시뮬레이터)"
+EN0807,중급,동사,transmit,"전송하다, 전달하다, 전염시키다",Optical fibers transmit enormous volumes of data at nearly the speed of light. (광섬유는 막대한 양의 데이터를 빛의 속도에 가깝게 전송합니다.),"명사: transmission(전송, 변속기), transmitter(송신기)"
+EN0808,중급,명사,input,"입력, 투입, 의견",We appreciate everyone's thoughtful input during the design review. (디자인 검토 과정에서 주신 모든 분의 사려 깊은 의견에 감사드립니다.),"반의어: output(출력, 산출량)"
+EN0809,중급,명사,output,"출력, 산출량, 결과물",Upgrading the turbines raised the wind farm's peak electrical output. (터빈을 업그레이드하자 풍력 발전 단지의 최대 전력 산출량이 높아졌습니다.),"반의어: input(입력, 투입)"
+EN0810,중급,명사,layer,"층, 겹, 계층",Encryption adds an essential layer of protection for stored user notes. (암호화는 저장된 사용자 메모에 필수적인 보호 계층을 더해 줍니다.),동사: layer(겹쳐 쌓다) / ozone layer(오존층)
+EN0811,중급,명사,mechanism,"메커니즘, 작동 원리, 장치",The folding chair features a smooth locking mechanism for extra safety. (그 접이식 의자는 안전성을 높여 주는 부드러운 잠금장치를 갖추고 있습니다.),"coping mechanism(대처 기제), defense mechanism(방어 기제)"
+EN0812,중급,명사,software,소프트웨어,Open-source software allows developers worldwide to inspect and improve code. (오픈소스 소프트웨어는 전 세계 개발자가 코드를 검토하고 개선할 수 있게 합니다.),불가산 명사 / 대조: hardware(하드웨어)
+EN0813,중급,명사,storage,"저장 공간, 보관",Compressing high-resolution photos frees up gigabytes of phone storage. (고해상도 사진을 압축하면 휴대폰 저장 공간을 수 기가바이트 확보할 수 있습니다.),"cloud storage(클라우드 저장소), cold storage(저온 보관)"
+EN0814,중급,명사,version,"버전, 판본, 견해",The latest version fixes a rare freeze during long audio sessions. (최신 버전은 장시간 오디오 세션 중 드물게 발생하던 멈춤 현상을 수정합니다.),"beta version(베타 버전), updated version(업데이트된 판본)"
+EN0815,중급,형용사,virtual,"가상의, 사실상의",Virtual museum tours allow students anywhere to admire classic paintings. (가상 박물관 투어 덕분에 어디서든 학생들이 고전 명화를 감상할 수 있습니다.),"virtual reality(가상현실, VR), virtually(사실상, 거의)"
+EN0816,중급,형용사,visual,"시각적인, 눈에 보이는",Clear visual cues help drivers spot pedestrians in misty twilight. (명확한 시각적 신호는 운전자가 안개 낀 황혼 속에 보행자를 발견하도록 돕습니다.),동사: visualize(시각화하다) / 대조: audio(청각의)
+EN0817,중급,형용사,intuitive,직관적인,An intuitive layout lets travelers buy metro passes in three quick taps. (직관적인 화면 구성 덕분에 여행객은 세 번의 빠른 터치로 지하철 패스를 살 수 있습니다.),명사: intuition(직관) / 부사: intuitively(직관적으로)
+EN0818,중급,형용사,logical,"논리적인, 타당한",Grouping settings by category is the most logical way to simplify menus. (설정을 범주별로 묶는 것이 메뉴를 단순화하는 가장 논리적인 방법입니다.),명사: logic(논리) / 반의어: illogical(비논리적인)
+EN0819,중급,형용사,manual,"수동의, 손으로 하는",Photographers often switch to manual focus when shooting night skies. (사진작가들은 밤하늘을 촬영할 때 수동 초점으로 전환하는 경우가 많습니다.),"명사: manual(안내서, 매뉴얼) / 반의어: automatic(자동의)"
+EN0820,중급,형용사,precise,"정밀한, 정확한",Watchmakers rely on precise steel tools to assemble tiny gears. (시계 장인들은 미세한 톱니바퀴를 조립하기 위해 정밀한 강철 도구에 의존합니다.),"명사: precision(정밀도) / 부사: precisely(정확히, 바로)"
+EN0821,중급,형용사,relevant,"관련 있는, 적절한",Focus your cover letter on projects directly relevant to the open role. (자기소개서는 지원 직무와 직접 관련 있는 프로젝트에 초점을 맞추세요.),be relevant to(~와 관련 있다) / 반의어: irrelevant(무관한)
+EN0822,중급,형용사,sophisticated,"정교한, 세련된, 수준 높은",Modern hearing aids use sophisticated noise filtering in crowded cafes. (현대 보청기는 붐비는 카페에서 정교한 소음 필터링 기술을 사용합니다.),"명사: sophistication(정교함, 세련됨)"
+EN0823,중급,형용사,spatial,"공간의, 공간적인",Architects rely on strong spatial reasoning to visualize three-dimensional rooms. (건축가들은 3차원 공간을 머릿속에 그리기 위해 뛰어난 공간 추론력에 의존합니다.),명사: space(공간) / spatial audio(공간 음향)
+EN0824,중급,형용사,static,"정적인, 고정된, 정전기의",Interactive maps convey traffic flow far better than static screenshots. (대화형 지도는 고정된 스크린샷보다 교통 흐름을 훨씬 잘 전달합니다.),반의어: dynamic(동적인) / static electricity(정전기)
+EN0825,중급,형용사,thermal,"열의, 보온의",Hikers packed thermal layers to stay warm above the windy tree line. (등산객들은 바람 부는 수목 한계선 위에서 체온을 유지하기 위해 보온 의류를 챙겼습니다.),"thermal imaging(열화상), geothermal(지열의)"
+EN0826,중급,형용사,valid,"유효한, 타당한",Make sure your passport remains valid for at least six months before flying. (비행 전에 여권 유효기간이 최소 6개월 이상 남아 있는지 확인하세요.),"반의어: invalid(무효의) / 동사: validate(검증하다, 타당함을 입증하다)"
+EN0827,중급,명사,variable,"변수, 변할 수 있는 요소",Wind direction is a key variable when estimating sailing arrival times. (풍향은 요트 도착 시각을 추정할 때 핵심 변수입니다.),"형용사: variable(가변적인) / 동사: vary(다르다, 변하다)"
+EN0828,중급,형용사,versatile,"다재다능한, 다용도의",A cast-iron skillet is a versatile pan suited for baking and searing alike. (무쇠 프라이팬은 오븐 구이와 센 불 볶음 모두에 알맞은 다용도 팬입니다.),"명사: versatility(다재다능함, 다용도성)"
+EN0829,중급,명사,velocity,"속도, 속력",Radar stations track wind velocity carefully whenever a typhoon approaches. (레이더 기지는 태풍이 접근할 때마다 풍속을 면밀히 추적합니다.),물리학에서는 방향을 포함한 속도를 의미 / 유의어: speed
+EN0830,중급,형용사,adequate,"적절한, 충분한",Ensure the workshop has adequate ventilation before using wood varnish. (목재 바니시를 사용하기 전에 작업장에 충분한 환기가 이루어지는지 확인하세요.),반의어: inadequate(불충분한) / 유의어: sufficient
+EN0831,중급,동사,advocate,"옹호하다, 지지하다",Urban planners increasingly advocate wider sidewalks and protected bike lanes. (도시 계획가들은 더 넓은 보도와 보호 자전거 도로를 점점 더 지지하고 있습니다.),"명사: advocate(옹호자, 지지자) / advocate for(~을 옹호하다)"
+EN0832,중급,동사,alter,"바꾸다, 변경하다, 수선하다",A sudden snowfall forced us to alter our weekend camping itinerary. (갑작스러운 폭설 때문에 주말 캠핑 일정을 변경해야 했습니다.),"명사: alteration(변경, 옷 수선) / 혼동 주의: altar(제단)"
+EN0833,중급,형용사,ambitious,"야심 찬, 의욕적인",The city announced an ambitious goal to plant one million shade trees. (시는 그늘나무 백만 그루를 심겠다는 야심 찬 목표를 발표했습니다.),"명사: ambition(야망, 포부)"
+EN0834,중급,동사,anticipate,"예상하다, 기대하다, 대비하다",Good chess players anticipate their opponent's replies several moves ahead. (훌륭한 체스 선수는 상대방의 응수를 몇 수 앞서 예상합니다.),"명사: anticipation(기대, 예상) / anticipate + 동명사"
+EN0835,중급,형용사,apparent,"분명한, 겉보기의",It soon became apparent that the audio cable had come loose. (오디오 케이블이 헐거워졌다는 사실이 곧 분명해졌습니다.),"부사: apparently(겉보기에는, 듣자 하니) / 유의어: obvious, evident"
+EN0836,중급,형용사,appropriate,"적절한, 알맞은",Choose an appropriate font size so readers in the back row can see clearly. (뒷줄의 청중도 선명하게 볼 수 있도록 적절한 글꼴 크기를 선택하세요.),"반의어: inappropriate(부적절한) / 유의어: suitable, proper"
+EN0837,중급,동사,assure,"확신시키다, 안심시키다, 보장하다",The technician assured us that all saved files remained completely intact. (기술자는 저장된 모든 파일이 완전히 온전하다고 우리를 안심시켰습니다.),"assure + 사람 + of/that절 / 명사: assurance(확신, 보증)"
+EN0838,중급,동사,attach,"첨부하다, 붙이다, 부여하다",Please attach a scanned copy of your receipt to the claim email. (청구 이메일에 영수증 스캔 사본을 첨부해 주시기 바랍니다.),"명사: attachment(첨부 파일, 애착) / 반의어: detach(분리하다)"
+EN0839,중급,명사,attitude,"태도, 마음가짐",A curious and open attitude turns unfamiliar challenges into learning moments. (호기심 있고 열린 태도는 낯선 도전을 배움의 순간으로 바꿔 줍니다.),attitude toward(~에 대한 태도)
+EN0840,중급,명사,barrier,"장벽, 장애물",Instant offline translation helps lower the language barrier for solo travelers. (즉각적인 오프라인 번역은 혼자 여행하는 사람들의 언어 장벽을 낮춰 줍니다.),"language barrier(언어 장벽), break down barriers(장벽을 허물다)"
+EN0841,중급,동사,boost,"끌어올리다, 증진시키다",A brisk ten-minute walk after lunch can boost afternoon alertness noticeably. (점심 식사 후 10분간 빠르게 걸으면 오후 각성도가 눈에 띄게 높아집니다.),명사로도 쓰임: confidence boost(자신감 고취)
+EN0842,중급,명사,capacity,"수용력, 용량, 능력",The concert hall reached full seating capacity twenty minutes before showtime. (공연장은 시작 20분 전에 전 좌석이 가득 찼습니다.),"at full capacity(최대 수용치로) / 유의어: capability, volume"
+EN0843,중급,명사,category,"범주, 부문, 카테고리",Sorting flashcards by category makes targeted exam review much faster. (단어 카드를 범주별로 분류하면 맞춤형 시험 복습이 훨씬 빨라집니다.),동사: categorize(분류하다)
+EN0844,중급,명사,challenge,"도전, 난제",Keeping pronunciation consistent across noisy commutes was our toughest challenge. (소음이 많은 통근길에서도 발음을 또렷하게 유지하는 것이 가장 큰 난제였습니다.),"형용사: challenging(도전적인, 만만치 않은) / 동사: challenge(도전하다, 이의를 제기하다)"
+EN0845,중급,동사,commit,"헌신하다, 약속하다, 저지르다","If you commit to fifteen minutes of reading each night, your pace climbs quickly. (매일 밤 15분씩 독서하기로 다짐하면 읽기 속도가 빠르게 올라갑니다.)","commit to + 명사/동명사 / 명사: commitment(헌신, 약속)"
+EN0846,중급,명사,compromise,"타협, 절충안",Both departments reached a fair compromise on sharing the testing lab. (두 부서는 시험실 공동 사용에 대해 공정한 타협점에 도달했습니다.),"동사: compromise(타협하다, 손상시키다) / reach a compromise(타협하다)"
+EN0847,중급,명사,concern,"우려, 관심사",Battery longevity remains a primary concern for people buying used electric cars. (배터리 수명은 중고 전기차를 구매하는 사람들의 주된 우려 사항입니다.),"be concerned about(~을 걱정하다), as far as ~ is concerned(~에 관한 한)"
+EN0848,중급,명사,conflict,"갈등, 충돌, 상충",Active listening often resolves workplace conflict before resentment builds up. (적극적인 경청은 불만이 쌓이기 전에 직장의 갈등을 해결하는 경우가 많습니다.),"conflict of interest(이해 충돌), in conflict with(~와 충돌하여)"
+EN0849,중급,형용사,conscious,"의식하는, 자각하는",Shoppers today are far more conscious of packaging waste than a decade ago. (오늘날 소비자들은 10년 전보다 포장 쓰레기를 훨씬 더 의식합니다.),반의어: unconscious(무의식의) / 명사: consciousness(의식)
+EN0850,중급,명사,consequence,"결과, 여파, 중요성",Skipping regular stretch breaks can lead to painful consequences for your posture. (규칙적인 스트레칭 휴식을 거르면 자세에 고통스러운 결과가 따를 수 있습니다.),as a consequence(그 결과로) / 부사: consequently(결과적으로)
+EN0851,중급,형용사,consistent,"일관된, 꾸준한",Consistent effort beats occasional bursts of late-night cramming every time. (꾸준한 노력은 가끔씩 밤새워 벼락치기하는 것을 언제나 이깁니다.),명사: consistency(일관성) / 반의어: inconsistent(일관성 없는)
+EN0852,중급,형용사,constant,"끊임없는, 일정한",Constant notifications break deep focus and double the time tasks take. (끊임없는 알림은 깊은 몰입을 방해하고 작업 시간을 두 배로 늘립니다.),부사: constantly(끊임없이) / 명사: constant(상수)
+EN0853,중급,동사,construct,"건설하다, 구성하다",Crews will construct a wooden footbridge across the narrow creek next spring. (작업반은 내년 봄 좁은 개울을 가로지르는 목조 인도교를 건설할 것입니다.),"파생어: construction(건설), constructive(건설적인)"
+EN0854,중급,동사,consume,"소비하다, 섭취하다, 몰두시키다",Modern inverter refrigerators consume remarkably little electricity overnight. (최신 인버터 냉장고는 밤사이 놀라울 정도로 적은 전력을 소비합니다.),"명사: consumption(소비), consumer(소비자)"
+EN0855,중급,명사,context,"맥락, 문맥, 정황",Learning a word in a real sentence gives you natural context for its tone. (실제 문장 속에서 단어를 배우면 그 어조에 대한 자연스러운 맥락을 얻을 수 있습니다.),"in context(문맥 속에서), out of context(맥락에서 벗어나)"
+EN0856,중급,동사,cope,"대처하다, 잘 해내다",Breathing exercises helped her cope calmly with sudden stage fright. (호흡 운동은 그녀가 갑작스러운 무대 공포증에 침착하게 대처하도록 도왔습니다.),"cope with(~에 대처하다) / 유의어: deal with, handle"
+EN0857,중급,명사,core,"핵심, 중심부",Respecting user time lies at the core of our entire product philosophy. (사용자의 시간을 존중하는 것이 우리 전체 제품 철학의 핵심에 있습니다.),"core value(핵심 가치), to the core(뼛속까지, 완전히)"
+EN0858,중급,형용사,crucial,"결정적인, 중대한",Clear labeling is crucial when storing homemade sauces in the freezer. (직접 만든 소스를 냉동실에 보관할 때는 명확한 라벨 표시가 매우 중요합니다.),"유의어: critical, vital, pivotal"
+EN0859,중급,동사,dedicate,"바치다, 전념하다, 헌정하다",She decided to dedicate Sunday mornings entirely to sketching outdoors. (그녀는 일요일 아침을 온전히 야외 스케치에 바치기로 결심했습니다.),be dedicated to + 명사/동명사 / 명사: dedication(헌신)
+EN0860,중급,동사,depict,"묘사하다, 그리다",The historical mural vividly depicts harbor trade from two centuries ago. (그 역사 벽화는 2세기 전의 항구 무역을 생생하게 묘사합니다.),"명사: depiction(묘사) / 유의어: portray, describe"
+EN0861,중급,동사,derive,"유래하다, 끌어내다, 얻다",Many English science terms derive directly from ancient Greek and Latin roots. (많은 영어 과학 용어는 고대 그리스어와 라틴어 어근에서 직접 유래합니다.),"derive from(~에서 유래하다) / 파생어: derivative(파생어, 파생 상품)"
+EN0862,중급,동사,detect,"감지하다, 탐지하다, 발견하다",Smoke alarms can detect faint traces of burning wire long before flames appear. (화재 경보기는 불꽃이 보이기 훨씬 전에 전선이 타는 미세한 흔적을 감지할 수 있습니다.),"명사: detection(감지), detector(감지기), detective(탐정, 형사)"
+EN0863,중급,동사,devote,"바치다, 쏟다",He devoted every evening for six months to restoring the vintage bicycle. (그는 6개월 동안 매일 저녁을 빈티지 자전거 복원에 쏟았습니다.),"devote A to B(A를 B에 바치다, to는 전치사) / 명사: devotion(헌신)"
+EN0864,중급,동사,diminish,"줄어들다, 약화시키다",The pain in her ankle began to diminish steadily after two days of icing. (이틀간 냉찜질을 하자 그녀의 발목 통증이 꾸준히 줄어들기 시작했습니다.),"유의어: decrease, dwindle, lessen / 반의어: increase, amplify"
+EN0865,중급,형용사,distinct,"뚜렷한, 별개의",Each tea region in Korea produces leaves with a distinct roasted aroma. (한국의 각 차 산지는 뚜렷하게 구분되는 덖음 향을 지닌 찻잎을 생산합니다.),"명사: distinction(구별, 탁월함), distinctive(특유의)"
+EN0866,중급,형용사,diverse,"다양한, 각양각색의",Teams with diverse backgrounds often spot blind spots much earlier. (다양한 배경을 가진 팀들은 종종 사각지대를 훨씬 일찍 발견합니다.),명사: diversity(다양성) / 동사: diversify(다각화하다)
+EN0867,중급,동사,dominate,"지배하다, 우세하다, 압도하다",Compact hybrid vehicles continue to dominate urban car-sharing fleets. (소형 하이브리드 차량이 도심 카셰어링 시장을 계속 주도하고 있습니다.),"형용사: dominant(지배적인, 우세한) / 명사: dominance(우세, 지배)"
+EN0868,중급,형용사,dramatic,"극적인, 급격한, 연극적인",Better insulation led to a dramatic reduction in winter drafts indoors. (단열을 강화하자 실내 겨울 외풍이 극적으로 줄어들었습니다.),"부사: dramatically(극적으로) / 유의어: striking, drastic"
+EN0869,중급,형용사,durable,"내구성이 좋은, 오래가는",Buy a durable canvas backpack if you commute with a heavy laptop daily. (매일 무거운 노트북을 들고 통근한다면 내구성이 뛰어난 캔버스 백팩을 사세요.),명사: durability(내구성) / 반의어: fragile(깨지기 쉬운)
+EN0870,중급,형용사,eager,"열망하는, 간절히 바라는","New interns arrived early, eager to contribute to their very first sprint. (신입 인턴들은 첫 스프린트에 기여하고 싶은 열의로 일찍 출근했습니다.)",be eager to + 동사원형(~하기를 열망하다) / 유의어: keen
+EN0871,중급,형용사,elaborate,"정교한, 공들인",The palace ceiling features elaborate floral patterns painted by hand. (궁궐 천장에는 손으로 그린 정교한 꽃무늬가 새겨져 있습니다.),"동사: elaborate on(~을 자세히 설명하다, 발음 주의)"
+EN0872,중급,동사,eliminate,"제거하다, 없애다, 탈락시키다",Rewriting the onboarding flow helped eliminate three redundant checkout screens. (온보딩 흐름을 다시 설계하자 불필요한 결제 화면 세 개가 제거되었습니다.),"명사: elimination(제거, 탈락) / 유의어: remove, eradicate"
+EN0873,중급,동사,emerge,"나타나다, 부상하다, 드러나다",Clear patterns began to emerge once we plotted ten years of rainfall data. (10년 치 강수량 데이터를 그래프로 그리자 뚜렷한 패턴이 드러나기 시작했습니다.),"명사: emergence(출현, 부상), emerging(신흥의)"
+EN0874,중급,동사,emphasize,"강조하다, 역설하다",Coaches emphasize proper warm-up stretches to protect knees during sprints. (코치들은 단거리 질주 중 무릎을 보호하기 위해 올바른 준비 스트레칭을 강조합니다.),"명사: emphasis(강조) / 유의어: stress, highlight"
+EN0875,중급,동사,enable,"가능하게 하다, 활성화하다",Offline dictionaries enable travelers to read menus without roaming data. (오프라인 사전은 여행자가 로밍 데이터 없이도 메뉴를 읽을 수 있게 해 줍니다.),enable A to + 동사원형 / 반의어: disable(비활성화하다)
+EN0876,중급,동사,encounter,"마주치다, 직면하다","If you encounter an unexpected error message, capture a quick screenshot. (예상치 못한 오류 메시지를 마주치면 빠르게 스크린샷을 찍어 두세요.)",명사로도 쓰임: chance encounter(우연한 만남)
+EN0877,중급,동사,endure,"견디다, 인내하다, 지속되다",Well-crafted wooden furniture can endure decades of daily family use. (잘 만들어진 원목 가구는 수십 년간 가족의 일상 사용을 견뎌 낼 수 있습니다.),"명사: endurance(지구력, 인내력) / 유의어: withstand, bear"
+EN0878,중급,동사,engage,"참여하다, 사로잡다, 교전하다",Interactive quizzes engage learners far better than passive slide decks. (양방향 퀴즈는 수동적인 슬라이드보다 학습자의 참여를 훨씬 잘 이끌어 냅니다.),"engage in(~에 참여하다) / 형용사: engaging(매력적인, 흥미로운)"
+EN0879,중급,동사,enhance,"향상시키다, 높이다, 강화하다",Natural acoustics enhance the warmth of acoustic guitar recordings. (자연스러운 음향 구조는 어쿠스틱 기타 녹음의 따뜻한 울림을 높여 줍니다.),"명사: enhancement(향상, 개선) / 유의어: improve, boost"
+EN0880,중급,형용사,enormous,"막대한, 거대한",Organizing a citywide book festival requires an enormous amount of coordination. (도시 전역의 도서 축제를 준비하려면 막대한 조율 작업이 필요합니다.),"유의어: immense, huge, tremendous"
+EN0881,중급,동사,equip,"장비를 갖추다, 역량을 부여하다",The lab plans to equip every workbench with precision digital scales. (연구실은 모든 작업대에 정밀 디지털 저울을 구비할 계획입니다.),"be equipped with(~을 갖추고 있다) / 명사: equipment(장비, 불가산)"
+EN0882,중급,형용사,equivalent,"동등한, 상응하는",One hour of brisk cycling burns energy roughly equivalent to a light jog. (빠른 속도로 1시간 자전거를 타면 가벼운 조깅과 대략 동등한 에너지가 소모됩니다.),be equivalent to(~와 동등하다) / 명사로도 쓰임
+EN0883,중급,형용사,evident,"분명한, 명백한",Her relief was immediately evident when the train doors slid open on time. (열차 문이 정시에 열리자 그녀의 안도감이 즉시 분명하게 드러났습니다.),명사: evidence(증거) / 부사: evidently(분명히)
+EN0884,중급,동사,evolve,"진화하다, 발전하다",Smartphones have evolved from simple communication tools into portable studios. (스마트폰은 단순한 통신 도구에서 휴대용 스튜디오로 발전해 왔습니다.),"명사: evolution(진화, 발전) / 형용사: evolutionary(진화의)"
+EN0885,중급,동사,exceed,"초과하다, 넘어서다",Carry-on luggage must not exceed ten kilograms on domestic flights. (국내선 항공편에서 기내 수하물은 10킬로그램을 초과해서는 안 됩니다.),"파생어: excess(초과), excessive(지나친) / exceed expectations(기대를 뛰어넘다)"
+EN0886,중급,명사,exception,예외,Every park trail closes at dusk with the exception of the lighted boardwalk. (조명이 설치된 산책로를 제외하고 모든 공원 탐방로는 해 질 녘에 폐쇄됩니다.),"with the exception of(~을 제외하고) / 형용사: exceptional(뛰어난, 예외적인)"
+EN0887,중급,동사,exclude,"제외하다, 배제하다",The quoted price excludes regional shipping charges and gift wrapping. (제시된 가격에는 지역 배송비와 선물 포장이 제외되어 있습니다.),"반의어: include(포함하다) / 형용사: exclusive(독점적인, 전용의)"
+EN0888,중급,동사,exhaust,"고갈시키다, 기진맥진하게 하다",Climbing steep granite stairs in summer humidity can quickly exhaust hikers. (여름 습기 속에 가파른 화강암 계단을 오르면 등산객이 금방 지칠 수 있습니다.),"형용사: exhausted(기진맥진한), exhaustive(철저한, 망라하는)"
+EN0889,중급,동사,exhibit,"전시하다, 보이다, 나타내다",Young artists will exhibit ceramic sculptures at the riverside gallery. (젊은 예술가들이 강변 갤러리에서 도자기 조각 작품을 전시할 것입니다.),"명사: exhibition(전시회), exhibit(전시품)"
+EN0890,중급,동사,expose,"노출시키다, 폭로하다",Avoid exposing leather boots to direct heater air when drying them. (가죽 부츠를 말릴 때 온풍기 바람에 직접 노출시키지 마세요.),"be exposed to(~에 노출되다) / 명사: exposure(노출, 폭로)"
+EN0891,중급,동사,extend,"연장하다, 확장하다, 내밀다",The library decided to extend weekday evening hours during final exams. (도서관은 기말고사 기간 동안 평일 야간 개관 시간을 연장하기로 결정했습니다.),"명사: extension(연장, 내선 번호), 형용사: extensive(광범위한)"
+EN0892,중급,형용사,external,"외부의, 대외적인",An external backup drive gives you peace of mind during system upgrades. (외장 백업 드라이브는 시스템 업그레이드 중에 마음의 안정을 줍니다.),반의어: internal(내부의)
+EN0893,중급,형용사,extraordinary,"비범한, 놀라운, 특별한",Rescuers showed extraordinary calm while guiding hikers down in dense fog. (구조대원들은 짙은 안개 속에서 등산객을 안내하며 비범한 침착함을 보여주었습니다.),"반의어: ordinary(평범한) / 유의어: remarkable, exceptional"
+EN0894,중급,동사,facilitate,"촉진하다, 용이하게 하다",A shared glossary helps facilitate smooth communication across global teams. (공유 용어집은 글로벌 팀 간의 원활한 소통을 촉진하는 데 도움이 됩니다.),"명사: facilitator(진행자, 촉진자), facility(시설, 재능)"
+EN0895,중급,명사,factor,"요인, 요소",Sleep quality is often the hidden factor behind steady morning energy. (수면의 질은 흔히 안정적인 아침 활력의 숨은 요인입니다.),"key factor(핵심 요인), factor in(~을 고려에 넣다)"
+EN0896,중급,형용사,flexible,"유연한, 융통성 있는",Flexible start times help parents drop children off without morning panic. (유연한 출근 시간은 부모들이 아침 소동 없이 아이를 등원시키도록 돕습니다.),"명사: flexibility(유연성) / 반의어: rigid(경직된), inflexible"
+EN0897,중급,동사,foster,"육성하다, 조성하다, 촉진하다",Open Q&A sessions foster a healthy culture of curiosity and mutual respect. (열린 질의응답 시간은 호기심과 상호 존중의 건강한 문화를 조성합니다.),"유의어: nurture, promote, cultivate"
+EN0898,중급,동사,frustrate,"좌절시키다, 실망시키다",Slow buffering screens quickly frustrate commuters watching short lessons. (느린 버퍼링 화면은 짧은 강의를 보는 통근자들을 금방 답답하게 만듭니다.),"명사: frustration(좌절감) / 형용사: frustrated, frustrating"
+EN0899,중급,동사,fulfill,"충족하다, 이행하다, 실현하다",Completing the volunteer project helped her fulfill a lifelong personal goal. (자원봉사 프로젝트를 완수하면서 그녀는 평생의 개인 목표를 실현했습니다.),"명사: fulfillment(성취감, 이행) / 형용사: fulfilling(보람 있는)"
+EN0900,중급,형용사,fundamental,"근본적인, 기본적인",Mastering fundamental rhythm matters more than playing fast piano scales. (빠른 피아노 음계를 치는 것보다 기본적인 리듬을 익히는 것이 더 중요합니다.),"부사: fundamentally(근본적으로) / 유의어: basic, essential"
+EN0901,중급,부사,furthermore,"게다가, 더욱이","The train is faster than driving; furthermore, it lets you read along the way. (기차는 운전보다 빠르며 게다가 이동 중에 책을 읽을 수도 있습니다.)","격식 있는 추가 연결 부사 / 유의어: moreover, in addition"
+EN0902,중급,동사,generate,"생성하다, 발생시키다, 창출하다",Brainstorming without judgment helps groups generate genuinely fresh ideas. (판단 없이 브레인스토밍을 하면 팀이 진정으로 참신한 아이디어를 생성하는 데 도움이 됩니다.),"명사: generation(세대, 발전), generator(발전기)"
+EN0903,중급,형용사,genuine,"진정한, 진짜의, 진심 어린",Readers immediately sense genuine curiosity behind a well-researched essay. (독자들은 탄탄히 조사된 에세이 이면의 진정 어린 호기심을 즉시 알아챕니다.),"반의어: fake(가짜의), artificial(인위적인) / 부사: genuinely(진심으로)"
+EN0904,중급,형용사,gradual,"점진적인, 완만한",A gradual increase in running mileage prevents shin injuries effectively. (달리기 거리를 점진적으로 늘리면 정강이 부상을 효과적으로 예방할 수 있습니다.),"부사: gradually(점차적으로) / 반의어: sudden(갑작스러운), abrupt(급격한)"
+EN0905,중급,동사,hesitate,"망설이다, 주저하다",Please do not hesitate to ask if any safety instruction feels unclear. (안전 지침 중 불분명한 부분이 있으면 주저하지 말고 질문해 주세요.),hesitate to + 동사원형 / 명사: hesitation(망설임)
+EN0906,중급,동사,highlight,"강조하다, 돋보이게 하다",The keynote will highlight practical ways small teams use offline AI tools. (기조연설은 소규모 팀이 오프라인 AI 도구를 활용하는 실용적 방안을 강조할 것입니다.),"명사: highlight(하이라이트, 가장 인상적인 부분)"
+EN0907,중급,형용사,humble,"겸손한, 소박한","Despite winning national awards, the chef remained warm and humble. (전국 대회 상을 휩쓸고도 그 셰프는 여전히 따뜻하고 겸손했습니다.)",명사: humility(겸손) / 반의어: arrogant(오만한)
+EN0908,중급,형용사,identical,"동일한, 똑같은",The two backup folders contain identical audio tracks down to the byte. (두 백업 폴더에는 1바이트까지 완전히 동일한 오디오 트랙이 들어 있습니다.),be identical to(~와 완전히 같다) / identical twins(일란성 쌍둥이)
+EN0909,중급,형용사,inevitable,"피할 수 없는, 불가피한",Minor setbacks are inevitable when learning any challenging new craft. (어려운 새 기술을 배울 때 작은 시행착오는 피할 수 없습니다.),부사: inevitably(불가피하게) / 유의어: unavoidable
+EN0910,중급,명사,integrity,"진실성, 청렴, 무결성",Maintaining data integrity ensures no saved flashcards ever get corrupted. (데이터 무결성을 유지하면 저장된 단어 카드가 손상되는 일이 없습니다.),"moral integrity(도덕적 청렴성), data integrity(데이터 무결성)"
+EN0911,중급,동사,implement,"시행하다, 구현하다",Developers will implement dark-mode tuning before the next beta release. (개발자들은 다음 베타 출시 전에 다크 모드 조정을 구현할 것입니다.),"명사: implementation(시행, 구현)"
+EN0912,중급,동사,impose,"부과하다, 강요하다",The coastal town decided to impose a small fee on single-use plastic bags. (그 해안 도시는 일회용 비닐봉지에 소액의 수수료를 부과하기로 결정했습니다.),"impose A on B(B에게 A를 부과하다) / 명사: imposition(부과, 부담)"
+EN0913,중급,동사,inspire,"영감을 주다, 고무하다",Her thoughtful travel essays inspire readers to explore quieter mountain towns. (그녀의 사려 깊은 여행 에세이는 독자들이 조용한 산간 마을을 탐방하도록 영감을 줍니다.),명사: inspiration(영감) / 형용사: inspiring(영감을 주는)
+EN0914,중급,형용사,intense,"강렬한, 치열한, 극심한",Intense focus for twenty-five minutes often outperforms hours of distracted study. (25분간의 강한 집중이 산만한 수 시간의 공부보다 더 나은 성과를 내는 경우가 많습니다.),"명사: intensity(강도) / 동사: intensify(강화되다, 심화시키다)"
+EN0915,중급,동사,interact,"상호작용하다, 소통하다",Hand gestures let users interact naturally with cards while standing on a bus. (손 제스처는 사용자가 버스에 서 있는 동안에도 카드와 자연스럽게 상호작용하게 해 줍니다.),interact with(~와 상호작용하다) / 형용사: interactive(양방향의)
+EN0916,중급,동사,intervene,"개입하다, 중재하다",Moderators only intervene in forum threads when discussion turns disrespectful. (운영진은 토론이 무례해질 때만 포럼 스레드에 개입합니다.),"명사: intervention(개입, 중재)"
+EN0917,중급,동사,isolate,"격리하다, 고립시키다, 분리하다",Testing each audio component separately helps engineers isolate the static noise. (각 오디오 부품을 따로 테스트하면 엔지니어가 잡음의 원인을 분리해 내는 데 도움이 됩니다.),"명사: isolation(고립, 격리) / 형용사: isolated(고립된, 외딴)"
+EN0918,중급,형용사,keen,"열심인, 예리한, 날카로운",A keen proofreader catches subtle punctuation slips in seconds. (예리한 교정자는 미세한 구두점 오류를 몇 초 만에 잡아냅니다.),"be keen on(~을 매우 좋아하다), be keen to(~하고 싶어 하다)"
+EN0919,중급,부사,likewise,"마찬가지로, 똑같이","Morning stretching eases stiffness; likewise, evening walks help unwind your mind. (아침 스트레칭은 뻣뻣함을 풀어 주며, 마찬가지로 저녁 산책은 마음을 풀어 줍니다.)",격식 있는 동의·유사 연결 부사 / 유의어: similarly
+EN0920,중급,형용사,loyal,"충성스러운, 충실한",Honest warranties turn first-time buyers into loyal advocates for years. (정직한 보증 정책은 첫 구매자를 수년간 충실한 지지자로 만듭니다.),"명사: loyalty(충성도, 충실함) / 반의어: disloyal(불충실한)"
+EN0921,중급,동사,manipulate,"조작하다, 교묘히 다루다",Always check raw graphs carefully so misleading scales cannot manipulate your view. (오해를 부르는 눈금에 시각이 좌우되지 않도록 항상 원본 그래프를 주의 깊게 확인하세요.),"명사: manipulation(조작, 조종) / 형용사: manipulative(조종하려 드는)"
+EN0922,중급,형용사,mature,"성숙한, 충분히 발전한",Accepting constructive criticism calmly is a hallmark of a mature collaborator. (건설적인 비판을 차분히 받아들이는 것은 성숙한 협업자의 특징입니다.),"반의어: immature(미성숙한) / 명사: maturity(성숙함, 만기)"
+EN0923,중급,부사,meanwhile,"그동안에, 한편","Let the dough rest for twenty minutes; meanwhile, preheat the oven gently. (반죽을 20분간 휴지시키고, 그동안 오븐을 천천히 예열하세요.)",유의어: in the meantime
+EN0924,중급,부사,merely,"단지, 그저",Memorizing word lists is merely the starting point toward natural conversation. (단어 목록을 외우는 것은 자연스러운 회화를 향한 그저 출발점일 뿐입니다.),"유의어: simply, only, just / 형용사: mere(단순한)"
+EN0925,중급,형용사,moderate,"적당한, 온건한, 중간의",Doctors recommend moderate aerobic exercise at least three mornings a week. (의사들은 일주일에 최소 세 번 아침에 적당한 유산소 운동을 권장합니다.),"명사: moderation(절제, 적당함) / in moderation(적당히)"
+EN0926,중급,동사,modify,"수정하다, 변경하다, 수식하다",We can modify the font weight slightly to improve contrast on small screens. (작은 화면에서 대비를 높이기 위해 글꼴 굵기를 약간 수정할 수 있습니다.),"명사: modification(수정, 변경) / 유의어: adjust, revise"
+EN0927,중급,동사,motivate,"동기를 부여하다, 자극하다",Visible weekly streaks motivate learners to return even on busy evenings. (눈에 보이는 주간 연속 기록은 바쁜 저녁에도 학습자가 돌아오도록 동기를 부여합니다.),명사: motivation(동기 부여) / 형용사: motivated(의욕이 넘치는)
+EN0928,중급,형용사,mutual,"상호 간의, 공통의",Strong partnerships thrive on mutual trust and candid quarterly check-ins. (탄탄한 파트너십은 상호 신뢰와 솔직한 분기별 점검 속에서 번창합니다.),"mutual respect(상호 존중), mutual friend(공통의 친구)"
+EN0929,중급,동사,navigate,"탐색하다, 항해하다, 헤쳐 나가다",Clear signs help visitors navigate the sprawling transfer terminal effortlessly. (명확한 표지판은 방문객이 넓은 환승 터미널을 수월하게 찾아다니도록 돕습니다.),"명사: navigation(항해, 내비게이션, 화면 탐색)"
+EN0930,중급,동사,neglect,"소홀히 하다, 방치하다",Do not neglect routine stretching when preparing for your first half-marathon. (첫 하프 마라톤을 준비할 때 일상적인 스트레칭을 소홀히 하지 마세요.),"형용사: negligent(태만한), negligible(무시해도 될 만큼 미미한)"
+EN0931,중급,형용사,neutral,"중립적인, 무난한",A journalist should keep a neutral tone when summarizing both viewpoints. (기자는 양측의 관점을 요약할 때 중립적인 어조를 유지해야 합니다.),"명사: neutrality(중립성) / neutral colors(무채색, 중간색)"
+EN0932,중급,부사,nevertheless,그럼에도 불구하고,"The uphill trail was steep; nevertheless, the summit view rewarded every step. (오르막 등산로는 가팔랐지만 그럼에도 불구하고 정상의 풍경이 모든 발걸음에 보답했습니다.)","유의어: nonetheless, even so, however"
+EN0933,중급,형용사,notable,"주목할 만한, 두드러진",The museum underwent a notable expansion to house modern Korean ceramics. (박물관은 현대 한국 도자기를 전시하기 위해 주목할 만한 확장을 거쳤습니다.),"부사: notably(특히, 눈에 띄게) / 유의어: remarkable, noteworthy"
+EN0934,중급,명사,notion,"개념, 생각, 통념",Recent studies challenge the old notion that adults cannot master new accents. (최근 연구들은 성인이 새로운 억양을 익힐 수 없다는 옛 통념에 의문을 제기합니다.),"유의어: concept, idea, belief"
+EN0935,중급,형용사,numerous,"수많은, 다수의",We tested the voice detector in numerous noisy stations before launch. (우리는 출시 전 수많은 소음 많은 역에서 음성 감지기를 시험했습니다.),"유의어: countless, plentiful, abundant"
+EN0936,중급,형용사,objective,객관적인,Blind taste tests give judges an objective way to compare coffee roasts. (블라인드 시음 테스트는 심사위원에게 커피 로스팅을 비교할 객관적인 방법을 제공합니다.),"반의어: subjective(주관적인) / 명사: objective(목표, 목적)"
+EN0937,중급,명사,obstacle,"장애물, 난관",Lack of quiet study time was her biggest obstacle during residency training. (조용한 공부 시간 부족이 전공의 수련 중 그녀의 가장 큰 난관이었습니다.),"overcome an obstacle(장애물을 극복하다) / 유의어: barrier, hurdle"
+EN0938,중급,동사,obtain,"얻다, 획득하다",Applicants can obtain an official certificate directly from the municipal kiosk. (신청자는 구청 무인 민원 발급기에서 공식 증명서를 직접 발급받을 수 있습니다.),"get보다 격식 있는 표현 / 유의어: acquire, gain"
+EN0939,중급,동사,occupy,"차지하다, 점유하다, 몰두하게 하다",Packaging and labeling occupy nearly a third of our afternoon warehouse shift. (포장과 라벨 부착이 오후 물류센터 근무 시간의 거의 3분의 1을 차지합니다.),"명사: occupation(직업, 점유) / be occupied with(~에 몰두하다)"
+EN0940,중급,동사,omit,"생략하다, 빠뜨리다",Editors chose to omit repetitive background paragraphs to keep the guide crisp. (편집자들은 안내서를 깔끔하게 유지하기 위해 반복되는 배경 문단을 생략했습니다.),"명사: omission(생략, 누락) / 과거형: omitted"
+EN0941,중급,동사,oppose,"반대하다, 대항하다",Neighborhood merchants opposed turning the main avenue into a toll road. (인근 상인들은 중심 도로를 유료 도로로 전환하는 것에 반대했습니다.),"be opposed to + 명사/동명사 / 명사: opposition(반대), opponent(상대, 반대자)"
+EN0942,중급,명사,outcome,"결과, 성과","Thorough preparation does not guarantee perfection, yet it improves every outcome. (철저한 준비가 완벽을 보장하지는 않지만 모든 결과를 개선해 줍니다.)","유의어: result, consequence"
+EN0943,중급,동사,overcome,"극복하다, 이겨 내다",Recording short daily voice memos helped him overcome his fear of speaking aloud. (매일 짧은 음성 메모를 녹음한 덕분에 그는 소리 내어 말하는 두려움을 극복했습니다.),과거/과거분사: overcame - overcome
+EN0944,중급,동사,overlook,"간과하다, 못 보고 넘어가다, 내려다보다",Proofreading aloud catches tiny typos that tired eyes often overlook. (소리 내어 교정하면 피곤한 눈이 흔히 놓치는 작은 오타를 잡아냅니다.),이중 의미 주의: 간과하다 / (전망이) ~을 내려다보다
+EN0945,중급,동사,overwhelm,"압도하다, 감당하기 힘들게 하다",Too many flashing pop-ups can overwhelm first-time visitors on a landing page. (지나치게 많은 반짝이는 팝업은 랜딩 페이지의 첫 방문자를 압도할 수 있습니다.),"형용사: overwhelming(압도적인), overwhelmed(압도당한, 벅찬)"
+EN0946,중급,동사,perceive,"인식하다, 지각하다, 여기다",Warm interior lighting changes how guests perceive the size of a compact room. (따뜻한 실내 조명은 손님이 아담한 방의 크기를 인식하는 방식을 바꿉니다.),"명사: perception(인식, 지각) / 형용사: perceptive(통찰력 있는)"
+EN0947,중급,형용사,permanent,"영구적인, 상설의",The library opened a permanent exhibition room dedicated to local cartography. (도서관은 지역 지도 제작을 주제로 한 상설 전시실을 열었습니다.),반의어: temporary(일시적인) / 부사: permanently(영구적으로)
+EN0948,중급,동사,persist,"지속되다, 끈기 있게 계속하다","If the shoulder ache persists beyond three days, visit a physical therapist. (어깨 통증이 사흘 넘게 지속되면 물리치료사를 방문하세요.)","형용사: persistent(끈질긴, 지속적인) / 명사: persistence(끈기)"
+EN0949,중급,동사,persuade,설득하다,Clear energy-bill comparisons persuaded the committee to upgrade the windows. (명확한 전기요금 비교 자료 덕분에 위원회는 창호 교체에 설득되었습니다.),persuade A to + 동사 / 형용사: persuasive(설득력 있는)
+EN0950,중급,명사,phase,"단계, 국면, 위상",The subway extension has entered its final safety testing phase this month. (지하철 연장 노선은 이번 달 최종 안전 시험 단계에 진입했습니다.),"phase out(단계적으로 폐지하다), phase in(단계적으로 도입하다)"
+EN0951,중급,형용사,plausible,"그럴듯한, 타당해 보이는",She offered a plausible explanation for the sudden spike in nighttime traffic. (그녀는 야간 트래픽 급증에 대해 그럴듯한 설명을 제시했습니다.),반의어: implausible(그럴듯하지 않은) / 명사: plausibility(개연성)
+EN0952,중급,명사,potential,"잠재력, 가능성",Hands-free audio flashcards hold huge potential for busy medical students. (핸즈프리 오디오 단어장은 바쁜 의대생들에게 큰 잠재력을 지닙니다.),형용사: potential(잠재적인) / 부사: potentially(잠재적으로)
+EN0953,중급,명사,prejudice,"편견, 선입견",Meeting people from different backgrounds gradually dissolves unspoken prejudice. (서로 다른 배경의 사람들을 만나면 말없는 편견이 점차 해소됩니다.),유의어: bias / 형용사: prejudiced(편견을 가진)
+EN0954,중급,형용사,preliminary,"예비의, 초기의","Preliminary lab measurements look encouraging, though wider trials remain necessary. (초기 실험실 측정치는 고무적이지만 더 넓은 시험이 여전히 필요합니다.)","preliminary round(예선전), preliminary findings(초기 연구 결과)"
+EN0955,중급,동사,preserve,"보존하다, 보호하다, 유지하다",Low-humidity vaults preserve ancient paper scrolls for future generations. (저습 보관고는 고대 종이 두루마리를 미래 세대를 위해 보존합니다.),"명사: preservation(보존) / 유의어: conserve, maintain"
+EN0956,중급,동사,prevail,"우세하다, 만연하다, 승리하다",Calm facts usually prevail when teams avoid reacting in haste. (팀이 성급한 반응을 피할 때 차분한 사실이 대개 우세해집니다.),"형용사: prevalent(널리 퍼진, 만연한)"
+EN0957,중급,명사,priority,"우선순위, 우선 사항",User safety remains our highest priority in every software decision we make. (사용자 안전은 우리가 내리는 모든 소프트웨어 결정에서 최우선 순위입니다.),동사: prioritize(우선순위를 매기다) / top priority(최우선 과제)
+EN0958,중급,동사,proceed,"진행하다, 계속 나아가다","Once the safety check finishes, passengers may proceed directly to Gate Nine. (보안 검색이 끝나면 승객들은 9번 탑승구로 바로 이동하실 수 있습니다.)","명사: procedure(절차), proceeds(수익금)"
+EN0959,중급,형용사,profound,"심오한, 깊은, 지대한",A single inspiring teacher can have a profound effect on a child's confidence. (영감을 주는 선생님 한 분이 아이의 자신감에 지대한 영향을 미칠 수 있습니다.),"부사: profoundly(깊이, 대단히) / 유의어: deep, intense"
+EN0960,중급,형용사,prominent,"두드러진, 저명한, 눈에 띄는",Place the emergency exit map in a prominent spot beside the lobby elevator. (비상 대피도를 로비 엘리베이터 옆 눈에 잘 띄는 곳에 배치하세요.),"명사: prominence(명성, 두드러짐) / 유의어: notable, conspicuous"
+EN0961,중급,형용사,prompt,"신속한, 즉각적인",Thank you for your prompt reply and the updated shipping invoice. (신속한 회신과 업데이트된 배송 송장에 감사드립니다.),"동사: prompt(촉발하다, 유도하다) / 부사: promptly(즉시, 정각에)"
+EN0962,중급,명사,proportion,"비율, 비중, 균형",A growing proportion of readers now listen to audiobooks during evening walks. (점점 더 많은 비율의 독자가 이제 저녁 산책 중 오디오북을 듣습니다.),"in proportion to(~에 비례하여), out of proportion(균형을 잃은)"
+EN0963,중급,명사,prospect,"전망, 가능성, 유망 고객",The prospect of faster intercity trains excited commuters across the province. (도시 간 고속 열차 개통 전망에 도내 통근객들이 들떴습니다.),"형용사: prospective(장래의, 유망한)"
+EN0964,중급,동사,pursue,"추구하다, 쫓다, 계속하다","After working five years in finance, he returned to college to pursue design. (금융계에서 5년간 일한 뒤 그는 디자인을 전공하기 위해 대학으로 돌아갔습니다.)",명사: pursuit(추구) / in pursuit of(~을 추구하여)
+EN0965,중급,형용사,rational,"합리적인, 이성적인",Taking a deep breath helps you make a rational choice under deadline stress. (깊게 숨을 쉬면 마감 압박 속에서도 합리적인 선택을 내리는 데 도움이 됩니다.),"반의어: irrational(비합리적인) / 명사: rationale(근거, 이론적 배경)"
+EN0966,중급,동사,recall,"기억해 내다, 회상하다, 리콜하다",Practicing active recall strengthens memory far more than rereading highlights. (능동적 회상을 연습하는 것이 밑줄 친 부분을 다시 읽는 것보다 기억을 훨씬 강화합니다.),"beyond recall(기억할 수 없는), product recall(제품 회수)"
+EN0967,중급,동사,refine,"정제하다, 다듬다, 개선하다",User trials helped the team refine swipe thresholds until they felt effortless. (사용자 시험 덕분에 팀은 스와이프 임계값이 자연스럽게 느껴질 때까지 다듬었습니다.),"명사: refinement(정제, 세련됨) / 유의어: polish, perfect"
+EN0968,중급,동사,reinforce,"강화하다, 보강하다",Hearing a word spoken aloud helps reinforce both spelling and natural stress. (단어를 소리로 들으면 철자와 자연스러운 강세를 모두 강화하는 데 도움이 됩니다.),"명사: reinforcement(강화, 보강) / positive reinforcement(긍정적 강화)"
+EN0969,중급,형용사,reluctant,"꺼리는, 마지못해 하는",Many drivers were initially reluctant to try automatic parking assist. (많은 운전자가 처음에는 자동 주차 보조 기능을 사용해 보기를 꺼렸습니다.),"be reluctant to + 동사원형 / 명사: reluctance(꺼림, 주저)"
+EN0970,중급,동사,rely,"의지하다, 신뢰하다",Rural island clinics rely on fast ferries for weekly medical supply deliveries. (외딴 섬의 진료소들은 매주 의약품 보급을 위해 고속 여객선에 의지합니다.),rely on = depend on / 형용사: reliable(믿을 수 있는)
+EN0971,중급,동사,resemble,"닮다, 비슷하다",The new electric tram resembles the historic streetcars from a century ago. (새 전기 트램은 1세기 전의 역사적인 노면전차와 닮아 있습니다.),타동사로 resemble with라고 쓰지 않음 / 명사: resemblance(유사성)
+EN0972,중급,동사,resolve,"해결하다, 결심하다",A brief phone call resolved the billing misunderstanding within five minutes. (짧은 전화 통화 한 번으로 청구 오해가 5분 만에 해결되었습니다.),"명사: resolution(해결, 결심, 해상도)"
+EN0973,중급,동사,restore,"복원하다, 회복하다, 돌려놓다",Craftspeople spent two summers working to restore the wooden pavilion roof. (장인들은 목조 정자의 지붕을 복원하기 위해 두 번의 여름을 보냈습니다.),"명사: restoration(복원, 회복)"
+EN0974,중급,동사,resume,"재개하다, 다시 시작하다",Audio playback will automatically resume once your phone call ends. (전화 통화가 끝나면 오디오 재생이 자동으로 다시 시작됩니다.),"명사 resume(이력서, 레주메)와 철자가 같으나 발음과 뜻이 다름"
+EN0975,중급,동사,reveal,"드러내다, 밝히다, 공개하다",Tapping the card gently will reveal the Korean meaning and usage tip. (카드를 가볍게 탭하면 한국어 뜻과 활용 팁이 표시됩니다.),"명사: revelation(폭로, 계시) / 반의어: conceal(숨기다)"
+EN0976,중급,형용사,rigid,"경직된, 엄격한, 단단한",Overly rigid study schedules often break down after one busy week. (지나치게 경직된 학습 계획은 바쁜 한 주만 지나도 쉽게 무너집니다.),반의어: flexible(유연한) / 명사: rigidity(경직성)
+EN0977,중급,형용사,robust,"견고한, 탄탄한, 튼튼한",A robust offline search engine stays fast even with ten thousand entries. (탄탄한 오프라인 검색 엔진은 만 개의 항목이 있어도 빠른 속도를 유지합니다.),"유의어: sturdy, resilient, strong"
+EN0978,중급,형용사,scarce,"부족한, 드문, 희소한",Shaded parking spots become scarce near the beach on sunny weekends. (화창한 주말이면 해변 근처의 그늘진 주차 공간이 매우 부족해집니다.),"명사: scarcity(희소성, 부족) / 부사: scarcely(거의 ~않다)"
+EN0979,중급,명사,scope,"범위, 여지, 시야",Keeping the first release narrow in scope helped us ship on time. (첫 출시의 범위를 좁게 유지한 덕분에 제때 출시할 수 있었습니다.),"within the scope of(~의 범위 내에서), beyond the scope of(~의 범위를 넘어)"
+EN0980,중급,형용사,significant,"상당한, 중요한, 의미 있는",Even ten minutes of daily listening brings significant gains over six months. (하루 10분의 듣기라도 6개월이 지나면 상당한 실력 향상을 가져옵니다.),"명사: significance(중요성, 의의) / 반의어: insignificant(사소한)"
+EN0981,중급,형용사,simultaneous,"동시의, 동시에 일어나는",The conference hall provides simultaneous interpretation in four languages. (학회장에서는 네 개 언어로 동시통역이 제공됩니다.),부사: simultaneously(동시에) / simultaneous translation(동시통역)
+EN0982,중급,형용사,spontaneous,"자발적인, 즉흥적인, 자연스러운",Some of our fondest travel memories come from spontaneous detours into small towns. (가장 즐거운 여행 기억 중 일부는 작은 마을로의 즉흥적인 우회에서 비롯됩니다.),"부사: spontaneously(즉흥적으로, 자연스럽게)"
+EN0983,중급,동사,stimulate,"자극하다, 활성화하다",Thoughtful open-ended questions stimulate lively discussion in seminar rooms. (사려 깊은 개방형 질문은 세미나실에서 활발한 토론을 자극합니다.),"명사: stimulus(자극, 복수형 stimuli), stimulation(자극)"
+EN0984,중급,형용사,straightforward,"간단명료한, 솔직한, 직선적인",The installation guide is remarkably straightforward for non-technical readers. (설치 안내서는 비전공 독자에게도 놀라울 만큼 간단명료합니다.),"유의어: clear, direct, uncomplicated"
+EN0985,중급,동사,strive,"노력하다, 분투하다",Good editors strive for clarity without stripping away an author's voice. (훌륭한 편집자는 저자의 개성을 지우지 않으면서도 명료함을 추구합니다.),"strive for(~을 위해 노력하다), strive to + 동사원형"
+EN0986,중급,형용사,subsequent,"그다음의, 이어지는, 차후의",Minor glitches in the initial test were fully fixed in subsequent updates. (초기 시험의 작은 오류들은 이어지는 업데이트에서 완전히 수정되었습니다.),"부사: subsequently(그 후에) / 반의어: previous(이전의), prior"
+EN0987,중급,형용사,subtle,"미묘한, 섬세한, 은근한",A subtle vibration confirms your gesture without making noise in quiet libraries. (미세한 진동이 조용한 도서관에서 소음을 내지 않고 제스처 인식을 알려 줍니다.),"묵음 b 발음 주의 / 명사: subtlety(미묘함, 섬세함)"
+EN0988,중급,형용사,sufficient,충분한,Make sure you leave sufficient time to transfer trains at Seoul Station. (서울역에서 열차를 환승할 충분한 시간을 남겨 두세요.),"반의어: insufficient(불충분한) / 유의어: adequate, enough"
+EN0989,중급,동사,sustain,"유지하다, 지속시키다, 지탱하다",Balanced meals help sustain steady concentration throughout long afternoon labs. (균형 잡힌 식사는 긴 오후 실험 시간 내내 안정적인 집중력을 유지하도록 돕습니다.),"형용사: sustainable(지속 가능한) / 명사: sustenance(생계, 양식)"
+EN0990,중급,형용사,thorough,"철저한, 빈틈없는",Conduct a thorough check of cables and batteries the night before filming. (촬영 전날 밤에 케이블과 배터리를 철저히 점검하세요.),부사: thoroughly(철저히) / 철자 혼동 주의: through(~을 통해)
+EN0991,중급,동사,transform,"변모시키다, 완전히 바꾸다",Turning idle commute minutes into audio review can transform exam preparation. (버려지는 통근 시간을 오디오 복습으로 바꾸면 시험 준비가 완전히 달라질 수 있습니다.),"transform A into B / 명사: transformation(변혁, 변환)"
+EN0992,중급,형용사,ultimate,"궁극적인, 최종의, 최고의",Our ultimate aim is to help every learner speak with natural confidence. (우리의 궁극적인 목표는 모든 학습자가 자연스러운 자신감으로 말하도록 돕는 것입니다.),"부사: ultimately(궁극적으로, 결국)"
+EN0993,중급,동사,undermine,"약화시키다, 훼손하다",Chronic sleep loss can quietly undermine both memory and immune health. (만성적인 수면 부족은 기억력과 면역 건강을 모두 서서히 약화시킬 수 있습니다.),"유의어: weaken, erode, sabotage"
+EN0994,중급,형용사,unprecedented,"전례 없는, 사상 초유의",The coastal trail welcomed an unprecedented number of autumn hikers this year. (그 해안 탐방로는 올해 전례 없는 수의 가을 등산객을 맞이했습니다.),un-(아닌) + precedent(선례) + -ed
+EN0995,중급,형용사,vulnerable,"취약한, 상처받기 쉬운",Unprotected outdoor water pipes are especially vulnerable during January cold snaps. (보온되지 않은 야외 수도관은 1월 한파에 특히 취약합니다.),be vulnerable to(~에 취약하다) / 명사: vulnerability(취약성)
+EN0996,기초,전치사,until,~까지 (계속),The neighborhood library stays open until nine on weeknights. (동네 도서관은 평일 밤 9시까지 문을 열어 둔다.),"줄임말: till; 상태가 계속 이어질 때 until, 완료 기한은 by"
+EN0997,기초,전치사,without,~ 없이,Never step out in July without wearing sunscreen and a hat. (7월에는 자외선 차단제와 모자 없이 절대 외출하지 마세요.),반의어: with; without -ing (~하지 않고)
+EN0998,기초,접속사,and,"그리고, ~와/과",She sliced fresh bananas and strawberries to top her oatmeal. (그녀는 오트밀 위에 올리려고 신선한 바나나와 딸기를 썰었다.),both A and B (A와 B 둘 다)
+EN0999,기초,접속사,but,"그러나, 하지만","The hike was steep and tiring, but the summit view was amazing. (등산은 가파르고 힘들었지만 정상 전망은 정말 멋졌다.)",대조되는 두 내용을 연결하는 기본 등위접속사
+EN1000,기초,접속사,or,"또는, 혹은, 그렇지 않으면",Would you prefer hot soup or a cold sandwich for lunch? (점심으로 따뜻한 수프와 차가운 샌드위치 중 무엇을 드시겠어요?),either A or B (A 또는 B 중 하나)
