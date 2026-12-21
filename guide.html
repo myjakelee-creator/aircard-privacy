@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>에어카드 (AirCard) — 엑셀·구글 시트 작성 및 이미지 연결 가이드</title>
-  <meta name="description" content="에어카드(AirCard) 앱에서 엑셀(.xlsx/.xls/.csv)과 구글 스프레드시트를 만들고, 그림·사진·도면 이미지를 연결하는 공식 사용자 가이드입니다." />
+  <title>에어카드 (AirCard) — 공식 사용자 가이드 v2.0</title>
+  <meta name="description" content="에어카드(AirCard) 공식 가이드 v2.0: 무제한 다중 열 엑셀·구글 시트 작성, 이미지·4K 도면 연결, 별/체크·복합 필터, 랜덤 셔플, 4대 핸즈프리 제어, 괄호 한글 묵음·발음 치환 사전 안내." />
   <style>
     :root {
       --bg: #f8fafc;
@@ -17,6 +17,9 @@
       --primary-hover: #1d4ed8;
       --primary-soft: #eff6ff;
       --primary-border: #bfdbfe;
+      --accent: #0d9488;
+      --accent-soft: #f0fdfa;
+      --accent-border: #99f6e4;
       --warn-bg: #fef2f2;
       --warn-border: #fecaca;
       --warn-text: #991b1b;
@@ -41,6 +44,9 @@
         --primary-hover: #3b82f6;
         --primary-soft: rgba(59, 130, 246, 0.14);
         --primary-border: rgba(96, 165, 250, 0.35);
+        --accent: #2dd4bf;
+        --accent-soft: rgba(45, 212, 191, 0.12);
+        --accent-border: rgba(45, 212, 191, 0.35);
         --warn-bg: rgba(239, 68, 68, 0.14);
         --warn-border: rgba(248, 113, 113, 0.38);
         --warn-text: #fecaca;
@@ -65,21 +71,22 @@
     }
 
     header.hero {
-      background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 55%, #0ea5e9 100%);
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 48%, #2563eb 82%, #0ea5e9 100%);
       color: #ffffff;
       padding: 40px 20px 34px;
       text-align: center;
     }
     .hero-inner {
-      max-width: 860px;
+      max-width: 900px;
       margin: 0 auto;
     }
     .badge {
       display: inline-block;
-      padding: 4px 12px;
+      padding: 4px 13px;
       border-radius: 999px;
-      background: rgba(255, 255, 255, 0.18);
-      border: 1px solid rgba(255, 255, 255, 0.3);
+      background: rgba(45, 212, 191, 0.18);
+      border: 1px solid rgba(45, 212, 191, 0.5);
+      color: #ccfbf1;
       font-size: 12px;
       font-weight: 700;
       letter-spacing: 0.3px;
@@ -87,13 +94,13 @@
     }
     header.hero h1 {
       margin: 0 0 10px;
-      font-size: clamp(22px, 4.5vw, 32px);
+      font-size: clamp(22px, 4.5vw, 33px);
       line-height: 1.28;
       font-weight: 800;
     }
     header.hero p {
       margin: 0 auto 20px;
-      max-width: 640px;
+      max-width: 680px;
       font-size: 15px;
       opacity: 0.94;
     }
@@ -123,12 +130,17 @@
       color: #1e3a8a;
     }
     .btn-white:hover { background: #f1f5f9; }
+    .btn-mint {
+      background: #2dd4bf;
+      color: #0f172a;
+    }
+    .btn-mint:hover { background: #5eead4; }
     .btn-outline-white {
-      background: rgba(255, 255, 255, 0.15);
+      background: rgba(255, 255, 255, 0.14);
       color: #ffffff;
       border: 1px solid rgba(255, 255, 255, 0.45);
     }
-    .btn-outline-white:hover { background: rgba(255, 255, 255, 0.25); }
+    .btn-outline-white:hover { background: rgba(255, 255, 255, 0.24); }
     .btn-primary {
       background: var(--primary);
       color: #ffffff;
@@ -150,7 +162,7 @@
       padding: 10px 16px;
     }
     .toc-inner {
-      max-width: 860px;
+      max-width: 900px;
       margin: 0 auto;
       display: flex;
       gap: 8px;
@@ -169,15 +181,17 @@
       text-decoration: none;
       border: 1px solid transparent;
       white-space: nowrap;
+      transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
     }
-    .toc-link:hover {
+    .toc-link:hover,
+    .toc-link.active {
       color: var(--primary);
       border-color: var(--primary-border);
       background: var(--primary-soft);
     }
 
     main {
-      max-width: 860px;
+      max-width: 900px;
       margin: 24px auto 56px;
       padding: 0 16px;
       display: flex;
@@ -186,20 +200,46 @@
     }
 
     section.card {
+      position: relative;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
       padding: 24px 22px;
       box-shadow: var(--shadow);
       scroll-margin-top: 66px;
+      transition: border-color 0.25s ease, box-shadow 0.25s ease;
     }
+    section.card:target,
+    section.card.anchor-highlight {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px var(--primary-soft), var(--shadow);
+    }
+    .anchor-compat {
+      position: absolute;
+      top: -66px;
+      left: 0;
+      width: 1px;
+      height: 1px;
+      pointer-events: none;
+    }
+
     h2 {
       margin: 0 0 12px;
       font-size: 20px;
       font-weight: 800;
       display: flex;
       align-items: center;
+      flex-wrap: wrap;
       gap: 8px;
+    }
+    .sec-tag {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid var(--accent-border);
     }
     h3 {
       margin: 20px 0 8px;
@@ -230,6 +270,11 @@
       background: var(--ok-bg);
       border-color: var(--ok-border);
       color: var(--ok-text);
+    }
+    .callout-accent {
+      background: var(--accent-soft);
+      border-color: var(--accent-border);
+      color: var(--text);
     }
     .callout-title {
       font-weight: 800;
@@ -297,11 +342,13 @@
       overflow-x: auto;
       margin: 10px 0;
       line-height: 1.55;
+      white-space: pre-wrap;
+      word-break: break-all;
     }
 
     .method-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 14px;
       margin-top: 14px;
     }
@@ -321,6 +368,54 @@
       color: var(--primary);
       border: 1px solid var(--primary-border);
       margin-bottom: 8px;
+    }
+
+    .gesture-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 10px;
+      margin: 12px 0;
+    }
+    .gesture-chip {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      background: var(--surface);
+      text-align: center;
+    }
+    .gesture-emoji {
+      font-size: 26px;
+      line-height: 1.2;
+      display: block;
+      margin-bottom: 4px;
+    }
+    .gesture-name {
+      font-weight: 800;
+      font-size: 14px;
+      display: block;
+    }
+    .gesture-desc {
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 10px 0 12px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      color: var(--text);
     }
 
     .checker-box {
@@ -345,11 +440,31 @@
       color: var(--text);
       font-size: 13.5px;
     }
-    #checkerResult {
+    .checker-result {
       margin-top: 10px;
       font-size: 13.5px;
       font-weight: 600;
       display: none;
+    }
+    .tts-preview-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .tts-preview-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 13.5px;
+    }
+    .tts-preview-label {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+      display: block;
     }
 
     details.faq {
@@ -386,6 +501,8 @@
       transition: opacity 0.2s ease, transform 0.2s ease;
       z-index: 50;
       box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      max-width: 92vw;
+      text-align: center;
     }
     .toast.show {
       opacity: 1;
@@ -416,11 +533,12 @@
 <body>
   <header class="hero">
     <div class="hero-inner">
-      <span class="badge">에어카드 (AirCard) 공식 가이드</span>
-      <h1>엑셀 · 구글 시트 작성 및<br />그림·사진 연결 가이드</h1>
-      <p>엑셀(.xlsx, .xls, .csv)이나 구글 스프레드시트 한 장으로 나만의 핸즈프리 음성 암기카드와 4K 도면 학습장을 1분 만에 만들어 보세요.</p>
+      <span class="badge">에어카드 (AirCard) 공식 가이드 v2.0 · v1.7.4 기준</span>
+      <h1>엑셀 · 구글 시트 작성부터<br />핸즈프리 · 필터 · 발음 사전까지</h1>
+      <p>열 수 제한 없는 엑셀(.xlsx, .xls, .csv)·구글 시트 연동, 4K 도면, 별·체크 필터, 랜덤 셔플, 4대 핸즈프리 제어, 괄호 한글 묵음까지 한눈에 익혀 보세요.</p>
       <div class="hero-actions">
-        <button class="btn btn-white" type="button" onclick="copyHeader()">📋 권장 헤더 6열 복사</button>
+        <button class="btn btn-white" type="button" onclick="copyHeader('default')">📋 권장 헤더 6열 복사</button>
+        <button class="btn btn-mint" type="button" onclick="openGoogleSheetTemplate()">📄 편집용 구글 시트 만들기</button>
         <button class="btn btn-outline-white" type="button" onclick="downloadSampleCsv()">⬇️ 샘플 엑셀(CSV) 다운로드</button>
       </div>
     </div>
@@ -428,19 +546,23 @@
 
   <nav class="toc" aria-label="목차">
     <div class="toc-inner">
-      <a class="toc-link" href="#basics">1. 시트 기본 작성</a>
-      <a class="toc-link" href="#google-sheet">2. 구글 시트 공유·연동</a>
-      <a class="toc-link" href="#images">3. 그림·사진 연결법</a>
-      <a class="toc-link" href="#roles">4. 열 역할 설정</a>
-      <a class="toc-link" href="#faq">5. 자주 묻는 질문</a>
+      <a class="toc-link" href="#basics">1. 시트 기본·템플릿</a>
+      <a class="toc-link" href="#google-sheet">2. 구글 시트 연동</a>
+      <a class="toc-link" href="#images">3. 그림·4K 도면</a>
+      <a class="toc-link" href="#columns">4. 무제한 열·역할</a>
+      <a class="toc-link" href="#filter">5. 별·체크·조건 필터</a>
+      <a class="toc-link" href="#shuffle">6. 랜덤 셔플</a>
+      <a class="toc-link" href="#handsfree">7. 4대 핸즈프리</a>
+      <a class="toc-link" href="#tts-dict">8. 발음 사전·괄호 묵음</a>
+      <a class="toc-link" href="#faq">9. 자주 묻는 질문</a>
     </div>
   </nav>
 
   <main>
-    <!-- 1. 시트 기본 작성 -->
+    <!-- 1. 시트 기본 작성 & 편집용 구글시트 템플릿 -->
     <section class="card" id="basics">
-      <h2>1. 엑셀 · 구글 시트 기본 작성법</h2>
-      <p>에어카드는 <strong>.xlsx, .xls, .csv</strong> 파일과 <strong>구글 스프레드시트</strong>를 그대로 불러옵니다. <strong>1행에 열 제목(헤더)</strong>을 적고, <strong>2행부터 1줄에 암기카드 1장</strong>씩 입력하면 됩니다.</p>
+      <h2>1. 엑셀 · 구글 시트 기본 작성 &amp; 편집용 템플릿 <span class="sec-tag">열 수 무제한</span></h2>
+      <p>에어카드는 <strong>.xlsx, .xls, .csv</strong> 파일과 <strong>구글 스프레드시트</strong>를 그대로 불러옵니다. <strong>1행에 열 제목(헤더)</strong>을 적고, <strong>2행부터 1줄에 암기카드 1장</strong>씩 입력하면 끝입니다. 앞면·뒷면 2칸 제한 없이 원하는 만큼 열을 늘릴 수 있습니다.</p>
 
       <div class="table-wrap">
         <table>
@@ -457,10 +579,10 @@
           <tbody>
             <tr>
               <td>001</td>
-              <td>영단어</td>
-              <td>ubiquitous</td>
-              <td>어디에나 있는, 편재하는</td>
-              <td>라틴어 ubique(어디에나)에서 유래</td>
+              <td>실전 영어</td>
+              <td>회의를 다음 주로 미루고 싶을 때?</td>
+              <td>Could we push the meeting back to next week? (회의를 다음 주로 미룰 수 있을까요?)</td>
+              <td>Let's reschedule it for next week. (다음 주로 일정을 다시 잡읍시다.)</td>
               <td><em>(비워두면 텍스트 카드)</em></td>
             </tr>
             <tr>
@@ -468,7 +590,7 @@
               <td>자격증 도면</td>
               <td>옥내소화전 방수압력 기준은?</td>
               <td>0.17 MPa 이상 ~ 0.7 MPa 이하</td>
-              <td>방수량은 130 L/min 이상</td>
+              <td>방수량은 130 L/min 이상, 노즐 선단 기준</td>
               <td><code>https://drive.google.com/file/d/예시ID/view</code></td>
             </tr>
           </tbody>
@@ -476,16 +598,28 @@
       </div>
 
       <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:12px;">
-        <button class="btn btn-primary" type="button" onclick="copyHeader()">📋 권장 헤더 6열 복사 (A1에 붙여넣기)</button>
-        <button class="btn btn-soft" type="button" onclick="downloadSampleCsv()">⬇️ 예시 3행 포함 CSV 내려받기</button>
+        <button class="btn btn-primary" type="button" onclick="copyHeader('default')">📋 권장 6열 헤더 복사 (A1 붙여넣기)</button>
+        <button class="btn btn-soft" type="button" onclick="copyHeader('lang')">🌐 다국어 7열 헤더 복사</button>
+        <button class="btn btn-soft" type="button" onclick="downloadSampleCsv()">⬇️ 예시 포함 CSV 내려받기</button>
       </div>
-      <p class="muted" style="margin-top:8px;">복사 후 엑셀이나 구글 시트의 <code>A1</code> 셀을 클릭하고 붙여넣기(<code>Ctrl+V</code>)하면 6개 열이 자동으로 나뉘어 입력됩니다.</p>
+      <p class="muted" style="margin-top:8px;">복사 후 엑셀이나 구글 시트의 <code>A1</code> 셀을 클릭하고 붙여넣기(<code>Ctrl+V</code>)하면 탭으로 구분된 열이 자동으로 나뉘어 입력됩니다.</p>
+
+      <h3>편집용 구글 스프레드시트 템플릿 바로 시작하기</h3>
+      <div class="callout callout-accent">
+        <span class="callout-title">📄 구글 시트 10초 빠른 시작 (사본 만들기 / 새 시트 생성)</span>
+        <p style="margin-bottom:10px;">아래 버튼을 누르면 권장 6열 헤더가 클립보드에 자동 복사되고 구글 스프레드시트가 바로 열립니다. <code>A1</code> 셀에 <code>Ctrl+V</code>만 붙여넣으면 나만의 편집용 암기장 시트가 완성됩니다.</p>
+        <div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center;">
+          <button class="btn btn-primary" type="button" onclick="openGoogleSheetTemplate()">📄 편집용 구글 시트 열기 (+ 헤더 자동 복사)</button>
+          <a class="btn btn-soft" href="#google-sheet">공유 링크 연결법 보기 →</a>
+        </div>
+        <p class="muted" id="templateHint" style="margin:8px 0 0;"></p>
+      </div>
     </section>
 
-    <!-- 2. 구글 시트 공유 -->
+    <!-- 2. 구글 시트 공유 및 실시간 연동 -->
     <section class="card" id="google-sheet">
       <h2>2. 구글 시트 공유 및 실시간 연동</h2>
-      <p>PC에서 구글 시트를 편집하고 스마트폰에서 <strong>새로고침(↻)</strong> 한 번으로 바로 학습 내용을 갱신할 수 있습니다.</p>
+      <p>PC에서 구글 시트를 편집하고 스마트폰·태블릿에서 <strong>새로고침(↻)</strong> 한 번으로 바로 학습 내용을 갱신할 수 있습니다.</p>
       <ol class="steps">
         <li>구글 스프레드시트 우측 상단의 <strong>[공유]</strong> 버튼을 누릅니다.</li>
         <li><strong>일반 액세스</strong>를 <code>제한됨</code>에서 <strong><code>링크가 있는 모든 사용자 (뷰어)</code></strong>로 변경합니다.</li>
@@ -494,13 +628,13 @@
       </ol>
       <div class="callout callout-info">
         <span class="callout-title">💡 여러 탭(시트)도 한 번에 지원됩니다</span>
-        구글 시트나 엑셀 파일 안에 탭이 여러 개 있어도 앱 상단 왼쪽 시트 이름을 눌러 원하는 과목·단원 탭으로 즉시 전환할 수 있으며, 탭별 학습 진행률도 자동 저장됩니다.
+        구글 시트나 엑셀 파일 안에 탭이 여러 개 있어도 앱 상단 왼쪽 시트 이름을 눌러 과목·단원 탭으로 즉시 전환할 수 있으며, 고유 번호/문제코드 기준으로 탭별 학습 진행률(별★·체크✔)이 자동 동기화됩니다.
       </div>
     </section>
 
-    <!-- 3. 그림·사진 연결 -->
+    <!-- 3. 그림·사진·4K 도면 연결 -->
     <section class="card" id="images">
-      <h2>3. 카드에 그림 · 사진 · 도면 연결하기</h2>
+      <h2>3. 카드에 그림 · 사진 · 4K 도면 연결하기</h2>
 
       <div class="callout callout-warn">
         <span class="callout-title">⚠️ 중요: 셀에 사진을 직접 붙여넣지 마세요</span>
@@ -533,8 +667,8 @@
         </div>
       </div>
 
-      <h3>한 카드에 사진 여러 장 넣기</h3>
-      <p>한 문제에 그림을 2장 이상(예: 문제 도면 + 해설 도면) 넣고 싶다면 같은 셀 안에서 <strong>줄바꿈(<code>Alt + Enter</code>)</strong> 또는 <strong>세미콜론(<code>;</code>)</strong>으로 구분해 입력하세요. 앱 도면 뷰어에 <code>1/2</code>, <code>2/2</code> 페이지 넘김 버튼이 자동으로 생깁니다.</p>
+      <h3>한 카드에 사진 여러 장 넣기 &amp; 1-탭 4K 전체화면</h3>
+      <p>한 문제에 그림을 2장 이상(예: 문제 도면 + 정답/해설 도면) 넣고 싶다면 같은 셀 안에서 <strong>줄바꿈(<code>Alt + Enter</code>)</strong> 또는 <strong>세미콜론(<code>;</code>)</strong>으로 구분해 입력하세요. 카드의 그림을 한 번 터치하면 <strong>4K 고화질 전체화면</strong>으로 확대되며, 핀치 줌·핵심 밑줄펜 필기·하단 자막·에어 제스처 넘김까지 한 번에 쓸 수 있습니다.</p>
       <div class="code-block">https://drive.google.com/file/d/첫번째파일ID/view;
 https://drive.google.com/file/d/두번째파일ID/view</div>
 
@@ -545,19 +679,21 @@ https://drive.google.com/file/d/두번째파일ID/view</div>
           <input id="linkInput" class="checker-input" type="text" placeholder="예: https://drive.google.com/file/d/1AbCdEfG.../view 또는 q01.png" />
           <button class="btn btn-primary" type="button" onclick="checkImageEntry()">형식 확인</button>
         </div>
-        <div id="checkerResult"></div>
+        <div id="checkerResult" class="checker-result"></div>
       </div>
     </section>
 
-    <!-- 4. 열 역할 설정 -->
-    <section class="card" id="roles">
-      <h2>4. 앱에서 열 역할 설정하기 ([메뉴 → 열])</h2>
-      <p>시트를 불러온 뒤 상단 <strong>[메뉴 → 열]</strong>에서 각 열이 화면과 음성에 어떻게 동작할지 자유롭게 지정할 수 있습니다.</p>
+    <!-- 4. 무제한 다중 열 & 열 역할·보이스 설정 (#columns + 기존 #roles 호환) -->
+    <section class="card" id="columns">
+      <span id="roles" class="anchor-compat" aria-hidden="true"></span>
+      <h2>4. 무제한 다중 열 구성 &amp; 열 역할 · 보이스 설정 <span class="sec-tag">앱 [메뉴 → 열]</span></h2>
+      <p>에어카드는 <strong>열(컬럼) 개수에 인위적인 상한이 없습니다.</strong> 일반적인 암기 앱의 앞면/뒷면 2칸 틀을 벗어나 3열, 7열, 10열 이상도 엑셀 구조 그대로 불러와 각 열마다 역할·음성 언어·반복 횟수를 독립적으로 지정할 수 있습니다.</p>
+
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>열 역할</th>
+              <th>열 역할 (5단계)</th>
               <th>동작 방식</th>
               <th>추천 용도</th>
             </tr>
@@ -565,43 +701,276 @@ https://drive.google.com/file/d/두번째파일ID/view</div>
           <tbody>
             <tr>
               <td><strong>표시 + 읽기</strong></td>
-              <td>카드 본문에 표시하고 TTS 음성으로 자동 읽기</td>
-              <td>문제, 정답, 핵심 해설, 예문</td>
+              <td>카드 본문에 표시하고 지정된 TTS 보이스로 자동 읽기</td>
+              <td>문제, 정답, 핵심 해설, 영어·일본어 예문</td>
             </tr>
             <tr>
               <td><strong>표시 전용</strong></td>
               <td>화면에만 보여주고 음성으로는 읽지 않음</td>
-              <td>긴 수식, 보충 참고문, 출처</td>
+              <td>일본어 후리가나(읽기 표기), 긴 수식 원문, 출처, 참고 팁</td>
             </tr>
             <tr>
               <td><strong>상단 배지</strong></td>
               <td>카드 상단 메타 바에 작은 태그로 요약 표시</td>
-              <td>번호, 과목, 출제연도, 난이도</td>
+              <td>번호, 과목, 출제연도, 난이도, 품사</td>
             </tr>
             <tr>
               <td><strong>이미지 뷰어</strong></td>
-              <td>카드 상단 고화질 이미지/도면 뷰어로 렌더링</td>
-              <td>이미지URL, 그림, 회로도, 사진</td>
+              <td>카드 상단 고화질 이미지/4K 도면 뷰어로 렌더링</td>
+              <td><code>이미지URL</code>, 그림, 회로도, 사진</td>
             </tr>
             <tr>
               <td><strong>숨김</strong></td>
-              <td>학습 화면에서 표시·읽기 모두 제외</td>
-              <td>작업 메모, 내부 관리용 열</td>
+              <td>학습 화면 표시·읽기 제외 (조건 필터에는 활용 가능)</td>
+              <td>내부 분류 태그, 작업 메모, 관리용 열</td>
             </tr>
           </tbody>
         </table>
       </div>
+
+      <h3>실전 다중 열 설계 예시 (열별 보이스 · 반복 · 인출 대기)</h3>
+      <div class="method-grid">
+        <div class="method-box">
+          <span class="method-tag">어학 · 다국어 회화 예시 (7열)</span>
+          <ul class="bullets" style="margin-bottom:0;">
+            <li><code>번호</code> · <code>레벨</code> → <strong>상단 배지</strong></li>
+            <li><code>한국어 뜻</code> → <strong>표시 + 읽기</strong> (한국어 · 1회)</li>
+            <li><code>영어 표현</code> → <strong>표시 + 읽기</strong> (영어 원어민 · 2회)</li>
+            <li><code>영어 예문</code> → <strong>표시 + 읽기</strong> (영어 · 괄호 한글 자동 묵음)</li>
+            <li><code>일본어</code> → <strong>표시 + 읽기</strong> (일본어 원어민 · 2회)</li>
+            <li><code>후리가나/팁</code> → <strong>표시 전용</strong> (눈으로만 확인)</li>
+          </ul>
+        </div>
+        <div class="method-box">
+          <span class="method-tag">자격증 · 전공 기출 예시 (8열+)</span>
+          <ul class="bullets" style="margin-bottom:0;">
+            <li><code>문제코드</code> · <code>출제연도</code> · <code>과목</code> → <strong>상단 배지</strong></li>
+            <li><code>문제</code> → <strong>표시 + 읽기</strong> (1회 후 1.5초 인출 대기)</li>
+            <li><code>정답</code> → <strong>표시 + 읽기</strong> (핵심 암기 2회 반복)</li>
+            <li><code>핵심 해설</code> → <strong>표시 + 읽기</strong> (발음 사전 자동 교정)</li>
+            <li><code>관련 법령/출처</code> → <strong>표시 전용</strong></li>
+            <li><code>이미지URL</code> → <strong>이미지 뷰어</strong> (문제·정답·해설 도면 매핑)</li>
+          </ul>
+        </div>
+      </div>
+
       <div class="callout callout-ok">
-        <span class="callout-title">✅ 자동 인식 팁</span>
-        열 이름에 <code>이미지URL</code>, <code>앱용_이미지</code>, <code>image_url</code>을 쓰면 별도 설정 없이도 처음 불러올 때부터 자동으로 <strong>이미지 뷰어</strong> 역할이 적용됩니다.
+        <span class="callout-title">✅ 인출 반복 &amp; 자동 인식 팁</span>
+        질문 열 뒤에 <strong>열 간 쉬는 시간(1~3초)</strong>을 두면 정답을 듣기 전 머릿속으로 떠올리는 능동적 인출 학습 효과가 극대화됩니다. 또한 열 이름에 <code>이미지URL</code>, <code>앱용_이미지</code>, <code>image_url</code>을 쓰면 별도 설정 없이도 자동으로 <strong>이미지 뷰어</strong> 역할이 적용됩니다.
       </div>
     </section>
 
-    <!-- 5. FAQ -->
+    <!-- 5. 별(★)·체크(✔)·복합 조건 필터 -->
+    <section class="card" id="filter">
+      <h2>5. 별(★) · 체크(✔) · 복합 조건 &amp; 숫자 범위 필터 <span class="sec-tag">앱 [필터]</span></h2>
+      <p>방대한 기출문제나 수천 행의 단어장에서 <strong>이미 외운 카드는 빼고, 틀리거나 중요한 카드만 쏙 골라</strong> 집중 반복할 수 있습니다.</p>
+
+      <div class="method-grid">
+        <div class="method-box">
+          <span class="method-tag">★ 별표 (북마크 · 취약 카드)</span>
+          <h3 style="margin-top:4px;">헷갈리는 카드만 모아 집중 복습</h3>
+          <p class="muted" style="margin-bottom:0;">학습 중 꼭 다시 볼 카드에 <strong>★ 별표</strong>를 눌러 두세요. 필터에서 <strong>[★ 별표만 보기]</strong>를 켜면 취약 카드만 모아 시험 직전 초고속 회독을 돌릴 수 있습니다.</p>
+        </div>
+        <div class="method-box">
+          <span class="method-tag">✔ 체크 (암기 완료)</span>
+          <h3 style="margin-top:4px;">완전히 외운 카드는 과감히 제외</h3>
+          <p class="muted" style="margin-bottom:0;">완벽히 암기한 카드에 <strong>✔ 체크</strong>를 표시하세요. 필터에서 <strong>[✔ 완료 제외 (미암기만)]</strong>을 켜면 남은 카드 수만 줄어들며 회독 속도가 빨라집니다.</p>
+        </div>
+      </div>
+
+      <h3>다중 열 텍스트 조건 &amp; 정밀 숫자 범위 필터</h3>
+      <ul class="bullets">
+        <li><strong>특정 열 텍스트 필터:</strong> 시트의 모든 열(숨김 열 포함)을 조건으로 걸 수 있습니다. 예: <code>과목 = 소방전기</code> <strong>AND</strong> <code>난이도 = 상</code>.</li>
+        <li><strong>정밀 숫자 범위 필터:</strong> 번호나 출제연도처럼 숫자 데이터가 들어 있는 열에 최소~최대 범위를 지정할 수 있습니다. 예: <code>출제연도 2021 ~ 2026</code> 또는 <code>번호 101 ~ 200</code>.</li>
+        <li><strong>여러 탭 간 학습 기록 자동 동기화:</strong> SQLite 고유 문제코드 매핑을 통해 같은 시트의 다른 탭이나 새로고침 후에도 별(★)·체크(✔) 기록이 그대로 유지됩니다.</li>
+      </ul>
+
+      <div class="callout callout-info">
+        <span class="callout-title">🔀 필터 + 랜덤 셔플 조합 추천</span>
+        <strong>[✔ 완료 제외]</strong> 또는 <strong>[★ 별표만]</strong> 필터를 건 상태에서 <a href="#shuffle" style="color:var(--primary); font-weight:700;">랜덤 셔플(🔀)</a>을 켜면, 위치 암기를 없앤 실전 모의 점검 모드로 바로 전환됩니다.
+      </div>
+    </section>
+
+    <!-- 6. 랜덤 셔플(Shuffle) 학습 모드 -->
+    <section class="card" id="shuffle">
+      <h2>6. 랜덤 셔플(Shuffle) 학습 모드 <span class="sec-tag">v1.7.4 신규</span></h2>
+      <p>항상 같은 순서로만 외우면 앞 카드 내용 때문에 다음 답이 연상되는 '순서 암기' 착시가 생깁니다. 학습 화면의 <strong>셔플(🔀) 버튼</strong>을 켜면 원본 시트를 전혀 건드리지 않고 무작위 순서로 실전 인출 훈련을 할 수 있습니다.</p>
+
+      <ul class="bullets">
+        <li><strong>비파괴적 셔플 (원본 보존):</strong> 원본 엑셀·구글 시트 행 순서와 SQLite 학습 상태(별★·체크✔)는 그대로 유지한 채, 현재 필터링된 목록 위의 <strong>재생 순서만 Fisher-Yates 알고리즘으로 무작위 섞기</strong>합니다.</li>
+        <li><strong>정확한 앞뒤 탐색 (다음·이전 일관성):</strong> 셔플이 켜진 상태에서도 다음(<code>👍</code>/버튼)으로 넘긴 뒤 이전(<code>✌️</code>/버튼)을 누르면 방금 지나친 카드로 정확히 되돌아갑니다.</li>
+        <li><strong>현재 보고 있던 카드 유지:</strong> 학습 도중 셔플을 켜거나 꺼도 지금 보고 있던 카드를 잃어버리지 않습니다. 셔플을 끄면 원래 시트 순서의 동일한 카드 위치로 자연스럽게 복귀합니다.</li>
+        <li><strong>필터·새로고침 자동 대응:</strong> 필터 조건을 변경하거나 구글 시트를 새로고침(↻)하면 변경된 카드 목록에 맞춰 셔플 순서가 안전하게 재계산됩니다.</li>
+      </ul>
+
+      <div class="callout callout-ok">
+        <span class="callout-title">✅ 간편 모드 · 전문가 모드 모두 지원</span>
+        간편 모드와 전문가 모드 어디서나 재생 화면에서 셔플 ON/OFF를 원터치로 전환할 수 있으며, 에어 제스처·근접 센서·음성 명령·플로팅 미니바 모두 섞인 순서 그대로 동작합니다.
+      </div>
+    </section>
+
+    <!-- 7. 4대 핸즈프리 제어 & 4K 도면 -->
+    <section class="card" id="handsfree">
+      <h2>7. 화면 터치 없는 4대 핸즈프리 제어 <span class="sec-tag">100% 오프라인 AI</span></h2>
+      <p>상단 <strong>[✋ 핸즈프리]</strong> 버튼에서 상황에 맞는 비접촉 제어 방식을 켜고 끌 수 있습니다. 모든 AI 인식은 <strong>기기 내부에서만 100% 오프라인으로 처리</strong>되며, 사진·영상·음성은 절대 저장되거나 외부로 전송되지 않습니다.</p>
+
+      <h3>① 전면 카메라 AI 에어 제스처 (비행기 모드 작동 · 5 FPS 절전)</h3>
+      <p>거치대에 폰이나 태블릿을 올려두고 화면 앞 <strong>30~60cm 허공</strong>에서 손짓 한 번으로 제어합니다. (최초 켜기 시 안내 팝업과 함께 '촬영·저장 안 함' 상단 알림이 표시됩니다.)</p>
+      <div class="gesture-grid">
+        <div class="gesture-chip">
+          <span class="gesture-emoji">✋</span>
+          <span class="gesture-name">손바닥</span>
+          <span class="gesture-desc">자동 재생 / 일시정지</span>
+        </div>
+        <div class="gesture-chip">
+          <span class="gesture-emoji">👍</span>
+          <span class="gesture-name">엄지 척</span>
+          <span class="gesture-desc">다음 카드로 이동</span>
+        </div>
+        <div class="gesture-chip">
+          <span class="gesture-emoji">✌️</span>
+          <span class="gesture-name">브이 (V)</span>
+          <span class="gesture-desc">이전 카드로 이동</span>
+        </div>
+        <div class="gesture-chip">
+          <span class="gesture-emoji">✊</span>
+          <span class="gesture-name">주먹</span>
+          <span class="gesture-desc">현재 카드 다시 듣기</span>
+        </div>
+      </div>
+
+      <div class="method-grid">
+        <div class="method-box">
+          <span class="method-tag">② 근접 · 조도 센서</span>
+          <h3 style="margin-top:4px;">어두운 곳 · 화면 끄고 손 스치기</h3>
+          <p class="muted" style="margin-bottom:0;">불을 끈 방이나 배터리 절약이 필요할 때 기기 상단 센서 부근을 손으로 쓱 스치거나 덮어 넘길 수 있습니다. 주머니·책상 덮임 등 <strong>3.5초 이상 연속 차폐 시 자동 영점 재조정</strong>이 작동해 오동작을 방지합니다.</p>
+        </div>
+        <div class="method-box">
+          <span class="method-tag">③ 실시간 음성 명령 4종</span>
+          <h3 style="margin-top:4px;">운전 · 설거지 · 산책 중 말로 제어</h3>
+          <p class="muted" style="margin-bottom:0;"><code>"자동"</code>, <code>"다음"</code>, <code>"이전"</code>, <code>"다시"</code> 4가지 짧은 명령을 인식합니다. 앱이 TTS를 읽는 구간에서는 마이크 입력을 자동 대기(Auto-Mute)해 스피커 소리에 의한 오인식을 막습니다.</p>
+        </div>
+        <div class="method-box">
+          <span class="method-tag">④ 시스템 플로팅 미니바</span>
+          <h3 style="margin-top:4px;">PDF 교재 · 인강 보며 동시 제어</h3>
+          <p class="muted" style="margin-bottom:0;">다른 앱 위에 작은 반투명 리모컨을 띄워 터치 포커스 방해 없이 제어합니다. 위치 잠금, 가로/세로 전환, 크기·투명도 조절, 1버튼 축소 접기를 지원합니다.</p>
+        </div>
+        <div class="method-box">
+          <span class="method-tag">⑤ 백그라운드 · 이어폰 · 위젯</span>
+          <h3 style="margin-top:4px;">이동 중에도 끊김 없는 학습</h3>
+          <p class="muted" style="margin-bottom:0;">화면이 꺼져도 백그라운드 재생이 유지되며, 잠금화면 컨트롤, 블루투스 이어폰 버튼, 홈/폴드 커버화면 위젯 4종으로 바로 조작할 수 있습니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. 멀티 엔진 TTS & 발음 치환 사전 (괄호 한글 묵음) -->
+    <section class="card" id="tts-dict">
+      <h2>8. 멀티 엔진 TTS &amp; 발음 치환 사전 <span class="sec-tag">괄호 한글 자동 묵음</span></h2>
+      <p>외국어 예문 옆에 한글 해석을 괄호로 적어 두거나, 자격증 기출의 수식·단위를 넣어도 <strong>화면에는 원문 그대로 보여주고, 음성만 자연스럽게 다듬어 읽어 줍니다.</strong></p>
+
+      <div class="callout callout-accent">
+        <span class="callout-title">🔇 v1.7.4 기본 내장: 외국어 속 괄호 한글 뜻 자동 묵음</span>
+        <p style="margin-bottom:6px;">정규식 규칙 <code>\([^)]*[가-힣][^)]*\)</code> → <code>""</code> (빈 문자열)이 기본 내장되어 있습니다.</p>
+        <ul class="bullets" style="margin-bottom:0;">
+          <li><strong>화면 표시:</strong> <code>Could we push the meeting back to next week? (회의를 다음 주로 미룰 수 있을까요?)</code></li>
+          <li><strong>TTS 발화:</strong> <code>Could we push the meeting back to next week?</code> <em>(영어 보이스로 깔끔하게 낭독!)</em></li>
+          <li><strong>영문 괄호 보존:</strong> <code>color (US)</code>처럼 한글이 없는 괄호는 지워지지 않고 그대로 유지됩니다.</li>
+        </ul>
+      </div>
+
+      <h3>기본 내장 수식 · 단위 · 기호 자동 교정 예시</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>시트 원문</th>
+              <th>일반 기본 TTS 오독 사례</th>
+              <th>에어카드 내장 사전 적용 후</th>
+              <th>교정 포인트</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>2.5[mm^2]</code></td>
+              <td>"이점오 엠엠" (^2 누락)</td>
+              <td><strong>"이점오 제곱밀리미터"</strong></td>
+              <td>단위 지수 누락 방지</td>
+            </tr>
+            <tr>
+              <td><code>100[m^3/min]</code></td>
+              <td>"백" (단위 깨짐·생략)</td>
+              <td><strong>"백 세제곱미터 퍼 분"</strong></td>
+              <td>복합 유량 단위 자연 발화</td>
+            </tr>
+            <tr>
+              <td><code>cos θ &gt;= 0.8</code></td>
+              <td>"코스 영점팔" (θ, &gt;= 누락)</td>
+              <td><strong>"코사인 세타 이상 영점팔"</strong></td>
+              <td>그리스 문자·부등호 보존</td>
+            </tr>
+            <tr>
+              <td><code>[도면] (①) ...</code></td>
+              <td>"도면, 일 ..."</td>
+              <td><strong>"(태그 묵음) 괄호 1번 ..."</strong></td>
+              <td>불필요한 메타 태그 제거</td>
+            </tr>
+            <tr>
+              <td><code>MCCB</code> <em>(사용자 추가 예)</em></td>
+              <td>"엠씨씨비"</td>
+              <td><strong>"엠씨씨비 배선용차단기"</strong></td>
+              <td>전공 약어 1줄 추가 · JSON 백업</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="checker-box">
+        <strong>🧪 괄호 한글 묵음 · 발음 치환 미리보기 테스트</strong>
+        <p class="muted" style="margin:4px 0 8px;">예시 문장을 눌러 보거나 직접 텍스트를 입력해 화면 표시 vs 실제 TTS 발화 텍스트를 비교해 보세요.</p>
+        <div class="pill-row">
+          <button class="btn btn-soft" type="button" style="padding:6px 11px; font-size:12.5px;" onclick="setTtsSample('eng')">영어+괄호한글</button>
+          <button class="btn btn-soft" type="button" style="padding:6px 11px; font-size:12.5px;" onclick="setTtsSample('engParen')">영문괄호 보존</button>
+          <button class="btn btn-soft" type="button" style="padding:6px 11px; font-size:12.5px;" onclick="setTtsSample('math')">수식·단위 치환</button>
+        </div>
+        <div class="checker-row">
+          <input id="ttsInput" class="checker-input" type="text" value="Could we push the meeting back to next week? (회의를 다음 주로 미룰 수 있을까요?)" />
+          <button class="btn btn-primary" type="button" onclick="testTtsPreview()">변환 미리보기</button>
+        </div>
+        <div class="tts-preview-grid" id="ttsPreviewGrid">
+          <div class="tts-preview-card">
+            <span class="tts-preview-label">📱 카드 화면 표시 (원문 유지)</span>
+            <div id="ttsDisplayOut">Could we push the meeting back to next week? (회의를 다음 주로 미룰 수 있을까요?)</div>
+          </div>
+          <div class="tts-preview-card">
+            <span class="tts-preview-label">🔊 실제 TTS 발화 텍스트</span>
+            <div id="ttsSpeakOut" style="color:var(--primary); font-weight:700;">Could we push the meeting back to next week?</div>
+          </div>
+        </div>
+      </div>
+
+      <h3>멀티 엔진 TTS &amp; 사전 JSON 공유</h3>
+      <ul class="bullets">
+        <li><strong>무료 기기 기본 TTS + 프리미엄 클라우드 HD 음성:</strong> 기기 기본 무료 TTS는 즉시 사용할 수 있으며, 본인 API 키를 연동하면 <strong>Amazon Polly</strong>와 <strong>Google Cloud Chirp3-HD</strong> 신경망 음성도 사용할 수 있습니다.</li>
+        <li><strong>비용 절감 로컬 캐싱 &amp; 보안 저장:</strong> 한 번 생성한 클라우드 음성은 기기 내부에 SHA-256 캐시(MP3)로 저장되어 반복 재생 시 API 비용이 다시 들지 않으며, API 키는 Android Keystore(AES-256-GCM)로 안전하게 암호화 보관됩니다.</li>
+        <li><strong>사전 JSON 가져오기/내보내기:</strong> 내가 만든 전공 약어·발음 규칙은 <strong>[발음 치환 사전]</strong> 화면에서 JSON 파일로 백업하거나 스터디원과 그대로 공유할 수 있습니다.</li>
+      </ul>
+    </section>
+
+    <!-- 9. 자주 묻는 질문 (FAQ) -->
     <section class="card" id="faq">
-      <h2>5. 자주 묻는 질문 (FAQ)</h2>
+      <h2>9. 자주 묻는 질문 (FAQ)</h2>
 
       <details class="faq" open>
+        <summary>Q. 열(컬럼)은 최대 몇 개까지 넣을 수 있나요?</summary>
+        <p>인위적인 열 개수 제한이 없습니다. 앞뒷면 2칸에 억지로 맞출 필요 없이 <code>번호 · 과목 · 한국어 · 영어 · 예문 · 일본어 · 후리가나 · 해설 · 이미지URL</code> 등 원하는 만큼 자유롭게 열을 구성하고, 앱의 <strong>[메뉴 → 열]</strong>에서 각 열의 역할과 음성을 지정해 사용하세요.</p>
+      </details>
+
+      <details class="faq">
+        <summary>Q. 영어 예문 옆에 (한글 뜻)을 적어 두면 음성으로 한글도 같이 읽히나요?</summary>
+        <p>아니요! 에어카드에는 <strong>괄호 속 한글 자동 묵음 정규식(<code>\([^)]*[가-힣][^)]*\)</code>)</strong>이 기본 내장되어 있어 화면에는 한글 해석이 그대로 보이고, TTS는 외국어 문장만 깔끔하게 읽어 줍니다. 필요 시 <strong>[발음 치환 사전]</strong>에서 규칙을 수정하거나 끌 수도 있습니다.</p>
+      </details>
+
+      <details class="faq">
         <summary>Q. 구글 드라이브 링크를 넣었는데 이미지가 안 열려요.</summary>
         <p>가장 흔한 원인은 <strong>공유 권한이 '제한됨'</strong>으로 남아 있는 경우입니다. 구글 드라이브에서 해당 이미지가 들어 있는 <strong>상위 폴더</strong>를 우클릭 → [공유] → 일반 액세스를 <strong>'링크가 있는 모든 사용자 (뷰어)'</strong>로 바꾸면 폴더 안의 모든 이미지가 한 번에 열립니다.</p>
       </details>
@@ -612,19 +981,19 @@ https://drive.google.com/file/d/두번째파일ID/view</div>
       </details>
 
       <details class="faq">
-        <summary>Q. 구글 시트 내용을 PC에서 고쳤는데 앱에 바로 반영되나요?</summary>
-        <p>네! 구글 시트를 불러온 상태에서 앱 상단 우측의 <strong>새로고침(↻)</strong> 아이콘을 한 번 누르면 수정된 내용과 새 이미지 링크가 즉시 동기화됩니다.</p>
+        <summary>Q. 태블릿이나 갤럭시 Z 폴드 대화면에서도 글자가 작지 않나요?</summary>
+        <p>화면 너비에 따라 메뉴·설정·안내 팝업의 글자 크기가 3단계(스마트폰 <code>1.0x</code> · 폴드 대화면/소형 태블릿 <code>1.12x</code> · 10인치 이상 태블릿 <code>1.25x</code>)로 자동 확대되며, 카드 본문 글자 크기는 사용자가 원하는 대로 별도 조절할 수 있습니다.</p>
       </details>
 
       <details class="faq">
         <summary>Q. 무료 버전에서도 구글 시트와 이미지 연결을 쓸 수 있나요?</summary>
-        <p>네, 무료 버전에서도 시트당 최대 50행까지 엑셀·구글 시트 연동과 온라인 이미지(URL) 뷰어를 영구 무료로 사용할 수 있습니다. 최초 설치 시 제공되는 <strong>7일 전체 기능 무료 체험</strong> 또는 <strong>에어카드 PRO(1회 평생 소장)</strong>에서는 행 수 무제한, 오프라인 로컬 도면 폴더, 4K 전체화면 확대, 4대 핸즈프리 제어까지 모두 열립니다.</p>
+        <p>네, 무료 버전에서도 <strong>핵심 샘플 5장</strong>과 시트당 <strong>최대 50행</strong> 엑셀·구글 시트 연동, 온라인 이미지(URL) 뷰어, 기본 TTS를 영구 무료로 사용할 수 있습니다. 최초 설치 시 제공되는 <strong>7일 전체 기능 무료 체험</strong> 또는 <strong>에어카드 PRO(구독 없는 1회 평생 소장)</strong>에서는 행 수 무제한, 오프라인 로컬 도면 폴더, 4K 전체화면 확대, 4대 핸즈프리 제어, 발음 사전 편집, 클라우드 HD 음성까지 모두 열립니다.</p>
       </details>
     </section>
   </main>
 
   <footer>
-    <p style="margin:0 0 6px;"><strong>에어카드 (AirCard)</strong> · 핸즈프리 음성 &amp; 도면 암기카드</p>
+    <p style="margin:0 0 6px;"><strong>에어카드 (AirCard)</strong> · AI 핸즈프리 음성 &amp; 4K 도면 암기카드 (Guide v2.0)</p>
     <p style="margin:0;">
       <a href="https://myjakelee-creator.github.io/aircard-privacy/">개인정보처리방침</a>
       &nbsp;·&nbsp;
@@ -635,46 +1004,73 @@ https://drive.google.com/file/d/두번째파일ID/view</div>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
   <script>
+    // [선택 설정] 공개 편집용 구글 시트 사본 템플릿을 만들면 아래 URL을 교체하세요.
+    // 예: "https://docs.google.com/spreadsheets/d/여기에_시트ID/copy"
+    // 비워 두면 권장 헤더를 클립보드에 자동 복사한 뒤 새 구글 시트(https://sheets.new)를 바로 엽니다.
+    const GOOGLE_SHEET_TEMPLATE_URL = "";
+
     function showToast(msg) {
       const el = document.getElementById("toast");
       el.textContent = msg;
       el.classList.add("show");
       clearTimeout(window.__toastTimer);
-      window.__toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
+      window.__toastTimer = setTimeout(() => el.classList.remove("show"), 3000);
     }
 
-    function copyHeader() {
-      const header = "번호\t카테고리\t문제\t정답\t해설\t이미지URL";
+    function copyTextToClipboard(text, successMsg) {
       if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(header).then(() => {
-          showToast("권장 6열 헤더 복사 완료! 엑셀·구글 시트 A1 셀에 붙여넣으세요.");
-        }).catch(() => fallbackCopy(header));
-      } else {
-        fallbackCopy(header);
+        return navigator.clipboard.writeText(text).then(() => {
+          showToast(successMsg);
+          return true;
+        }).catch(() => fallbackCopy(text, successMsg));
       }
+      return Promise.resolve(fallbackCopy(text, successMsg));
     }
 
-    function fallbackCopy(text) {
+    function fallbackCopy(text, successMsg) {
       const ta = document.createElement("textarea");
       ta.value = text;
       ta.style.position = "fixed";
       ta.style.opacity = "0";
       document.body.appendChild(ta);
       ta.select();
+      let ok = false;
       try {
-        document.execCommand("copy");
-        showToast("권장 6열 헤더 복사 완료! A1 셀에 붙여넣으세요.");
+        ok = document.execCommand("copy");
+        showToast(ok ? successMsg : "복사에 실패했습니다. 표의 헤더를 직접 선택해 복사해 주세요.");
       } catch (e) {
         showToast("복사에 실패했습니다. 표의 헤더를 직접 선택해 복사해 주세요.");
       }
       document.body.removeChild(ta);
+      return ok;
+    }
+
+    function copyHeader(mode) {
+      if (mode === "lang") {
+        const header = "번호\t레벨\t한국어 뜻\t영어 표현\t영어 예문\t일본어\t후리가나";
+        copyTextToClipboard(header, "다국어 7열 헤더 복사 완료! 시트 A1 셀에 붙여넣으세요.");
+        return;
+      }
+      const header = "번호\t카테고리\t문제\t정답\t해설\t이미지URL";
+      copyTextToClipboard(header, "권장 6열 헤더 복사 완료! 엑셀·구글 시트 A1 셀에 붙여넣으세요.");
+    }
+
+    function openGoogleSheetTemplate() {
+      if (GOOGLE_SHEET_TEMPLATE_URL && /^https:\/\/docs\.google\.com\/spreadsheets\//i.test(GOOGLE_SHEET_TEMPLATE_URL)) {
+        window.open(GOOGLE_SHEET_TEMPLATE_URL, "_blank", "noopener,noreferrer");
+        showToast("편집용 구글 시트 사본 만들기 페이지를 열었습니다.");
+        return;
+      }
+      const header = "번호\t카테고리\t문제\t정답\t해설\t이미지URL";
+      copyTextToClipboard(header, "권장 6열 헤더 복사 완료! 열리는 새 시트 A1 셀에 Ctrl+V로 붙여넣으세요.");
+      window.open("https://sheets.new", "_blank", "noopener,noreferrer");
     }
 
     function downloadSampleCsv() {
       const rows = [
         ["번호", "카테고리", "문제", "정답", "해설", "이미지URL"],
-        ["001", "영단어", "ubiquitous", "어디에나 있는, 편재하는", "라틴어 ubique(어디에나)에서 유래", ""],
-        ["002", "자격증", "옥내소화전 방수압력 기준은?", "0.17 MPa 이상 ~ 0.7 MPa 이하", "방수량은 130 L/min 이상입니다.", ""],
+        ["001", "실전 영어", "회의 일정을 다음 주로 미루고 싶을 때?", "Could we push the meeting back to next week? (회의를 다음 주로 미룰 수 있을까요?)", "Let's reschedule it for next week. (다음 주로 일정을 다시 잡읍시다.)", ""],
+        ["002", "자격증 수식", "옥내소화전 방수압력과 전선 단면적 기준은?", "0.17 MPa 이상 ~ 0.7 MPa 이하, 2.5[mm^2]", "방수량 130 L/min 이상, 역률 cos θ >= 0.8 참고", ""],
         ["003", "이미지예시", "구글 드라이브 이미지 링크는 이 열에 붙여넣으세요", "공유 권한: 링크가 있는 모든 사용자(뷰어)", "여러 장은 줄바꿈 또는 세미콜론(;)으로 구분합니다.", "https://drive.google.com/file/d/여기에_파일ID_입력/view"]
       ];
       const csvBody = rows.map(r => r.map(v => '"' + String(v).replace(/"/g, '""') + '"').join(",")).join("\r\n");
@@ -682,12 +1078,12 @@ https://drive.google.com/file/d/두번째파일ID/view</div>
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
-      a.download = "aircard_sample_template.csv";
+      a.download = "aircard_sample_template_v2.csv";
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
       URL.revokeObjectURL(url);
-      showToast("샘플 CSV 파일(aircard_sample_template.csv)을 내려받았습니다.");
+      showToast("샘플 CSV 파일(aircard_sample_template_v2.csv)을 내려받았습니다.");
     }
 
     function checkImageEntry() {
@@ -700,34 +1096,98 @@ https://drive.google.com/file/d/두번째파일ID/view</div>
         res.textContent = "확인할 링크나 파일명을 입력해 주세요.";
         return;
       }
-
       if (/^=\s*IMAGE\s*\(/i.test(raw)) {
         res.style.color = "var(--warn-text)";
         res.textContent = "❌ =IMAGE() 함수는 앱에서 읽을 수 없습니다. 괄호 안의 순수 주소(https://...)만 셀에 넣어 주세요.";
         return;
       }
-
-      if (/drive\.google\.com\/file\/d\/[A-Za-z0-9_-]{10,}/i.test(raw) || /drive\.google\.com\/open\?id=[A-Za-z0-9_-]{10,}/i.test(raw) || /drive\.google\.com\/uc\?.*id=[A-Za-z0-9_-]{10,}/i.test(raw)) {
+      if (
+        /drive\.google\.com\/file\/d\/[A-Za-z0-9_-]{10,}/i.test(raw) ||
+        /drive\.google\.com\/open\?id=[A-Za-z0-9_-]{10,}/i.test(raw) ||
+        /drive\.google\.com\/uc\?.*id=[A-Za-z0-9_-]{10,}/i.test(raw)
+      ) {
         res.style.color = "var(--ok-text)";
         res.textContent = "✅ 올바른 구글 드라이브 이미지 링크 형식입니다! 파일(또는 폴더) 공유가 '링크가 있는 모든 사용자(뷰어)'인지 확인하세요.";
         return;
       }
-
       if (/^https?:\/\//i.test(raw)) {
         res.style.color = "var(--ok-text)";
         res.textContent = "✅ 올바른 웹 이미지 URL 형식입니다. 로그인 없이 바로 열리는 공개 이미지 주소라면 앱에서 정상 표시됩니다.";
         return;
       }
-
       if (/^[\w\-.가-힣\s]+(\.(png|jpe?g|webp|gif|bmp))?$/i.test(raw)) {
         res.style.color = "var(--ok-text)";
         res.textContent = "✅ 오프라인 로컬 파일명 형식입니다! [메뉴 → 화면 → 전문가 모드 ON → 오프라인 로컬 도면 폴더]를 연결해 사용하세요.";
         return;
       }
-
       res.style.color = "var(--warn-text)";
       res.textContent = "⚠️ 형식을 다시 확인해 주세요. 구글 드라이브 공유 링크(https://drive.google.com/...) 또는 로컬 파일명(예: q01.png)이어야 합니다.";
     }
+
+    function applyAirCardTtsPreview(text) {
+      let out = String(text || "");
+      // 1) 괄호 속 한글 뜻 자동 묵음 정규식 (v1.7.4 기본 내장)
+      out = out.replace(/\([^)]*[가-힣][^)]*\)/g, "");
+      // 2) 대표 수식·단위 내장 프리셋 미리보기
+      out = out
+        .replace(/\[도면\]/g, "")
+        .replace(/\[mm\^2\]/gi, " 제곱밀리미터")
+        .replace(/\[m\^3\/min\]/gi, " 세제곱미터 퍼 분")
+        .replace(/cos\s*θ/gi, "코사인 세타")
+        .replace(/>=|≥/g, " 이상 ")
+        .replace(/<=|≤/g, " 이하 ")
+        .replace(/\s{2,}/g, " ")
+        .trim();
+      return out;
+    }
+
+    function setTtsSample(kind) {
+      const input = document.getElementById("ttsInput");
+      if (kind === "eng") {
+        input.value = "Could we push the meeting back to next week? (회의를 다음 주로 미룰 수 있을까요?)";
+      } else if (kind === "engParen") {
+        input.value = "color (US) / colour (UK) (색깔)";
+      } else if (kind === "math") {
+        input.value = "[도면] 전선 2.5[mm^2], 풍량 100[m^3/min], 역률 cos θ >= 0.8 (기준값)";
+      }
+      testTtsPreview();
+    }
+
+    function testTtsPreview() {
+      const raw = document.getElementById("ttsInput").value || "";
+      document.getElementById("ttsDisplayOut").textContent = raw || "(입력된 문장이 없습니다)";
+      const spoken = applyAirCardTtsPreview(raw);
+      document.getElementById("ttsSpeakOut").textContent = spoken || "(묵음 처리되어 발화 텍스트가 비어 있습니다)";
+    }
+
+    // 앵커 진입 시 목차 활성 표시 및 섹션 강조 (#roles -> #columns 호환 포함)
+    function syncAnchorHighlight() {
+      const hash = (window.location.hash || "").toLowerCase();
+      const mapped = hash === "#roles" ? "#columns" : hash;
+      document.querySelectorAll("section.card").forEach(sec => sec.classList.remove("anchor-highlight"));
+      document.querySelectorAll(".toc-link").forEach(link => {
+        link.classList.toggle("active", link.getAttribute("href") === mapped);
+      });
+      if (mapped && mapped.startsWith("#")) {
+        const target = document.querySelector(mapped);
+        if (target && target.classList.contains("card")) {
+          target.classList.add("anchor-highlight");
+          setTimeout(() => target.classList.remove("anchor-highlight"), 2600);
+        }
+      }
+    }
+
+    window.addEventListener("hashchange", syncAnchorHighlight);
+    window.addEventListener("DOMContentLoaded", () => {
+      const hint = document.getElementById("templateHint");
+      if (hint) {
+        hint.textContent = GOOGLE_SHEET_TEMPLATE_URL
+          ? "※ 구글 계정으로 로그인되어 있으면 [사본 만들기] 클릭 한 번으로 내 드라이브에 바로 복사됩니다."
+          : "※ 구글 로그인 상태에서 새 시트(sheets.new)가 열리면 A1 셀에 붙여넣기(Ctrl+V)만 해 주세요. 추후 공용 사본 링크 연결 시 원클릭 사본 복사로 자동 전환됩니다.";
+      }
+      testTtsPreview();
+      syncAnchorHighlight();
+    });
   </script>
 </body>
 </html>
