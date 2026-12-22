@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T15:44:46Z",
+  "updatedAt": "2026-12-22T01:05:54Z",
   "decks": [
     {
       "id": "en_core_1000",
-      "title": "영어 핵심 1,000단어",
+      "title": "영어 핵심 1,000단어 (1/2)",
       "subtitle": "기초·필수·중급 일상·비즈니스 핵심 어휘와 실용 예문",
       "language": "en",
       "levelTag": "기초·필수·중급",
@@ -36,8 +36,41 @@
       "requiresProOverFreeLimit": true
     },
     {
+      "id": "en_core_2_1000",
+      "title": "영어 핵심 1,000단어 (2/2)",
+      "subtitle": "중상급·비즈니스·실전 회화 핵심 어휘와 실용 예문",
+      "language": "en",
+      "levelTag": "중상급·비즈니스·실전",
+      "rowCount": 1000,
+      "csvUrl": "https://myjakelee-creator.github.io/aircard-privacy/decks/en_core_2_1000.csv",
+      "sha256": "ba54cd79684cd0eb0652033f1af2d81f0cde5c65f8dd88dee2cd9168106a4e3a",
+      "byteSize": 370276,
+      "version": "1.0.0",
+      "uniqueKeyHeader": "번호",
+      "defaultColumnRoles": {
+        "번호": "TOP_BADGE",
+        "레벨": "TOP_BADGE",
+        "품사": "TOP_BADGE",
+        "영어 단어": "DISPLAY_AND_SPEAK",
+        "한국어 뜻": "DISPLAY_AND_SPEAK",
+        "영어 예문": "DISPLAY_AND_SPEAK",
+        "팁": "DISPLAY_ONLY"
+      },
+      "defaultColumnVoices": {
+        "영어 단어": "en-US",
+        "한국어 뜻": "ko-KR",
+        "영어 예문": "en-US"
+      },
+      "defaultRepeatCounts": {
+        "영어 단어": 2,
+        "한국어 뜻": 1,
+        "영어 예문": 1
+      },
+      "requiresProOverFreeLimit": true
+    },
+    {
       "id": "ja_jlpt_n5_n3_1000",
-      "title": "일본어 JLPT N5~N3 1,000단어",
+      "title": "일본어 JLPT N5~N3 1,000단어 (1/2)",
       "subtitle": "N5 300 · N4 350 · N3 350 핵심 어휘 (후리가나 표시 전용 분리)",
       "language": "ja",
       "levelTag": "JLPT N5~N3",
@@ -45,6 +78,40 @@
       "csvUrl": "https://myjakelee-creator.github.io/aircard-privacy/decks/ja_jlpt_n5_n3_1000.csv",
       "sha256": "5033f661135007972e728e409f5b5bedd1fa900de69625faa044b0391c33914a",
       "byteSize": 271956,
+      "version": "1.0.0",
+      "uniqueKeyHeader": "번호",
+      "defaultColumnRoles": {
+        "번호": "TOP_BADGE",
+        "급수": "TOP_BADGE",
+        "품사": "TOP_BADGE",
+        "일본어": "DISPLAY_AND_SPEAK",
+        "후리가나": "DISPLAY_ONLY",
+        "한국어 뜻": "DISPLAY_AND_SPEAK",
+        "일본어 예문": "DISPLAY_AND_SPEAK",
+        "발음/팁": "DISPLAY_ONLY"
+      },
+      "defaultColumnVoices": {
+        "일본어": "ja-JP",
+        "한국어 뜻": "ko-KR",
+        "일본어 예문": "ja-JP"
+      },
+      "defaultRepeatCounts": {
+        "일본어": 2,
+        "한국어 뜻": 1,
+        "일본어 예문": 1
+      },
+      "requiresProOverFreeLimit": true
+    },
+    {
+      "id": "ja_jlpt_n2_1000",
+      "title": "일본어 JLPT N2 핵심 1,000단어 (2/2)",
+      "subtitle": "N2 중심·N1 필수 핵심 어휘 (후리가나 표시 전용 분리)",
+      "language": "ja",
+      "levelTag": "JLPT N2·N1",
+      "rowCount": 1000,
+      "csvUrl": "https://myjakelee-creator.github.io/aircard-privacy/decks/ja_jlpt_n2_1000.csv",
+      "sha256": "0fadd7ac8c2e407a90223b8a9b51f11719b4dfc1069b9b63c2309a20d13ee42a",
+      "byteSize": 382243,
       "version": "1.0.0",
       "uniqueKeyHeader": "번호",
       "defaultColumnRoles": {
