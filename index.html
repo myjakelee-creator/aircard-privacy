@@ -52,6 +52,8 @@
     p, li { font-size: 0.95rem; }
     ul { padding-left: 20px; }
     li { margin-bottom: 6px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
     .highlight {
       background: #eff6ff;
       border-left: 4px solid var(--accent);
@@ -73,6 +75,16 @@
       vertical-align: top;
     }
     th { background: #f1f5f9; font-weight: 600; }
+    .section-divider {
+      margin: 44px 0 32px;
+      border: 0;
+      border-top: 2px solid var(--border);
+    }
+    .lang-jump {
+      font-size: 0.85rem;
+      margin-bottom: 12px;
+      color: var(--muted);
+    }
     footer {
       margin-top: 32px;
       padding-top: 16px;
@@ -84,9 +96,11 @@
 </head>
 <body>
   <main class="container">
+    <div class="lang-jump"><a href="#english-policy">English Privacy Policy ↓</a></div>
+
     <h1>에어카드 (AirCard) 개인정보처리방침</h1>
     <div class="meta">
-      시행일자: 2026년 12월 19일 &nbsp;|&nbsp; 최종 수정일: 2026년 12월 19일
+      최초 시행일: 2026년 12월 19일 &nbsp;|&nbsp; 최종 수정일(시행일): 2026년 12월 24일
     </div>
 
     <p>
@@ -96,13 +110,24 @@
     </p>
 
     <div class="highlight">
-      <strong>핵심 요약:</strong> 에어카드는 별도의 회원가입이나 개발자 서버를 운영하지 않습니다.
+      <strong>핵심 요약:</strong> 에어카드는 별도의 회원가입이나 개발자 자체 서버를 운영하지 않습니다.
       이용자의 학습 데이터, 설정, 카메라 영상, 음성 인식 데이터는 <strong>개발자 서버로 수집·저장·전송되지 않습니다.</strong>
+      다만 앱 안정성 확보와 기능 개선을 위한 익명 이용 통계는 <strong>Google Analytics for Firebase</strong>를 통해 암호화 전송·처리됩니다.
     </div>
 
     <h2>1. 수집하는 개인정보 항목 및 처리 방식</h2>
     <ul>
-      <li><strong>회원가입 및 서버 수집 정보:</strong> 없음. 앱은 이름, 전화번호, 위치정보, 기기 고유식별자 등을 개발자 서버로 수집하지 않습니다.</li>
+      <li><strong>회원가입 및 자체 서버 수집 정보:</strong> 없음. 앱은 이름, 전화번호, 정확한 위치정보 등 개인을 직접 식별하는 정보를 개발자 자체 서버로 수집하지 않습니다.</li>
+      <li>
+        <strong>익명 이용 통계 (Google Analytics for Firebase):</strong> 앱 안정성 점검 및 서비스 품질 개선을 위해 Google LLC의 분석 도구를 사용합니다.
+        <ul>
+          <li>수집 항목: 대략적인 위치(IP 주소 기반 국가·지역 수준), 앱 상호작용 정보(화면 이동·기능 사용 이벤트 등), 기기 또는 기타 ID(Firebase 앱 인스턴스 ID 등)</li>
+          <li>수집 목적: 애널리틱스(이용 통계 분석, 앱 성능 모니터링 및 기능 개선)</li>
+          <li>전송 및 공유: 모든 데이터는 HTTPS로 암호화되어 전송되며, 광고·마케팅 목적의 제3자 판매 또는 공유를 하지 않습니다.</li>
+          <li>광고 ID 미사용: 앱은 광고 SDK를 탑재하지 않으며, 광고 ID(<code>com.google.android.gms.permission.AD_ID</code>) 권한을 제거하여 광고·마케팅 목적으로 사용하지 않습니다.</li>
+          <li>수집 성격: 별도 계정 없이 서비스 품질 측정을 위해 필수 수집되며, 일시 처리가 아닌 Firebase 보관 정책에 따라 처리됩니다.</li>
+        </ul>
+      </li>
       <li><strong>기기 내부 저장 데이터:</strong> 학습 진도(암기완료·북마크), 앱 설정, 발음 치환 사전, 최근 파일/시트 링크는 이용자의 스마트폰 내부 저장소(SQLite 및 SharedPreferences)에만 보관됩니다.</li>
       <li><strong>클라우드 TTS API 키 (선택 입력 시):</strong> 이용자가 직접 Amazon Polly 또는 Google Cloud TTS API 키를 입력한 경우, 해당 키는 Android Keystore(AES-256-GCM)로 암호화되어 기기 내부에만 저장되며 클라우드 백업에서 제외됩니다. 키는 오직 이용자가 선택한 TTS 공급자(AWS 또는 Google Cloud)의 공식 API 호출 시에만 직접 전송됩니다.</li>
       <li><strong>이메일 문의 시:</strong> 이용자가 앱 내 [개발자 문의 / 버그 제보]를 통해 직접 이메일을 발송하는 경우, 문의 응대를 위해 발신 이메일 주소 및 문의 본문에 포함된 기기 모델명·Android 버전·앱 버전 정보를 처리하며, 문의 해결 완료 후 지체 없이 파기합니다.</li>
@@ -121,8 +146,8 @@
           <td><strong>카메라 (CAMERA)<br />포그라운드 카메라</strong></td>
           <td>
             화면을 만지지 않고 손짓(✋·👍·✌️·✊)으로 암기카드를 제어하는 <strong>AI 에어 제스처</strong> 기능에 사용됩니다.<br />
-            • 전면 카메라 프레임은 <strong>100% 기기 내부(온디바이스 MediaPipe)</strong>에서만 실시간 분석 후 즉시 폐기됩니다.<br />
-            • 사진·동영상은 절대 촬영, 저장되거나 외부 서버로 전송되지 않습니다.<br />
+            • 전면 카메라 프레임은 <strong>기기 내부(온디바이스 MediaPipe)</strong>에서만 실시간 분석 후 즉시 폐기됩니다.<br />
+            • 사진·동영상은 촬영, 저장되거나 외부 서버로 전송되지 않습니다.<br />
             • 이용자가 직접 기능을 켤 때만 동작하며, 상단 알림바에서 언제든 즉시 종료할 수 있습니다.
           </td>
         </tr>
@@ -149,24 +174,34 @@
         <tr>
           <td><strong>네트워크 (INTERNET)</strong></td>
           <td>
-            이용자가 직접 입력한 구글 스프레드시트 공유 링크, 구글 드라이브 도면/치환사전 링크 불러오기, 또는 선택적으로 설정한 클라우드 TTS(Amazon Polly, Google Cloud TTS) 음성 합성 요청 시에만 사용됩니다.
+            이용자가 직접 입력한 구글 스프레드시트 공유 링크, 구글 드라이브 도면/치환사전 링크 불러오기, 선택적으로 설정한 클라우드 TTS(Amazon Polly, Google Cloud TTS) 음성 합성 요청, 그리고 앱 품질 개선을 위한 익명 이용 통계 전송(Google Analytics for Firebase) 시에 사용됩니다.
           </td>
         </tr>
       </tbody>
     </table>
 
     <h2>3. 제3자 서비스 및 외부 연동</h2>
-    <p>에어카드는 광고 SDK나 제3자 행태 분석 추적기(Tracker)를 포함하지 않습니다. 다만 이용자가 아래 선택 기능을 직접 사용할 경우 해당 외부 서비스의 개인정보처리방침이 적용될 수 있습니다.</p>
+    <p>
+      에어카드는 광고 SDK를 포함하지 않습니다. 앱 안정성 및 이용 통계 분석을 위해 <strong>Google Analytics for Firebase</strong>를 사용하며,
+      아래 선택 기능을 이용하는 경우 각 외부 서비스의 개인정보처리방침이 적용될 수 있습니다.
+    </p>
     <ul>
+      <li>
+        <strong>Google Analytics for Firebase (Google LLC)</strong> — 익명 앱 이용 통계 분석 및 성능 모니터링<br />
+        • <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a>
+        &nbsp;|&nbsp;
+        <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase 데이터 보호 및 보안 안내</a>
+      </li>
       <li>Google Sheets / Google Drive (이용자가 공유 URL을 직접 입력하여 파일·도면을 불러올 때)</li>
       <li>Google Cloud Text-to-Speech / Amazon Polly (이용자가 본인 API 키를 직접 입력하여 고음질 음성을 사용할 때)</li>
-      <li>Google Play 결제 서비스 (유료 앱 구매 및 결제 처리)</li>
+      <li>Google Play 결제 서비스 (유료 앱 구매 및 향후 인앱 결제 제공 시)</li>
     </ul>
 
     <h2>4. 데이터의 보유 및 파기</h2>
     <p>
       앱에 저장된 모든 학습 기록, 설정, 캐시, 암호화된 API 키는 이용자 기기 내부에만 존재합니다.
-      이용자는 앱 설정에서 캐시 및 학습 기록을 언제든 초기화할 수 있으며, 앱을 삭제(제거)하는 즉시 기기에 저장된 모든 앱 데이터가 영구 삭제됩니다.
+      이용자는 앱 설정에서 캐시 및 학습 기록을 언제든 초기화할 수 있으며, 앱을 삭제(제거)하는 즉시 기기에 저장된 모든 앱 데이터가 삭제됩니다.
+      Google Analytics for Firebase를 통해 수집된 익명 이용 통계 데이터는 Firebase 콘솔에 설정된 데이터 보관 기간이 경과하면 자동으로 만료·삭제됩니다.
     </p>
 
     <h2>5. 아동의 개인정보 보호</h2>
@@ -185,8 +220,90 @@
 
     <h2>7. 개인정보처리방침의 변경</h2>
     <p>
-      법령·정책 또는 앱 기능 변경에 따라 본 방침 내용이 수정될 경우, 변경 사항은 본 페이지를 통해 사전 공지하며 시행일자를 갱신합니다.
+      법령·정책 또는 앱 기능 변경에 따라 본 방침 내용이 수정될 경우, 변경 사항은 본 페이지를 통해 공지하며 시행일자 및 최종 수정일을 갱신합니다.
     </p>
+
+    <hr class="section-divider" />
+
+    <section id="english-policy" lang="en">
+      <h1>AirCard Privacy Policy</h1>
+      <div class="meta">
+        Initial Effective Date: December 19, 2026 &nbsp;|&nbsp; Last Updated: December 24, 2026
+      </div>
+
+      <p>
+        <strong>AirCard</strong> (the "App") respects your privacy and complies with applicable data protection laws and Google Play policies.
+        This policy explains how the App handles information and device permissions.
+      </p>
+
+      <div class="highlight">
+        <strong>Summary:</strong> AirCard does not require user accounts or operate a developer-hosted backend server.
+        Your study files, settings, camera frames, and voice commands are <strong>not uploaded to or stored on developer servers.</strong>
+        Anonymous usage statistics are collected via <strong>Google Analytics for Firebase</strong> strictly to improve app stability and features.
+      </div>
+
+      <h2>1. Data Collection and Usage</h2>
+      <ul>
+        <li><strong>Accounts &amp; Developer Servers:</strong> None. The App does not collect names, phone numbers, precise location, or account credentials on developer servers.</li>
+        <li>
+          <strong>Analytics (Google Analytics for Firebase):</strong> To monitor performance and improve features, the App uses Google Analytics for Firebase (provided by Google LLC).
+          <ul>
+            <li>Data collected: Approximate location (derived from IP address), app interactions (screen views and feature usage events), and device or other IDs (e.g., Firebase app instance ID).</li>
+            <li>Purpose: Analytics, performance monitoring, and service improvement.</li>
+            <li>Security &amp; sharing: Data is encrypted in transit via HTTPS and is not sold or shared with third parties for advertising or marketing purposes.</li>
+            <li>Advertising ID: The App does not display ads, includes no ad SDKs, and removes the <code>com.google.android.gms.permission.AD_ID</code> permission.</li>
+            <li>Collection nature: Required for basic app analytics without login; not processed ephemerally.</li>
+          </ul>
+        </li>
+        <li><strong>On-Device Data:</strong> Study progress, bookmarks, preferences, pronunciation dictionaries, and recent links remain locally in SQLite and SharedPreferences on your device.</li>
+        <li><strong>Optional Cloud TTS API Keys:</strong> Any Amazon Polly or Google Cloud TTS API key you enter is encrypted locally via Android Keystore (AES-256-GCM), excluded from cloud backup, and sent only to your chosen TTS provider's official API endpoint.</li>
+        <li><strong>Support Emails:</strong> If you contact us via email, your sender address and any device/app details included in your message are used only to respond and deleted promptly after resolution.</li>
+      </ul>
+
+      <h2>2. App Permissions</h2>
+      <ul>
+        <li><strong>Camera (CAMERA):</strong> Used solely for on-device AI hand gesture controls (MediaPipe). Frames are analyzed in real time on-device and discarded immediately; no photos or videos are recorded or uploaded.</li>
+        <li><strong>Microphone (RECORD_AUDIO):</strong> Used solely for voice commands via Android's built-in SpeechRecognizer while active. Audio is not saved by the App or sent to developer servers.</li>
+        <li><strong>Display Over Other Apps (SYSTEM_ALERT_WINDOW):</strong> Displays the floating mini control bar while using other apps.</li>
+        <li><strong>Notifications &amp; Foreground Media Playback:</strong> Keeps TTS playback, lock-screen/earphone controls, and proximity gestures running reliably with the screen off.</li>
+        <li><strong>Internet (INTERNET):</strong> Used to load user-provided Google Sheets/Drive links, call optional Cloud TTS APIs, and send anonymous usage statistics via Google Analytics for Firebase.</li>
+      </ul>
+
+      <h2>3. Third-Party Services</h2>
+      <ul>
+        <li>
+          <strong>Google Analytics for Firebase (Google LLC):</strong>
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
+          &nbsp;|&nbsp;
+          <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy &amp; Security</a>
+        </li>
+        <li>Google Sheets / Google Drive (when you enter a shared URL to import files or images)</li>
+        <li>Google Cloud Text-to-Speech / Amazon Polly (when you configure your own API key)</li>
+        <li>Google Play Billing (if paid features or in-app purchases are enabled)</li>
+      </ul>
+
+      <h2>4. Data Retention and Deletion</h2>
+      <p>
+        Local study records, caches, settings, and encrypted API keys stay on your device and are removed when you clear app data or uninstall the App.
+        Anonymous analytics data collected via Google Analytics for Firebase expires automatically according to the retention period configured in the Firebase console.
+      </p>
+
+      <h2>5. Children's Privacy</h2>
+      <p>
+        The App does not knowingly collect personal information from children under 14 (or the applicable minimum age in your jurisdiction).
+      </p>
+
+      <h2>6. Contact</h2>
+      <ul>
+        <li><strong>App:</strong> AirCard</li>
+        <li><strong>Email:</strong> <a href="mailto:aircard.help@gmail.com">aircard.help@gmail.com</a></li>
+      </ul>
+
+      <h2>7. Updates to This Policy</h2>
+      <p>
+        Any changes due to legal, policy, or feature updates will be posted on this page with an updated effective date.
+      </p>
+    </section>
 
     <footer>
       &copy; 2026 AirCard Developer. All rights reserved.
